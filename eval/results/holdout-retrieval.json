@@ -1,0 +1,38 @@
+{
+ "bm25": {
+  "hit1": 0.583,
+  "recall4": 0.917,
+  "mrr10": 0.75,
+  "missed_at_4": [
+   "h11"
+  ]
+ },
+ "dense": {
+  "hit1": 0.583,
+  "recall4": 0.875,
+  "mrr10": 0.708,
+  "missed_at_4": [
+   "h05",
+   "h08"
+  ]
+ },
+ "hybrid": {
+  "hit1": 0.75,
+  "recall4": 0.917,
+  "mrr10": 0.833,
+  "missed_at_4": [
+   "h05"
+  ]
+ },
+ "hybrid, no visual items": {
+  "hit1": 0.5,
+  "recall4": 0.708,
+  "mrr10": 0.625,
+  "missed_at_4": [
+   "h05",
+   "h09",
+   "h10",
+   "h11"
+  ]
+ }
+}

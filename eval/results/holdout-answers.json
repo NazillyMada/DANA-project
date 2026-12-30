@@ -1,0 +1,169 @@
+[
+ {
+  "id": "h01",
+  "category": "fact",
+  "question": "Siapa yang mengoordinasikan pengelolaan pengaduan secara nasional?",
+  "answer": "Menteri melakukan koordinasi pengelolaan pengaduan secara nasional [Pasal 18 ayat (1), hal. 12].",
+  "warnings": [],
+  "answered": true,
+  "seconds": 17.240000000000002,
+  "correct": true,
+  "cited": true
+ },
+ {
+  "id": "h02",
+  "category": "fact",
+  "question": "Apa isi laporan pengelolaan pengaduan yang disusun pengelola?",
+  "answer": "Laporan pengelolaan pengaduan sebagaimana dimaksud pada ayat (1) meliputi materi dan kategori pengaduan, waktu penerimaan, status penyelesaian, hasil penanganan, serta tanggapan pengadu. [Pasal 9 ayat (2), hal. 9]",
+  "warnings": [],
+  "answered": true,
+  "seconds": 31.94,
+  "correct": true,
+  "cited": true
+ },
+ {
+  "id": "h03",
+  "category": "fact",
+  "question": "Untuk apa kotak pengaduan disediakan?",
+  "answer": "Kotak pengaduan disediakan untuk pengaduan yang disampaikan secara tidak langsung. [Pasal 5 ayat (3), hal. 6]",
+  "warnings": [],
+  "answered": true,
+  "seconds": 20.06,
+  "correct": true,
+  "cited": true
+ },
+ {
+  "id": "h04",
+  "category": "fact",
+  "question": "Bagaimana prinsip penyelesaian pengaduan harus dilaksanakan?",
+  "answer": "Penyelesaian pengaduan harus dilaksanakan secara cepat, tepat, tertib, tuntas, dan dapat dipertanggungjawabkan [Pasal 11 ayat (1), hal. 9].",
+  "warnings": [],
+  "answered": true,
+  "seconds": 36.269999999999996,
+  "correct": true,
+  "cited": true
+ },
+ {
+  "id": "h05",
+  "category": "fact",
+  "question": "Dari mana pengelola pengaduan berasal?",
+  "answer": "Pengelola pengaduan berasal dari penyelenggara yang wajib menyediakan sarana pengaduan, mekanisme dan tata cara pengelolaan pengaduan, serta menetapkan pengelola pengaduan pelayanan publik dalam jangka waktu paling lama 1 (satu) tahun setelah mulai berlakunya Peraturan Presiden ini [Pasal 20, hal. 13].",
+  "warnings": [],
+  "answered": true,
+  "seconds": 37.85,
+  "correct": false,
+  "cited": false
+ },
+ {
+  "id": "h06",
+  "category": "definition",
+  "question": "Apa yang dimaksud dengan standar pelayanan?",
+  "answer": "Standar pelayanan adalah tolok ukur yang dipergunakan sebagai pedoman penyelenggaraan pelayanan dan acuan penilaian kualitas pelayanan sebagai kewajiban dan janji penyelengara kepada masyarakat dalam rangka pelayanan yang berkualitas, cepat, mudah, terjangkau, dan terukur. [Pasal 1 angka 9, hal. 4]",
+  "warnings": [],
+  "answered": true,
+  "seconds": 57.34,
+  "correct": true,
+  "cited": true
+ },
+ {
+  "id": "h07",
+  "category": "multi",
+  "question": "Pasal mana saja yang mengatur kelompok rentan atau berkebutuhan khusus?",
+  "answer": "Jawaban atas pertanyaan ini tidak ditemukan dalam dokumen.",
+  "warnings": [
+   "Withheld an answer that failed the check: The sources mention Pasal 3 ayat (2), Pasal 8 ayat (3), and Pasal 13, but not Pasal 2, Pasal 5, or Pasal 7. The answer falsely attributes regulation to non-existent or unmentioned paragraphs."
+  ],
+  "answered": false,
+  "seconds": 54.019999999999996,
+  "correct": false,
+  "cited": true
+ },
+ {
+  "id": "h08",
+  "category": "multi",
+  "question": "Undang-undang apa tentang pelayanan publik yang menjadi dasar peraturan ini?",
+  "answer": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik [Menimbang, hal. 1]",
+  "warnings": [],
+  "answered": true,
+  "seconds": 46.169999999999995,
+  "correct": true,
+  "cited": true
+ },
+ {
+  "id": "h09",
+  "category": "visual",
+  "question": "Gambar apa yang terlihat pada stempel di halaman terakhir?",
+  "answer": "Gambar burung terlihat pada stempel di halaman terakhir [Visual: Stempel dan tanda tangan tulisan tangan, hal. 14].",
+  "warnings": [],
+  "answered": true,
+  "seconds": 104.76,
+  "correct": true,
+  "cited": true
+ },
+ {
+  "id": "h10",
+  "category": "visual",
+  "question": "Di halaman berapa terdapat stempel resmi?",
+  "answer": "Stempel resmi terdapat di bagian bawah halaman 14. [Visual: Stempel dan tanda tangan tulisan tangan, hal. 14] [Visual: Paraf tulisan tangan, hal. 1-13]",
+  "warnings": [],
+  "answered": true,
+  "seconds": 20.49,
+  "correct": true,
+  "cited": true
+ },
+ {
+  "id": "h11",
+  "category": "english",
+  "question": "Who certified that this copy matches the original?",
+  "answer": "Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Politik, Hukum, dan Keamanan, Bistok Simbolon [Penutup: pengesahan salinan, hal. 14].",
+  "warnings": [],
+  "answered": true,
+  "seconds": 39.29,
+  "correct": true,
+  "cited": true
+ },
+ {
+  "id": "h12",
+  "category": "reference",
+  "question": "Apa yang diatur dalam Pasal 14?",
+  "answer": "Pengelola dilarang: a. menggunakan fasilitas sarana prasarana pengaduan untuk kepentingan pribadi atau kelompok; dan b. menerima imbalan dalam bentuk apapun untuk kegiatan yang berkaitan dengan pengelolaan pengaduan. [Pasal 14, hal. 10-11]",
+  "warnings": [],
+  "answered": true,
+  "seconds": 41.760000000000005,
+  "correct": true,
+  "cited": true
+ },
+ {
+  "id": "h13",
+  "category": "unanswerable",
+  "question": "Berapa jumlah minimal pengelola pengaduan yang harus ditugaskan?",
+  "answer": "Jawaban atas pertanyaan ini tidak ditemukan dalam dokumen.",
+  "warnings": [],
+  "answered": false,
+  "seconds": 33.57,
+  "correct": true,
+  "cited": null
+ },
+ {
+  "id": "h14",
+  "category": "unanswerable",
+  "question": "What is the email address for submitting complaints?",
+  "answer": "The document does not contain an answer to this question.",
+  "warnings": [],
+  "answered": false,
+  "seconds": 9.52,
+  "correct": true,
+  "cited": null
+ },
+ {
+  "id": "h15",
+  "category": "unanswerable",
+  "question": "Apakah pengadu dapat mengajukan banding ke pengadilan jika pengaduannya ditolak?",
+  "answer": "Jawaban atas pertanyaan ini tidak ditemukan dalam dokumen.",
+  "warnings": [],
+  "answered": false,
+  "seconds": 26.18,
+  "correct": true,
+  "cited": null
+ }
+]

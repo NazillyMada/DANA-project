@@ -56,6 +56,8 @@ def test_answer_that_fails_the_second_check_is_withheld(document, reply):
     result = ask("batas waktu menyelesaikan pengaduan", "doc")
     assert not result.found
     assert "60" not in result.answer
+    assert "tidak dapat dipastikan" in result.answer
+    assert "Pasal 2 ayat (2), hal. 3" in result.answer
 
 
 def test_short_article_is_given_whole(document):
@@ -75,7 +77,11 @@ def test_invented_number_and_citation_are_flagged(document):
 
 @pytest.mark.parametrize(
     ("question", "expected"),
-    [("Berapa dendanya?", "tidak ditemukan"), ("What is the fine?", "does not contain")],
+    [
+        ("Berapa dendanya?", "tidak ditemukan"),
+        ("What is the fine?", "does not contain"),
+        ("Who certified this copy?", "does not contain"),
+    ],
 )
 def test_refusal_uses_the_question_language(document, reply, question, expected):
     reply("", found=False)

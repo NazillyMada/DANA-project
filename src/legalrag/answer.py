@@ -133,9 +133,27 @@ def build_prompt(question: str, sources: list[Source], attached: list[Source]) -
     )
 
 
+ENGLISH = set(
+    ["the", "what", "who", "whom", "whose", "which", "when", "where", "why", "how", "is", "are", "was", "does", "do", "did", "can", "must", "of"]
+)
+
+
 def is_english(text: str) -> bool:
-    words = set(re.findall(r"[a-z]+", text.lower()))
-    return len(words & {"the", "what", "who", "how", "is", "are", "does", "which", "when"}) >= 2
+    words = re.findall(r"[a-z]+", text.lower())
+    return bool(words) and (words[0] in ENGLISH or len(ENGLISH & set(words)) >= 2)
+
+
+def decline(question: str, related: list[Source]) -> str:
+    """Say plainly whether nothing was found, or something was but not safely enough to state."""
+    english = is_english(question)
+    if not related:
+        if english:
+            return "The document does not contain an answer to this question."
+        return "Jawaban atas pertanyaan ini tidak ditemukan dalam dokumen."
+    where = "; ".join(s.label for s in related)
+    if english:
+        return f"I could not confirm an answer. Please read the related text yourself: {where}."
+    return f"Jawaban tidak dapat dipastikan. Silakan periksa sendiri bagian terkait: {where}."
 
 
 def _letters(text: str) -> str:
@@ -255,11 +273,7 @@ def ask(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool = Tr
                 found, warnings = False, [f"Withheld an answer that failed the check: {reason}"]
     checked = time.perf_counter()
     if not found:
-        text = (
-            "The document does not contain an answer to this question."
-            if is_english(question)
-            else "Jawaban atas pertanyaan ini tidak ditemukan dalam dokumen."
-        )
+        text = decline(question, [s for s in sources if s.cited])
     return Answer(
         question=question,
         answer=text,

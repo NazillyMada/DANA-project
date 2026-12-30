@@ -10,9 +10,9 @@ from PIL import Image, ImageDraw
 API = os.environ.get("LEGALRAG_API_URL", "http://localhost:8000")
 EXAMPLES = [
     "Berapa lama batas waktu penyelesaian pengaduan?",
-    "Siapa yang menandatangani salinan dokumen ini, dan apakah ada stempel?",
+    "Gambar apa yang terlihat pada stempel di halaman terakhir?",
     "Apa saja yang dilarang bagi pengelola?",
-    "Who can file a complaint on behalf of someone else?",
+    "How many days does a provider have to resolve a complaint?",
     "Berapa denda bagi penyelenggara yang terlambat menyelesaikan pengaduan?",
 ]
 
