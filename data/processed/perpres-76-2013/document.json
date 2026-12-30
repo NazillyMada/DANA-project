@@ -1,0 +1,6660 @@
+{
+ "doc_id": "perpres-76-2013",
+ "title": "PERATURAN PRESIDEN REPUBLIK INDONESIA NOMOR 76 TAHUN 2013 TENTANG PENGELOLAAN PENGADUAN PELAYANAN PUBLIK",
+ "source": "perpres-76-2013.pdf",
+ "page_sizes": [
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ],
+  [
+   1240,
+   1755
+  ]
+ ],
+ "lines": [
+  {
+   "page": 1,
+   "bbox": [
+    666,
+    293,
+    779,
+    319
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 1,
+   "bbox": [
+    604,
+    311,
+    840,
+    339
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 0.994
+  },
+  {
+   "page": 1,
+   "bbox": [
+    469,
+    371,
+    975,
+    400
+   ],
+   "text": "PERATURAN PRESIDEN REPUBLIK INDONESIA",
+   "confidence": 0.994
+  },
+  {
+   "page": 1,
+   "bbox": [
+    574,
+    408,
+    869,
+    438
+   ],
+   "text": "NOMOR 76 TAHUN 2013",
+   "confidence": 0.983
+  },
+  {
+   "page": 1,
+   "bbox": [
+    665,
+    447,
+    778,
+    476
+   ],
+   "text": "TENTANG",
+   "confidence": 1.0
+  },
+  {
+   "page": 1,
+   "bbox": [
+    452,
+    485,
+    992,
+    513
+   ],
+   "text": "PENGELOLAAN PENGADUAN PELAYANAN PUBLIK",
+   "confidence": 0.998
+  },
+  {
+   "page": 1,
+   "bbox": [
+    484,
+    559,
+    960,
+    588
+   ],
+   "text": "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+   "confidence": 0.98
+  },
+  {
+   "page": 1,
+   "bbox": [
+    534,
+    635,
+    907,
+    664
+   ],
+   "text": "PRESIDEN REPUBLIK INDONESIA,",
+   "confidence": 0.999
+  },
+  {
+   "page": 1,
+   "bbox": [
+    304,
+    710,
+    1139,
+    739
+   ],
+   "text": "Menimbang : a. bahwa sesuai dengan ketentuan Pasal 36 dan Pasal 37",
+   "confidence": 0.983
+  },
+  {
+   "page": 1,
+   "bbox": [
+    516,
+    748,
+    1137,
+    776
+   ],
+   "text": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan",
+   "confidence": 1.0
+  },
+  {
+   "page": 1,
+   "bbox": [
+    514,
+    783,
+    1139,
+    814
+   ],
+   "text": "Publik diwajibkan bagi penyelenggara pelayanan publik",
+   "confidence": 1.0
+  },
+  {
+   "page": 1,
+   "bbox": [
+    516,
+    822,
+    1138,
+    851
+   ],
+   "text": "untuk menyediakan sarana pengaduan dan menugaskan",
+   "confidence": 0.996
+  },
+  {
+   "page": 1,
+   "bbox": [
+    515,
+    861,
+    1121,
+    889
+   ],
+   "text": "Pelaksana yang kompeten dalam pengelolaan pengaduan;",
+   "confidence": 1.0
+  },
+  {
+   "page": 1,
+   "bbox": [
+    476,
+    898,
+    1138,
+    927
+   ],
+   "text": "b. bahwa pembentukan sarana pengaduan dan penugasan",
+   "confidence": 0.996
+  },
+  {
+   "page": 1,
+   "bbox": [
+    515,
+    936,
+    1137,
+    965
+   ],
+   "text": "kepada pengelola pengaduan pelayanan publik bertujuan",
+   "confidence": 0.995
+  },
+  {
+   "page": 1,
+   "bbox": [
+    515,
+    973,
+    1138,
+    1002
+   ],
+   "text": "untuk memenuhi kebutuhan masyarakat dalam",
+   "confidence": 0.972
+  },
+  {
+   "page": 1,
+   "bbox": [
+    514,
+    1012,
+    1136,
+    1041
+   ],
+   "text": "memperoleh pelayanan publik yang berkualitas, wajar,",
+   "confidence": 0.993
+  },
+  {
+   "page": 1,
+   "bbox": [
+    514,
+    1049,
+    614,
+    1080
+   ],
+   "text": "dan adil;",
+   "confidence": 0.975
+  },
+  {
+   "page": 1,
+   "bbox": [
+    475,
+    1085,
+    1138,
+    1116
+   ],
+   "text": "c. bahwa berdasarkan pertimbangan sebagaimana dimaksud",
+   "confidence": 0.998
+  },
+  {
+   "page": 1,
+   "bbox": [
+    515,
+    1123,
+    1139,
+    1154
+   ],
+   "text": "dalam huruf a dan b, perlu menetapkan Peraturan",
+   "confidence": 0.989
+  },
+  {
+   "page": 1,
+   "bbox": [
+    513,
+    1159,
+    1141,
+    1193
+   ],
+   "text": "Presiden tentang Pengelolaan Pengaduan Pelayanan",
+   "confidence": 0.991
+  },
+  {
+   "page": 1,
+   "bbox": [
+    513,
+    1201,
+    597,
+    1231
+   ],
+   "text": "Publik;",
+   "confidence": 0.999
+  },
+  {
+   "page": 1,
+   "bbox": [
+    760,
+    1229,
+    777,
+    1246
+   ],
+   "text": "2",
+   "confidence": 0.655
+  },
+  {
+   "page": 1,
+   "bbox": [
+    303,
+    1261,
+    1140,
+    1294
+   ],
+   "text": "Mengingat : 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik",
+   "confidence": 0.99
+  },
+  {
+   "page": 1,
+   "bbox": [
+    515,
+    1301,
+    764,
+    1330
+   ],
+   "text": "Indonesia Tahun 1945;",
+   "confidence": 1.0
+  },
+  {
+   "page": 1,
+   "bbox": [
+    476,
+    1337,
+    1142,
+    1369
+   ],
+   "text": "2. Undang-Undang Nomor 32 Tahun 2004 tentang",
+   "confidence": 0.962
+  },
+  {
+   "page": 1,
+   "bbox": [
+    515,
+    1374,
+    1141,
+    1407
+   ],
+   "text": "Pemerintahan Daerah (Lembaran Negara Republik",
+   "confidence": 0.972
+  },
+  {
+   "page": 1,
+   "bbox": [
+    516,
+    1414,
+    1139,
+    1443
+   ],
+   "text": "Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran",
+   "confidence": 0.995
+  },
+  {
+   "page": 1,
+   "bbox": [
+    516,
+    1450,
+    1141,
+    1483
+   ],
+   "text": "Negara Republik Indonesia Nomor 4437) sebagaimana",
+   "confidence": 0.988
+  },
+  {
+   "page": 1,
+   "bbox": [
+    1053,
+    1488,
+    1140,
+    1516
+   ],
+   "text": "telah ...",
+   "confidence": 0.963
+  },
+  {
+   "page": 2,
+   "bbox": [
+    646,
+    273,
+    758,
+    299
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 2,
+   "bbox": [
+    584,
+    291,
+    818,
+    319
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 1.0
+  },
+  {
+   "page": 2,
+   "bbox": [
+    696,
+    347,
+    713,
+    366
+   ],
+   "text": "2",
+   "confidence": 1.0
+  },
+  {
+   "page": 2,
+   "bbox": [
+    499,
+    430,
+    1120,
+    464
+   ],
+   "text": "telah dua kali diubah, terakhir dengan Undang-Undang",
+   "confidence": 0.99
+  },
+  {
+   "page": 2,
+   "bbox": [
+    498,
+    468,
+    1120,
+    501
+   ],
+   "text": "Nomor 12 Tahun 2008 tentang Pemerintah Daerah",
+   "confidence": 0.98
+  },
+  {
+   "page": 2,
+   "bbox": [
+    500,
+    507,
+    1121,
+    536
+   ],
+   "text": "(Lembaran Negara Republik Indonesia Tahun 2008 Nomor",
+   "confidence": 0.998
+  },
+  {
+   "page": 2,
+   "bbox": [
+    499,
+    541,
+    1121,
+    574
+   ],
+   "text": "59, Tambahan Lembaran Negara Republik Indonesia",
+   "confidence": 0.99
+  },
+  {
+   "page": 2,
+   "bbox": [
+    499,
+    580,
+    649,
+    610
+   ],
+   "text": "Nomor 4844);",
+   "confidence": 0.991
+  },
+  {
+   "page": 2,
+   "bbox": [
+    459,
+    616,
+    1122,
+    649
+   ],
+   "text": "3. Undang-Undang Nomor 37 Tahun 2008 tentang",
+   "confidence": 0.973
+  },
+  {
+   "page": 2,
+   "bbox": [
+    498,
+    654,
+    1122,
+    687
+   ],
+   "text": "Ombudsman Republik Indonesia (Lembaran Negara",
+   "confidence": 0.989
+  },
+  {
+   "page": 2,
+   "bbox": [
+    500,
+    692,
+    1120,
+    721
+   ],
+   "text": "Republik Indonesia Tahun 2008 Nomor 139, Tambahan",
+   "confidence": 0.999
+  },
+  {
+   "page": 2,
+   "bbox": [
+    499,
+    730,
+    1044,
+    761
+   ],
+   "text": "Lembaran Negara Republik Indonesia Nomor 4899);",
+   "confidence": 0.997
+  },
+  {
+   "page": 2,
+   "bbox": [
+    461,
+    767,
+    1122,
+    799
+   ],
+   "text": "4. Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan",
+   "confidence": 0.987
+  },
+  {
+   "page": 2,
+   "bbox": [
+    501,
+    806,
+    1121,
+    834
+   ],
+   "text": "Publik (Lembaran Negara Republik Indonesia Tahun 2009",
+   "confidence": 1.0
+  },
+  {
+   "page": 2,
+   "bbox": [
+    500,
+    842,
+    1123,
+    874
+   ],
+   "text": "Nomor 112, Tambahan Lembaran Negara Republik",
+   "confidence": 0.987
+  },
+  {
+   "page": 2,
+   "bbox": [
+    501,
+    880,
+    754,
+    911
+   ],
+   "text": "Indonesia Nomor 5038);",
+   "confidence": 0.998
+  },
+  {
+   "page": 2,
+   "bbox": [
+    462,
+    917,
+    1124,
+    949
+   ],
+   "text": "5. Peraturan Pemerintah Nomor 96 Tahun 2012 tentang",
+   "confidence": 0.981
+  },
+  {
+   "page": 2,
+   "bbox": [
+    501,
+    957,
+    1123,
+    986
+   ],
+   "text": "Pelaksanaan Undang-Undang Nomor 25 tahun 2009",
+   "confidence": 0.98
+  },
+  {
+   "page": 2,
+   "bbox": [
+    503,
+    997,
+    1123,
+    1023
+   ],
+   "text": "tentang Pelayanan Publik (Lembaran Negara Republik",
+   "confidence": 0.989
+  },
+  {
+   "page": 2,
+   "bbox": [
+    502,
+    1032,
+    1124,
+    1060
+   ],
+   "text": "Indonesia Tahun 2012 Nomor 215, Tambahan Lembaran",
+   "confidence": 0.99
+  },
+  {
+   "page": 2,
+   "bbox": [
+    503,
+    1071,
+    936,
+    1100
+   ],
+   "text": "Negara Republik Indonesia Nomor 5357);",
+   "confidence": 0.995
+  },
+  {
+   "page": 2,
+   "bbox": [
+    619,
+    1172,
+    798,
+    1198
+   ],
+   "text": "MEMUTUSKAN :",
+   "confidence": 0.981
+  },
+  {
+   "page": 2,
+   "bbox": [
+    292,
+    1217,
+    1126,
+    1247
+   ],
+   "text": "Menetapkan : PERATURAN PRESIDEN TENTANG PENGELOLAAN",
+   "confidence": 0.992
+  },
+  {
+   "page": 2,
+   "bbox": [
+    467,
+    1258,
+    840,
+    1284
+   ],
+   "text": "PENGADUAN PELAYANAN PUBLIK.",
+   "confidence": 0.996
+  },
+  {
+   "page": 2,
+   "bbox": [
+    677,
+    1357,
+    748,
+    1386
+   ],
+   "text": "BAB I",
+   "confidence": 0.903
+  },
+  {
+   "page": 2,
+   "bbox": [
+    602,
+    1397,
+    821,
+    1423
+   ],
+   "text": "KETENTUAN UMUM",
+   "confidence": 1.0
+  },
+  {
+   "page": 2,
+   "bbox": [
+    668,
+    1456,
+    754,
+    1489
+   ],
+   "text": "Pasal 1",
+   "confidence": 0.994
+  },
+  {
+   "page": 2,
+   "bbox": [
+    445,
+    1497,
+    1013,
+    1525
+   ],
+   "text": "Dalam Peraturan Presiden ini yang dimaksud dengan:",
+   "confidence": 0.981
+  },
+  {
+   "page": 2,
+   "bbox": [
+    445,
+    1534,
+    1129,
+    1564
+   ],
+   "text": "1. Pelayanan publik adalah kegiatan atau rangkaian kegiatan",
+   "confidence": 0.991
+  },
+  {
+   "page": 2,
+   "bbox": [
+    1030,
+    1572,
+    1130,
+    1606
+   ],
+   "text": "dalam ...",
+   "confidence": 0.96
+  },
+  {
+   "page": 3,
+   "bbox": [
+    635,
+    272,
+    747,
+    298
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 3,
+   "bbox": [
+    574,
+    291,
+    807,
+    318
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 0.998
+  },
+  {
+   "page": 3,
+   "bbox": [
+    674,
+    344,
+    705,
+    368
+   ],
+   "text": "3",
+   "confidence": 1.0
+  },
+  {
+   "page": 3,
+   "bbox": [
+    462,
+    440,
+    1110,
+    472
+   ],
+   "text": "dalam rangka pemenuhan kebutuhan pelayanan sesuai",
+   "confidence": 0.992
+  },
+  {
+   "page": 3,
+   "bbox": [
+    462,
+    479,
+    1110,
+    510
+   ],
+   "text": "dengan peraturan perundang-undangan bagi setiap warga",
+   "confidence": 0.994
+  },
+  {
+   "page": 3,
+   "bbox": [
+    462,
+    515,
+    1110,
+    545
+   ],
+   "text": "Negara dan penduduk atas barang, jasa, dan/atau",
+   "confidence": 0.99
+  },
+  {
+   "page": 3,
+   "bbox": [
+    462,
+    552,
+    1109,
+    583
+   ],
+   "text": "pelayanan administratif yang disediakan oleh penyelenggara",
+   "confidence": 1.0
+  },
+  {
+   "page": 3,
+   "bbox": [
+    463,
+    590,
+    656,
+    620
+   ],
+   "text": "pelayanan publik.",
+   "confidence": 1.0
+  },
+  {
+   "page": 3,
+   "bbox": [
+    425,
+    639,
+    1111,
+    668
+   ],
+   "text": "2. Penyelenggara pelayanan publik yang selanjutnya disebut",
+   "confidence": 0.991
+  },
+  {
+   "page": 3,
+   "bbox": [
+    463,
+    677,
+    1109,
+    705
+   ],
+   "text": "Penyelenggara adalah setiap institusi penyelenggara negara,",
+   "confidence": 0.997
+  },
+  {
+   "page": 3,
+   "bbox": [
+    463,
+    714,
+    1109,
+    742
+   ],
+   "text": "korporasi, lembaga independen yang dibentuk berdasarkan",
+   "confidence": 0.998
+  },
+  {
+   "page": 3,
+   "bbox": [
+    464,
+    751,
+    1111,
+    780
+   ],
+   "text": "undang-undang untuk kegiatan pelayanan publik, dan",
+   "confidence": 0.992
+  },
+  {
+   "page": 3,
+   "bbox": [
+    465,
+    789,
+    1111,
+    815
+   ],
+   "text": "badan hukum lain yang dibentuk semata-mata untuk",
+   "confidence": 0.988
+  },
+  {
+   "page": 3,
+   "bbox": [
+    466,
+    826,
+    749,
+    852
+   ],
+   "text": "kegiatan pelayanan publik.",
+   "confidence": 0.999
+  },
+  {
+   "page": 3,
+   "bbox": [
+    426,
+    873,
+    1111,
+    901
+   ],
+   "text": "3. Organisasi penyelenggara pelayanan publik yang selanjutnya",
+   "confidence": 0.999
+  },
+  {
+   "page": 3,
+   "bbox": [
+    466,
+    910,
+    1112,
+    939
+   ],
+   "text": "disebut Organisasi Penyelenggara adalah satuan kerja",
+   "confidence": 0.986
+  },
+  {
+   "page": 3,
+   "bbox": [
+    464,
+    948,
+    1111,
+    978
+   ],
+   "text": "penyelenggara pelayanan publik yang berada di lingkungan",
+   "confidence": 0.999
+  },
+  {
+   "page": 3,
+   "bbox": [
+    464,
+    986,
+    1112,
+    1015
+   ],
+   "text": "institusi penyelenggara negara, korporasi, lembaga",
+   "confidence": 0.982
+  },
+  {
+   "page": 3,
+   "bbox": [
+    465,
+    1024,
+    1113,
+    1053
+   ],
+   "text": "independen yang dibentuk berdasarkan undang-undang",
+   "confidence": 0.995
+  },
+  {
+   "page": 3,
+   "bbox": [
+    466,
+    1061,
+    1111,
+    1090
+   ],
+   "text": "untuk kegiatan pelayanan publik, dan badan hukum lain",
+   "confidence": 0.985
+  },
+  {
+   "page": 3,
+   "bbox": [
+    463,
+    1098,
+    1113,
+    1129
+   ],
+   "text": "yang dibentuk semata-mata untuk kegiatan pelayanan",
+   "confidence": 0.994
+  },
+  {
+   "page": 3,
+   "bbox": [
+    463,
+    1135,
+    548,
+    1170
+   ],
+   "text": "publik.",
+   "confidence": 1.0
+  },
+  {
+   "page": 3,
+   "bbox": [
+    426,
+    1182,
+    1116,
+    1217
+   ],
+   "text": "4. Pelaksana pelayanan publik yang selanjutnya disebut",
+   "confidence": 0.985
+  },
+  {
+   "page": 3,
+   "bbox": [
+    466,
+    1222,
+    1113,
+    1252
+   ],
+   "text": "Pelaksana adalah pejabat, pegawai, petugas, dan setiap",
+   "confidence": 0.992
+  },
+  {
+   "page": 3,
+   "bbox": [
+    468,
+    1262,
+    1116,
+    1291
+   ],
+   "text": "orang yang bekerja di dalam organisasi penyelenggara yang",
+   "confidence": 0.994
+  },
+  {
+   "page": 3,
+   "bbox": [
+    467,
+    1297,
+    1115,
+    1329
+   ],
+   "text": "bertugas melaksanakan tindakan atau serangkaian tindakan",
+   "confidence": 0.991
+  },
+  {
+   "page": 3,
+   "bbox": [
+    468,
+    1338,
+    660,
+    1368
+   ],
+   "text": "pelayanan publik.",
+   "confidence": 0.999
+  },
+  {
+   "page": 3,
+   "bbox": [
+    429,
+    1385,
+    1116,
+    1416
+   ],
+   "text": "5. Pengelolaan pengaduan adalah kegiatan penanganan",
+   "confidence": 0.972
+  },
+  {
+   "page": 3,
+   "bbox": [
+    468,
+    1422,
+    1118,
+    1455
+   ],
+   "text": "pengaduan sesuai dengan mekanisme dan tata cara",
+   "confidence": 0.99
+  },
+  {
+   "page": 3,
+   "bbox": [
+    469,
+    1464,
+    725,
+    1493
+   ],
+   "text": "pengelolaan pengaduan.",
+   "confidence": 0.98
+  },
+  {
+   "page": 3,
+   "bbox": [
+    958,
+    1509,
+    1116,
+    1539
+   ],
+   "text": "6. Pengelola ...",
+   "confidence": 0.958
+  },
+  {
+   "page": 4,
+   "bbox": [
+    642,
+    267,
+    752,
+    293
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 4,
+   "bbox": [
+    580,
+    287,
+    812,
+    312
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 0.998
+  },
+  {
+   "page": 4,
+   "bbox": [
+    685,
+    341,
+    712,
+    362
+   ],
+   "text": "4",
+   "confidence": 1.0
+  },
+  {
+   "page": 4,
+   "bbox": [
+    431,
+    447,
+    1113,
+    479
+   ],
+   "text": "6. Pengelola pengaduan pelayanan publik yang selanjutnya",
+   "confidence": 0.994
+  },
+  {
+   "page": 4,
+   "bbox": [
+    470,
+    484,
+    1114,
+    517
+   ],
+   "text": "disebut Pengelola adalah pejabat, pegawai, atau orang yang",
+   "confidence": 0.999
+  },
+  {
+   "page": 4,
+   "bbox": [
+    471,
+    523,
+    1112,
+    552
+   ],
+   "text": "ditugaskan oleh penyelenggara untuk mengelola pengaduan",
+   "confidence": 0.997
+  },
+  {
+   "page": 4,
+   "bbox": [
+    470,
+    561,
+    1066,
+    589
+   ],
+   "text": "masyarakat pada setiap penyelenggara pelayanan publik.",
+   "confidence": 0.991
+  },
+  {
+   "page": 4,
+   "bbox": [
+    434,
+    618,
+    1112,
+    648
+   ],
+   "text": "7. Pengadu adalah seluruh pihak baik warga negara maupun",
+   "confidence": 0.999
+  },
+  {
+   "page": 4,
+   "bbox": [
+    469,
+    655,
+    1114,
+    686
+   ],
+   "text": "penduduk baik orang perseorangan, kelompok maupun",
+   "confidence": 0.988
+  },
+  {
+   "page": 4,
+   "bbox": [
+    469,
+    692,
+    1114,
+    724
+   ],
+   "text": "badan hukum yang menyampaikan pengaduan kepada",
+   "confidence": 0.979
+  },
+  {
+   "page": 4,
+   "bbox": [
+    472,
+    733,
+    884,
+    759
+   ],
+   "text": "pengelola pengaduan pelayanan publik.",
+   "confidence": 0.994
+  },
+  {
+   "page": 4,
+   "bbox": [
+    434,
+    790,
+    1113,
+    819
+   ],
+   "text": "8. Pengaduan adalah penyampaian keluhan yang disampaikan",
+   "confidence": 1.0
+  },
+  {
+   "page": 4,
+   "bbox": [
+    472,
+    830,
+    1114,
+    856
+   ],
+   "text": "pengadu kepada pengelola pengaduan pelayanan publik atas",
+   "confidence": 0.992
+  },
+  {
+   "page": 4,
+   "bbox": [
+    473,
+    867,
+    1115,
+    892
+   ],
+   "text": "pelayanan pelaksana yang tidak sesuai dengan standar",
+   "confidence": 0.987
+  },
+  {
+   "page": 4,
+   "bbox": [
+    470,
+    901,
+    1116,
+    932
+   ],
+   "text": "pelayanan, atau pengabaian kewajiban dan/atau",
+   "confidence": 0.962
+  },
+  {
+   "page": 4,
+   "bbox": [
+    472,
+    940,
+    910,
+    968
+   ],
+   "text": "pelanggaran larangan oleh penyelenggara.",
+   "confidence": 0.998
+  },
+  {
+   "page": 4,
+   "bbox": [
+    434,
+    997,
+    1114,
+    1027
+   ],
+   "text": "9. Standar pelayanan adalah tolok ukur yang dipergunakan",
+   "confidence": 0.998
+  },
+  {
+   "page": 4,
+   "bbox": [
+    474,
+    1038,
+    1115,
+    1064
+   ],
+   "text": "sebagai pedoman penyelenggaraan pelayanan dan acuan",
+   "confidence": 0.991
+  },
+  {
+   "page": 4,
+   "bbox": [
+    472,
+    1074,
+    1116,
+    1103
+   ],
+   "text": "penilaian kualitas pelayanan sebagai kewajiban dan janji",
+   "confidence": 0.993
+  },
+  {
+   "page": 4,
+   "bbox": [
+    473,
+    1114,
+    1115,
+    1140
+   ],
+   "text": "penyelengara kepada masyarakat dalam rangka pelayanan",
+   "confidence": 0.999
+  },
+  {
+   "page": 4,
+   "bbox": [
+    471,
+    1149,
+    1075,
+    1179
+   ],
+   "text": "yang berkualitas, cepat, mudah, terjangkau, dan terukur.",
+   "confidence": 0.988
+  },
+  {
+   "page": 4,
+   "bbox": [
+    438,
+    1209,
+    1116,
+    1236
+   ],
+   "text": "10. Sarana pengaduan adalah tempat atau ruangan dan segala",
+   "confidence": 0.998
+  },
+  {
+   "page": 4,
+   "bbox": [
+    473,
+    1246,
+    1119,
+    1275
+   ],
+   "text": "kelengkapannya yang disediakan secara khusus untuk",
+   "confidence": 0.998
+  },
+  {
+   "page": 4,
+   "bbox": [
+    473,
+    1285,
+    1119,
+    1314
+   ],
+   "text": "menerima pengaduan dari pengadu atau penerima",
+   "confidence": 0.967
+  },
+  {
+   "page": 4,
+   "bbox": [
+    473,
+    1322,
+    594,
+    1352
+   ],
+   "text": "pelayanan.",
+   "confidence": 0.997
+  },
+  {
+   "page": 4,
+   "bbox": [
+    437,
+    1379,
+    1119,
+    1410
+   ],
+   "text": "11. Menteri adalah menteri yang bertanggung jawab di bidang",
+   "confidence": 0.988
+  },
+  {
+   "page": 4,
+   "bbox": [
+    474,
+    1418,
+    1027,
+    1447
+   ],
+   "text": "pendayagunaan aparatur negara reformasi birokrasi.",
+   "confidence": 0.99
+  },
+  {
+   "page": 4,
+   "bbox": [
+    1014,
+    1511,
+    1120,
+    1545
+   ],
+   "text": "BAB I ...",
+   "confidence": 0.981
+  },
+  {
+   "page": 5,
+   "bbox": [
+    641,
+    281,
+    751,
+    307
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    579,
+    300,
+    812,
+    327
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 0.999
+  },
+  {
+   "page": 5,
+   "bbox": [
+    687,
+    353,
+    709,
+    376
+   ],
+   "text": "5",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    658,
+    438,
+    737,
+    469
+   ],
+   "text": "BAB II",
+   "confidence": 0.975
+  },
+  {
+   "page": 5,
+   "bbox": [
+    540,
+    477,
+    853,
+    505
+   ],
+   "text": "PENGELOLAAN PENGADUAN",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    620,
+    553,
+    776,
+    580
+   ],
+   "text": "Bagian Kesatu",
+   "confidence": 0.976
+  },
+  {
+   "page": 5,
+   "bbox": [
+    468,
+    588,
+    927,
+    621
+   ],
+   "text": "Hak Pengadu dan Kewajiban Penyelenggara",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    655,
+    647,
+    741,
+    678
+   ],
+   "text": "Pasal 2",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    431,
+    685,
+    1115,
+    717
+   ],
+   "text": "(1)Pengadu mempunyai hak untuk menyampaikan pengaduan",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    461,
+    722,
+    1116,
+    753
+   ],
+   "text": "atas pelayanan pelaksana yang tidak sesuai dengan standar",
+   "confidence": 0.99
+  },
+  {
+   "page": 5,
+   "bbox": [
+    461,
+    760,
+    1115,
+    791
+   ],
+   "text": "pelayanan atau pengabaian kewajiban dan/atau pelanggaran",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    460,
+    797,
+    769,
+    828
+   ],
+   "text": "larangan oleh penyelenggara.",
+   "confidence": 0.979
+  },
+  {
+   "page": 5,
+   "bbox": [
+    433,
+    845,
+    1016,
+    875
+   ],
+   "text": "(2) Dalam pengelolaan pengaduan, penyelenggara wajib:",
+   "confidence": 0.998
+  },
+  {
+   "page": 5,
+   "bbox": [
+    462,
+    881,
+    1117,
+    913
+   ],
+   "text": "a. mengumumkan nama dan alamat kantor penanggung",
+   "confidence": 0.999
+  },
+  {
+   "page": 5,
+   "bbox": [
+    495,
+    922,
+    792,
+    948
+   ],
+   "text": "jawab pengelola pengaduan;",
+   "confidence": 0.998
+  },
+  {
+   "page": 5,
+   "bbox": [
+    463,
+    957,
+    1116,
+    988
+   ],
+   "text": "b. mensosialisasikan mekanisme dan prosedur pengelolaan",
+   "confidence": 0.998
+  },
+  {
+   "page": 5,
+   "bbox": [
+    495,
+    997,
+    627,
+    1027
+   ],
+   "text": "pengaduan;",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    464,
+    1035,
+    1118,
+    1064
+   ],
+   "text": "c. menerima, menanggapi, memproses, dan menyelesaikan",
+   "confidence": 0.995
+  },
+  {
+   "page": 5,
+   "bbox": [
+    498,
+    1074,
+    694,
+    1101
+   ],
+   "text": "setiap pengaduan;",
+   "confidence": 0.988
+  },
+  {
+   "page": 5,
+   "bbox": [
+    467,
+    1112,
+    1118,
+    1138
+   ],
+   "text": "d. menyalurkan pengaduan yang bukan kewenangannya",
+   "confidence": 0.999
+  },
+  {
+   "page": 5,
+   "bbox": [
+    498,
+    1150,
+    959,
+    1176
+   ],
+   "text": "kepada penyelenggara la n yang berwenang;",
+   "confidence": 0.983
+  },
+  {
+   "page": 5,
+   "bbox": [
+    465,
+    1184,
+    1119,
+    1215
+   ],
+   "text": "e. melakukan pencatatan dan pelaporan pengelolaan",
+   "confidence": 0.974
+  },
+  {
+   "page": 5,
+   "bbox": [
+    499,
+    1225,
+    673,
+    1251
+   ],
+   "text": "pengaduan; dan",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    465,
+    1261,
+    1120,
+    1290
+   ],
+   "text": "f. melakukan pemantauan dan evaluasi atas pengelolaan",
+   "confidence": 0.993
+  },
+  {
+   "page": 5,
+   "bbox": [
+    497,
+    1298,
+    629,
+    1331
+   ],
+   "text": "pengaduan.",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    629,
+    1375,
+    781,
+    1405
+   ],
+   "text": "Bagian Kedua",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    605,
+    1415,
+    805,
+    1441
+   ],
+   "text": "Sarana Pengaduan",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    663,
+    1472,
+    747,
+    1500
+   ],
+   "text": "Pasal 3",
+   "confidence": 1.0
+  },
+  {
+   "page": 5,
+   "bbox": [
+    437,
+    1508,
+    1122,
+    1540
+   ],
+   "text": "(1) Setiap penyelenggara wajib menyediakan sarana pengaduan",
+   "confidence": 0.995
+  },
+  {
+   "page": 5,
+   "bbox": [
+    470,
+    1547,
+    965,
+    1576
+   ],
+   "text": "untuk mengelola pengaduan pelayanan publik.",
+   "confidence": 0.999
+  },
+  {
+   "page": 5,
+   "bbox": [
+    936,
+    1584,
+    1120,
+    1617
+   ],
+   "text": "(2) Penyediaan ...",
+   "confidence": 0.96
+  },
+  {
+   "page": 6,
+   "bbox": [
+    635,
+    282,
+    746,
+    308
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 6,
+   "bbox": [
+    574,
+    301,
+    806,
+    328
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 1.0
+  },
+  {
+   "page": 6,
+   "bbox": [
+    679,
+    354,
+    705,
+    379
+   ],
+   "text": "6",
+   "confidence": 1.0
+  },
+  {
+   "page": 6,
+   "bbox": [
+    425,
+    441,
+    1107,
+    472
+   ],
+   "text": "(2) Penyediaan sarana pengaduan sebagaimana dimaksud pada",
+   "confidence": 0.999
+  },
+  {
+   "page": 6,
+   "bbox": [
+    457,
+    481,
+    1108,
+    509
+   ],
+   "text": "ayat (1) memperhatikan kepentingan kelompok rentan atau",
+   "confidence": 0.996
+  },
+  {
+   "page": 6,
+   "bbox": [
+    458,
+    518,
+    700,
+    543
+   ],
+   "text": "berkebutuhan khusus.",
+   "confidence": 1.0
+  },
+  {
+   "page": 6,
+   "bbox": [
+    655,
+    590,
+    737,
+    618
+   ],
+   "text": "Pasal 4",
+   "confidence": 1.0
+  },
+  {
+   "page": 6,
+   "bbox": [
+    425,
+    627,
+    1110,
+    658
+   ],
+   "text": "Pada setiap sarana pengaduan harus tersedia informasi tentang",
+   "confidence": 0.999
+  },
+  {
+   "page": 6,
+   "bbox": [
+    426,
+    666,
+    1106,
+    695
+   ],
+   "text": "mekanisme atau tata cara pengaduan secara langsung, tidak",
+   "confidence": 0.996
+  },
+  {
+   "page": 6,
+   "bbox": [
+    427,
+    705,
+    1108,
+    731
+   ],
+   "text": "langsung, dan/atau elektronik yang mudah diperoleh dan",
+   "confidence": 0.997
+  },
+  {
+   "page": 6,
+   "bbox": [
+    428,
+    741,
+    800,
+    770
+   ],
+   "text": "dipahami oleh penerima pelayanan.",
+   "confidence": 1.0
+  },
+  {
+   "page": 6,
+   "bbox": [
+    656,
+    816,
+    739,
+    844
+   ],
+   "text": "Pasal 5",
+   "confidence": 1.0
+  },
+  {
+   "page": 6,
+   "bbox": [
+    427,
+    854,
+    1111,
+    884
+   ],
+   "text": "(1) Penyelenggara wajib menyediakan formulir pengaduan yang",
+   "confidence": 0.988
+  },
+  {
+   "page": 6,
+   "bbox": [
+    465,
+    892,
+    784,
+    921
+   ],
+   "text": "memuat sekurang-kurangnya:",
+   "confidence": 0.999
+  },
+  {
+   "page": 6,
+   "bbox": [
+    464,
+    930,
+    1112,
+    959
+   ],
+   "text": "a. identitas pengadu yang terdiri atas nama dan alamat",
+   "confidence": 0.996
+  },
+  {
+   "page": 6,
+   "bbox": [
+    488,
+    966,
+    588,
+    1000
+   ],
+   "text": "lengkap;",
+   "confidence": 1.0
+  },
+  {
+   "page": 6,
+   "bbox": [
+    464,
+    1005,
+    871,
+    1033
+   ],
+   "text": "b. uraian keluhan atas pelayanan; dan",
+   "confidence": 0.987
+  },
+  {
+   "page": 6,
+   "bbox": [
+    466,
+    1043,
+    995,
+    1071
+   ],
+   "text": "c. tempat, waktu penyampaian, dan tanda tangan.",
+   "confidence": 0.98
+  },
+  {
+   "page": 6,
+   "bbox": [
+    427,
+    1079,
+    1111,
+    1110
+   ],
+   "text": "(2) Formulir sebagaimana dimaksud pada ayat (1) digunakan",
+   "confidence": 0.992
+  },
+  {
+   "page": 6,
+   "bbox": [
+    466,
+    1118,
+    1033,
+    1147
+   ],
+   "text": "untuk pengaduan yang disampaikan secara langsung.",
+   "confidence": 0.995
+  },
+  {
+   "page": 6,
+   "bbox": [
+    428,
+    1154,
+    1112,
+    1185
+   ],
+   "text": "(3) Penyelenggara wajib menyediakan kotak pengaduan untuk",
+   "confidence": 0.99
+  },
+  {
+   "page": 6,
+   "bbox": [
+    466,
+    1193,
+    1022,
+    1224
+   ],
+   "text": "pengaduan yang disampaikan secara tidak langsung.",
+   "confidence": 0.999
+  },
+  {
+   "page": 6,
+   "bbox": [
+    428,
+    1230,
+    1112,
+    1261
+   ],
+   "text": "(4) Penyelenggara dapat menyediakan media untuk pengaduan",
+   "confidence": 0.997
+  },
+  {
+   "page": 6,
+   "bbox": [
+    469,
+    1266,
+    1114,
+    1299
+   ],
+   "text": "yang disampaikan secara elektronik antara lain surat",
+   "confidence": 0.999
+  },
+  {
+   "page": 6,
+   "bbox": [
+    472,
+    1307,
+    968,
+    1336
+   ],
+   "text": "elektronik, pesan layanan singkat, dan telepon.",
+   "confidence": 0.987
+  },
+  {
+   "page": 6,
+   "bbox": [
+    654,
+    1380,
+    740,
+    1411
+   ],
+   "text": "Pasal 6",
+   "confidence": 1.0
+  },
+  {
+   "page": 6,
+   "bbox": [
+    430,
+    1419,
+    1113,
+    1450
+   ],
+   "text": "(1) Formulir sebagaimana dimaksud dalam Pasal 5 ayat (1) wajib",
+   "confidence": 0.995
+  },
+  {
+   "page": 6,
+   "bbox": [
+    470,
+    1460,
+    670,
+    1487
+   ],
+   "text": "diisi oleh pengadu.",
+   "confidence": 0.983
+  },
+  {
+   "page": 6,
+   "bbox": [
+    980,
+    1493,
+    1116,
+    1524
+   ],
+   "text": "(2) Dalam ...",
+   "confidence": 0.972
+  },
+  {
+   "page": 7,
+   "bbox": [
+    636,
+    280,
+    746,
+    303
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 7,
+   "bbox": [
+    574,
+    296,
+    806,
+    324
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 0.999
+  },
+  {
+   "page": 7,
+   "bbox": [
+    678,
+    349,
+    706,
+    374
+   ],
+   "text": "7",
+   "confidence": 1.0
+  },
+  {
+   "page": 7,
+   "bbox": [
+    425,
+    437,
+    1107,
+    467
+   ],
+   "text": "(2) Dalam hal pengadu tidak mampu menulis dan/atau",
+   "confidence": 0.989
+  },
+  {
+   "page": 7,
+   "bbox": [
+    462,
+    476,
+    1039,
+    505
+   ],
+   "text": "membaca, pengelola wajib membantu mengisi formulir.",
+   "confidence": 0.992
+  },
+  {
+   "page": 7,
+   "bbox": [
+    617,
+    559,
+    766,
+    589
+   ],
+   "text": "Bagian Ketiga",
+   "confidence": 1.0
+  },
+  {
+   "page": 7,
+   "bbox": [
+    640,
+    596,
+    746,
+    627
+   ],
+   "text": "Pengelola",
+   "confidence": 1.0
+  },
+  {
+   "page": 7,
+   "bbox": [
+    651,
+    655,
+    735,
+    686
+   ],
+   "text": "Pasal 7",
+   "confidence": 0.934
+  },
+  {
+   "page": 7,
+   "bbox": [
+    426,
+    695,
+    1108,
+    724
+   ],
+   "text": "(1) Setiap penyelenggara wajib memberi tugas kepada pengelola",
+   "confidence": 0.99
+  },
+  {
+   "page": 7,
+   "bbox": [
+    461,
+    732,
+    1108,
+    761
+   ],
+   "text": "yang kompeten untuk melaksanakan fungsi pengelolaan",
+   "confidence": 0.997
+  },
+  {
+   "page": 7,
+   "bbox": [
+    461,
+    767,
+    594,
+    800
+   ],
+   "text": "pengaduan.",
+   "confidence": 1.0
+  },
+  {
+   "page": 7,
+   "bbox": [
+    426,
+    807,
+    1110,
+    836
+   ],
+   "text": "(2) Pengelola sebagaimana dimaksud pada ayat (1) berasal dari",
+   "confidence": 0.988
+  },
+  {
+   "page": 7,
+   "bbox": [
+    466,
+    846,
+    1108,
+    872
+   ],
+   "text": "lingkungan penyelenggara yang diangkat sesuai dengan",
+   "confidence": 0.999
+  },
+  {
+   "page": 7,
+   "bbox": [
+    465,
+    883,
+    923,
+    909
+   ],
+   "text": "ketentuan peraturan perundang-undangan.",
+   "confidence": 1.0
+  },
+  {
+   "page": 7,
+   "bbox": [
+    427,
+    918,
+    1109,
+    947
+   ],
+   "text": "(3) Pengelola sebagaimana dimaksud pada ayat (2) merupakan",
+   "confidence": 0.995
+  },
+  {
+   "page": 7,
+   "bbox": [
+    463,
+    954,
+    1111,
+    985
+   ],
+   "text": "pejabat struktural atau fungsional yang memiliki kompetensi",
+   "confidence": 0.996
+  },
+  {
+   "page": 7,
+   "bbox": [
+    465,
+    995,
+    1077,
+    1021
+   ],
+   "text": "sesuai dengan ketentuan peraturan perundang-undangan.",
+   "confidence": 0.994
+  },
+  {
+   "page": 7,
+   "bbox": [
+    427,
+    1031,
+    1110,
+    1060
+   ],
+   "text": "(4) Dalam hal penyelenggara merupakan korporasi atau badan",
+   "confidence": 0.987
+  },
+  {
+   "page": 7,
+   "bbox": [
+    463,
+    1067,
+    1110,
+    1098
+   ],
+   "text": "hukum lain, jabatan pengelola sebagaimana dimaksud pada",
+   "confidence": 0.983
+  },
+  {
+   "page": 7,
+   "bbox": [
+    466,
+    1107,
+    1112,
+    1136
+   ],
+   "text": "ayat (2) dilaksanakan sesuai dengan ketentuan peraturan",
+   "confidence": 0.995
+  },
+  {
+   "page": 7,
+   "bbox": [
+    466,
+    1147,
+    709,
+    1174
+   ],
+   "text": "perundang-undangan.",
+   "confidence": 1.0
+  },
+  {
+   "page": 7,
+   "bbox": [
+    427,
+    1181,
+    1111,
+    1213
+   ],
+   "text": "(5) Penyelenggara wajib melakukan pembinaan terhadap",
+   "confidence": 0.981
+  },
+  {
+   "page": 7,
+   "bbox": [
+    464,
+    1218,
+    579,
+    1253
+   ],
+   "text": "pengelola.",
+   "confidence": 1.0
+  },
+  {
+   "page": 7,
+   "bbox": [
+    612,
+    1307,
+    784,
+    1334
+   ],
+   "text": "Bagian Keempat",
+   "confidence": 0.998
+  },
+  {
+   "page": 7,
+   "bbox": [
+    510,
+    1344,
+    884,
+    1373
+   ],
+   "text": "Mekanisme Pengelolaan Pengaduan",
+   "confidence": 1.0
+  },
+  {
+   "page": 7,
+   "bbox": [
+    656,
+    1403,
+    741,
+    1434
+   ],
+   "text": "Pasal 8",
+   "confidence": 1.0
+  },
+  {
+   "page": 7,
+   "bbox": [
+    429,
+    1442,
+    1115,
+    1473
+   ],
+   "text": "(1) Penyelenggara wajib menyusun mekanisme dan tata cara",
+   "confidence": 0.99
+  },
+  {
+   "page": 7,
+   "bbox": [
+    464,
+    1483,
+    720,
+    1510
+   ],
+   "text": "pengelolaan pengaduan.",
+   "confidence": 0.998
+  },
+  {
+   "page": 7,
+   "bbox": [
+    931,
+    1518,
+    1114,
+    1548
+   ],
+   "text": "(2) Mekanisme ...",
+   "confidence": 0.993
+  },
+  {
+   "page": 8,
+   "bbox": [
+    663,
+    280,
+    772,
+    303
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 8,
+   "bbox": [
+    600,
+    296,
+    833,
+    324
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 1.0
+  },
+  {
+   "page": 8,
+   "bbox": [
+    451,
+    435,
+    1133,
+    469
+   ],
+   "text": "(2) Mekanisme dan tata cara pengelolaan pengaduan",
+   "confidence": 0.977
+  },
+  {
+   "page": 8,
+   "bbox": [
+    489,
+    475,
+    977,
+    504
+   ],
+   "text": "sebagaimana dimaksud pada ayat (1) meliputi:",
+   "confidence": 0.992
+  },
+  {
+   "page": 8,
+   "bbox": [
+    488,
+    510,
+    1133,
+    543
+   ],
+   "text": "a. penerimaan, terdiri dari pemeriksaan kelengkapan",
+   "confidence": 0.989
+  },
+  {
+   "page": 8,
+   "bbox": [
+    527,
+    548,
+    1134,
+    580
+   ],
+   "text": "dokumen pengaduan dan pencatatan serta pemberian",
+   "confidence": 0.999
+  },
+  {
+   "page": 8,
+   "bbox": [
+    528,
+    589,
+    823,
+    615
+   ],
+   "text": "tanggapan kepada pengadu.",
+   "confidence": 1.0
+  },
+  {
+   "page": 8,
+   "bbox": [
+    487,
+    623,
+    1136,
+    654
+   ],
+   "text": "b. penelaaahan dan pengklasifikasian, terdiri dari",
+   "confidence": 0.973
+  },
+  {
+   "page": 8,
+   "bbox": [
+    527,
+    662,
+    1132,
+    691
+   ],
+   "text": "identifikasi masalah, pemeriksaan substansi pengaduan,",
+   "confidence": 0.991
+  },
+  {
+   "page": 8,
+   "bbox": [
+    528,
+    700,
+    928,
+    726
+   ],
+   "text": "klarifikasi, evaluasi bukti, dan seleksi.",
+   "confidence": 0.997
+  },
+  {
+   "page": 8,
+   "bbox": [
+    489,
+    738,
+    1135,
+    767
+   ],
+   "text": "c. penyaluran pengaduan yaitu meneruskan pengaduan",
+   "confidence": 0.993
+  },
+  {
+   "page": 8,
+   "bbox": [
+    529,
+    777,
+    1135,
+    803
+   ],
+   "text": "kepada penyelenggara lain yang berwenang, dalam hal",
+   "confidence": 0.989
+  },
+  {
+   "page": 8,
+   "bbox": [
+    528,
+    813,
+    1082,
+    841
+   ],
+   "text": "substansi pengaduan tidak menjadi kewenangannya.",
+   "confidence": 0.994
+  },
+  {
+   "page": 8,
+   "bbox": [
+    489,
+    849,
+    1135,
+    880
+   ],
+   "text": "d. penyelesaian pengaduan, terdiri dari penyampaian saran",
+   "confidence": 0.993
+  },
+  {
+   "page": 8,
+   "bbox": [
+    528,
+    888,
+    1134,
+    917
+   ],
+   "text": "penyelesaian kepada pejabat terkait di lingkungan",
+   "confidence": 0.982
+  },
+  {
+   "page": 8,
+   "bbox": [
+    526,
+    924,
+    1135,
+    955
+   ],
+   "text": "penyelenggara, pemantauan, pemberian informasi kepada",
+   "confidence": 1.0
+  },
+  {
+   "page": 8,
+   "bbox": [
+    527,
+    963,
+    1071,
+    993
+   ],
+   "text": "pengadu, pelaporan tindak lanjut, dan pengarsipan.",
+   "confidence": 0.993
+  },
+  {
+   "page": 8,
+   "bbox": [
+    454,
+    1002,
+    1135,
+    1028
+   ],
+   "text": "(3) Mekanisme dan tata cara pengelolaan pengaduan",
+   "confidence": 0.974
+  },
+  {
+   "page": 8,
+   "bbox": [
+    491,
+    1038,
+    1136,
+    1067
+   ],
+   "text": "sebagaimana dimaksud pada ayat (2) disusun dengan",
+   "confidence": 0.99
+  },
+  {
+   "page": 8,
+   "bbox": [
+    489,
+    1073,
+    1136,
+    1104
+   ],
+   "text": "memperhatikan kelompok rentan atau berkebutuhan",
+   "confidence": 0.967
+  },
+  {
+   "page": 8,
+   "bbox": [
+    489,
+    1113,
+    583,
+    1141
+   ],
+   "text": "khusus.",
+   "confidence": 1.0
+  },
+  {
+   "page": 8,
+   "bbox": [
+    453,
+    1148,
+    1137,
+    1181
+   ],
+   "text": "(4) Penyelesaian pengaduan dan tindakan korektif harus",
+   "confidence": 0.992
+  },
+  {
+   "page": 8,
+   "bbox": [
+    491,
+    1186,
+    1137,
+    1217
+   ],
+   "text": "terbuka bagi publik dan diinformasikan melalui Sistem",
+   "confidence": 0.995
+  },
+  {
+   "page": 8,
+   "bbox": [
+    490,
+    1225,
+    1068,
+    1255
+   ],
+   "text": "Informasi Pelayanan Publik pada setiap penyelenggara.",
+   "confidence": 0.999
+  },
+  {
+   "page": 8,
+   "bbox": [
+    646,
+    1313,
+    801,
+    1340
+   ],
+   "text": "Bagian Kelima",
+   "confidence": 0.972
+  },
+  {
+   "page": 8,
+   "bbox": [
+    522,
+    1352,
+    923,
+    1378
+   ],
+   "text": "Pelaporan, Pemantauan, dan Evaluasi",
+   "confidence": 0.983
+  },
+  {
+   "page": 8,
+   "bbox": [
+    681,
+    1408,
+    767,
+    1439
+   ],
+   "text": "Pasal 9",
+   "confidence": 0.999
+  },
+  {
+   "page": 8,
+   "bbox": [
+    456,
+    1446,
+    1139,
+    1478
+   ],
+   "text": "(1) Pengelola wajib menyusun dan melaporkan pengelolaan",
+   "confidence": 0.996
+  },
+  {
+   "page": 8,
+   "bbox": [
+    487,
+    1485,
+    1015,
+    1517
+   ],
+   "text": "pengaduan kepada penyelenggara secara berkala.",
+   "confidence": 1.0
+  },
+  {
+   "page": 8,
+   "bbox": [
+    990,
+    1527,
+    1139,
+    1554
+   ],
+   "text": "(2) Laporan ...",
+   "confidence": 0.992
+  },
+  {
+   "page": 9,
+   "bbox": [
+    643,
+    261,
+    754,
+    286
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    582,
+    279,
+    814,
+    306
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 0.999
+  },
+  {
+   "page": 9,
+   "bbox": [
+    689,
+    335,
+    711,
+    356
+   ],
+   "text": "9",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    431,
+    417,
+    1114,
+    452
+   ],
+   "text": "(2) Laporan pengelolaan pengaduan sebagaimana dimaksud",
+   "confidence": 0.991
+  },
+  {
+   "page": 9,
+   "bbox": [
+    468,
+    457,
+    1114,
+    490
+   ],
+   "text": "pada ayat (1) meliputi materi dan kategori pengaduan, waktu",
+   "confidence": 0.996
+  },
+  {
+   "page": 9,
+   "bbox": [
+    468,
+    494,
+    1114,
+    528
+   ],
+   "text": "penerimaan, status penyelesaian, hasil penanganan, serta",
+   "confidence": 0.984
+  },
+  {
+   "page": 9,
+   "bbox": [
+    470,
+    533,
+    686,
+    560
+   ],
+   "text": "tanggapan pengadu.",
+   "confidence": 0.991
+  },
+  {
+   "page": 9,
+   "bbox": [
+    651,
+    606,
+    748,
+    637
+   ],
+   "text": "Pasal 10",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    431,
+    645,
+    1115,
+    676
+   ],
+   "text": "(1) Penyelenggara wajib melakukan pemantauan dan evaluasi",
+   "confidence": 0.998
+  },
+  {
+   "page": 9,
+   "bbox": [
+    463,
+    683,
+    1113,
+    715
+   ],
+   "text": "terhadap pengelolaan pengaduan secara berkala sekurang-",
+   "confidence": 0.995
+  },
+  {
+   "page": 9,
+   "bbox": [
+    462,
+    721,
+    1114,
+    753
+   ],
+   "text": "kurangnya jumlah dan jenis pengaduan yang diterima,",
+   "confidence": 0.984
+  },
+  {
+   "page": 9,
+   "bbox": [
+    461,
+    758,
+    1114,
+    790
+   ],
+   "text": "penyebab pengaduan, serta penyelesaian terhadap",
+   "confidence": 0.966
+  },
+  {
+   "page": 9,
+   "bbox": [
+    460,
+    794,
+    595,
+    827
+   ],
+   "text": "pengaduan.",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    440,
+    834,
+    1115,
+    863
+   ],
+   "text": "(2) Hasil pemantauan dan evaluasi wajib ditindaklanjuti oleh",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    463,
+    869,
+    1116,
+    903
+   ],
+   "text": "penyelenggara untuk peningkatan penyelenggaraan",
+   "confidence": 0.975
+  },
+  {
+   "page": 9,
+   "bbox": [
+    464,
+    908,
+    658,
+    938
+   ],
+   "text": "pelayanan publik.",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    618,
+    998,
+    785,
+    1028
+   ],
+   "text": "Bagian Keenam",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    572,
+    1038,
+    831,
+    1065
+   ],
+   "text": "Penyelesaian Pengaduan",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    653,
+    1096,
+    750,
+    1127
+   ],
+   "text": "Pasal 11",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    432,
+    1131,
+    1116,
+    1166
+   ],
+   "text": "(1) Penyelesaian pengaduan harus dilaksanakan secara cepat,",
+   "confidence": 0.994
+  },
+  {
+   "page": 9,
+   "bbox": [
+    466,
+    1172,
+    1053,
+    1203
+   ],
+   "text": "tepat, tertib, tuntas, dan dapat dipertanggungjawabkan.",
+   "confidence": 0.992
+  },
+  {
+   "page": 9,
+   "bbox": [
+    435,
+    1212,
+    1119,
+    1240
+   ],
+   "text": "(2) Penyelenggara wajib menunjuk pelaksana yang bertanggung",
+   "confidence": 0.999
+  },
+  {
+   "page": 9,
+   "bbox": [
+    464,
+    1248,
+    1119,
+    1277
+   ],
+   "text": "jawab atas pelaksanaan tindak lanjut pengaduan yang",
+   "confidence": 0.992
+  },
+  {
+   "page": 9,
+   "bbox": [
+    467,
+    1286,
+    811,
+    1314
+   ],
+   "text": "diterima di lingkungan kerjanya.",
+   "confidence": 0.982
+  },
+  {
+   "page": 9,
+   "bbox": [
+    656,
+    1382,
+    753,
+    1410
+   ],
+   "text": "Pasal 12",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    435,
+    1419,
+    1119,
+    1451
+   ],
+   "text": "(1) Pengaduan dapat dilakukan oleh setiap orang yang dirugikan",
+   "confidence": 0.999
+  },
+  {
+   "page": 9,
+   "bbox": [
+    467,
+    1457,
+    1079,
+    1488
+   ],
+   "text": "atau pihak lain yang menerima kuasa untuk mewakilinya.",
+   "confidence": 1.0
+  },
+  {
+   "page": 9,
+   "bbox": [
+    937,
+    1494,
+    1119,
+    1526
+   ],
+   "text": "(2) Pengaduan ...",
+   "confidence": 0.993
+  },
+  {
+   "page": 10,
+   "bbox": [
+    663,
+    267,
+    774,
+    292
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 10,
+   "bbox": [
+    601,
+    284,
+    834,
+    313
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 0.999
+  },
+  {
+   "page": 10,
+   "bbox": [
+    698,
+    337,
+    742,
+    364
+   ],
+   "text": "10",
+   "confidence": 1.0
+  },
+  {
+   "page": 10,
+   "bbox": [
+    451,
+    422,
+    1132,
+    458
+   ],
+   "text": "(2) Pengaduan sebagaimana dimaksud pada ayat (1) dilakukan",
+   "confidence": 0.997
+  },
+  {
+   "page": 10,
+   "bbox": [
+    481,
+    460,
+    1132,
+    495
+   ],
+   "text": "paling lambat 30 (tiga puluh) hari sejak pengadu menerima",
+   "confidence": 0.999
+  },
+  {
+   "page": 10,
+   "bbox": [
+    479,
+    498,
+    580,
+    528
+   ],
+   "text": "layanan.",
+   "confidence": 1.0
+  },
+  {
+   "page": 10,
+   "bbox": [
+    449,
+    535,
+    1133,
+    570
+   ],
+   "text": "(3) Penyelenggara wajib menyelesaikan setiap pengaduan paling",
+   "confidence": 0.998
+  },
+  {
+   "page": 10,
+   "bbox": [
+    480,
+    572,
+    1132,
+    607
+   ],
+   "text": "lambat 60 (enam puluh) hari sejak berkas pengaduan",
+   "confidence": 0.987
+  },
+  {
+   "page": 10,
+   "bbox": [
+    481,
+    609,
+    701,
+    642
+   ],
+   "text": "dinyatakan lengkap.",
+   "confidence": 1.0
+  },
+  {
+   "page": 10,
+   "bbox": [
+    635,
+    709,
+    801,
+    736
+   ],
+   "text": "Bagian Ketujuh",
+   "confidence": 1.0
+  },
+  {
+   "page": 10,
+   "bbox": [
+    507,
+    745,
+    926,
+    775
+   ],
+   "text": "Kewajiban dan Larangan Bagi Pengelola",
+   "confidence": 1.0
+  },
+  {
+   "page": 10,
+   "bbox": [
+    669,
+    804,
+    767,
+    835
+   ],
+   "text": "Pasal 13",
+   "confidence": 1.0
+  },
+  {
+   "page": 10,
+   "bbox": [
+    449,
+    842,
+    952,
+    874
+   ],
+   "text": "Pengelola wajib memberikan pelayanan dengan:",
+   "confidence": 1.0
+  },
+  {
+   "page": 10,
+   "bbox": [
+    448,
+    880,
+    1133,
+    912
+   ],
+   "text": "a. empati, hormat dan santun, tanpa pamrih, dan tanpa unsur",
+   "confidence": 0.992
+  },
+  {
+   "page": 10,
+   "bbox": [
+    486,
+    918,
+    622,
+    948
+   ],
+   "text": "pemaksaan;",
+   "confidence": 1.0
+  },
+  {
+   "page": 10,
+   "bbox": [
+    449,
+    956,
+    1134,
+    985
+   ],
+   "text": "b. cepat, tepat, terbuka, adil, tidak diskriminatif, dan tidak",
+   "confidence": 0.984
+  },
+  {
+   "page": 10,
+   "bbox": [
+    487,
+    995,
+    678,
+    1022
+   ],
+   "text": "memungut biaya;",
+   "confidence": 0.971
+  },
+  {
+   "page": 10,
+   "bbox": [
+    449,
+    1029,
+    1133,
+    1061
+   ],
+   "text": "c. menjamin kerahasiaan identitas pelapor sesuai dengan",
+   "confidence": 0.995
+  },
+  {
+   "page": 10,
+   "bbox": [
+    487,
+    1069,
+    948,
+    1098
+   ],
+   "text": "ketentuan peraturan perundang-undangan;",
+   "confidence": 0.998
+  },
+  {
+   "page": 10,
+   "bbox": [
+    448,
+    1105,
+    1134,
+    1137
+   ],
+   "text": "d. memberikan penjelasan secara transparan tentang",
+   "confidence": 0.98
+  },
+  {
+   "page": 10,
+   "bbox": [
+    489,
+    1146,
+    1009,
+    1172
+   ],
+   "text": "perkembangan proses pengaduan yang ditangani;",
+   "confidence": 0.998
+  },
+  {
+   "page": 10,
+   "bbox": [
+    450,
+    1181,
+    1133,
+    1210
+   ],
+   "text": "e. mengedepankan prinsip profesionalitas dan independensi",
+   "confidence": 0.999
+  },
+  {
+   "page": 10,
+   "bbox": [
+    488,
+    1218,
+    844,
+    1247
+   ],
+   "text": "dalam mengelola pengaduan; dan",
+   "confidence": 0.999
+  },
+  {
+   "page": 10,
+   "bbox": [
+    448,
+    1255,
+    1129,
+    1284
+   ],
+   "text": "f. memperhatikan kelompok rentan dan berkebutuhan khusus.",
+   "confidence": 0.991
+  },
+  {
+   "page": 10,
+   "bbox": [
+    671,
+    1343,
+    768,
+    1371
+   ],
+   "text": "Pasal 14",
+   "confidence": 0.999
+  },
+  {
+   "page": 10,
+   "bbox": [
+    452,
+    1383,
+    655,
+    1410
+   ],
+   "text": "Pengelola dilarang:",
+   "confidence": 0.976
+  },
+  {
+   "page": 10,
+   "bbox": [
+    449,
+    1418,
+    1136,
+    1449
+   ],
+   "text": "a. menggunakan fasilitas sarana prasarana pengaduan untuk",
+   "confidence": 0.999
+  },
+  {
+   "page": 10,
+   "bbox": [
+    489,
+    1458,
+    918,
+    1487
+   ],
+   "text": "kepentingan pribadi atau kelompok; dan",
+   "confidence": 0.991
+  },
+  {
+   "page": 10,
+   "bbox": [
+    972,
+    1497,
+    1133,
+    1521
+   ],
+   "text": "b. menerima ...",
+   "confidence": 0.975
+  },
+  {
+   "page": 11,
+   "bbox": [
+    642,
+    278,
+    754,
+    304
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 11,
+   "bbox": [
+    580,
+    297,
+    815,
+    324
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 0.999
+  },
+  {
+   "page": 11,
+   "bbox": [
+    676,
+    348,
+    749,
+    376
+   ],
+   "text": "11 -",
+   "confidence": 0.969
+  },
+  {
+   "page": 11,
+   "bbox": [
+    428,
+    435,
+    1113,
+    468
+   ],
+   "text": "b. menerima imbalan dalam bentuk apapun untuk kegiatan",
+   "confidence": 0.992
+  },
+  {
+   "page": 11,
+   "bbox": [
+    467,
+    476,
+    969,
+    505
+   ],
+   "text": "yang berkaitan dengan pengelolaan pengaduan.",
+   "confidence": 0.999
+  },
+  {
+   "page": 11,
+   "bbox": [
+    603,
+    574,
+    793,
+    601
+   ],
+   "text": "Bagian Kedelapan",
+   "confidence": 1.0
+  },
+  {
+   "page": 11,
+   "bbox": [
+    566,
+    611,
+    831,
+    638
+   ],
+   "text": "Perlindungan Pengaduan",
+   "confidence": 0.987
+  },
+  {
+   "page": 11,
+   "bbox": [
+    649,
+    667,
+    748,
+    698
+   ],
+   "text": "Pasal 15",
+   "confidence": 1.0
+  },
+  {
+   "page": 11,
+   "bbox": [
+    429,
+    706,
+    1112,
+    736
+   ],
+   "text": "(1) Dalam hal diperlukan atau pengadu meminta perlindungan,",
+   "confidence": 0.999
+  },
+  {
+   "page": 11,
+   "bbox": [
+    469,
+    746,
+    1113,
+    772
+   ],
+   "text": "pimpinan penyelenggara wajib memberikan perlindungan",
+   "confidence": 0.99
+  },
+  {
+   "page": 11,
+   "bbox": [
+    467,
+    780,
+    1055,
+    811
+   ],
+   "text": "kepada pengadu selama proses pengelolaan pengaduan.",
+   "confidence": 0.994
+  },
+  {
+   "page": 11,
+   "bbox": [
+    430,
+    817,
+    1115,
+    848
+   ],
+   "text": "(2) Perlindungan sebagaimana dimaksud pada ayat (1) dapat",
+   "confidence": 0.987
+  },
+  {
+   "page": 11,
+   "bbox": [
+    468,
+    856,
+    972,
+    884
+   ],
+   "text": "berupa jaminan kerahasiaan identitas pengadu.",
+   "confidence": 0.994
+  },
+  {
+   "page": 11,
+   "bbox": [
+    651,
+    928,
+    749,
+    959
+   ],
+   "text": "Pasal 16",
+   "confidence": 1.0
+  },
+  {
+   "page": 11,
+   "bbox": [
+    430,
+    967,
+    1114,
+    996
+   ],
+   "text": "Penyelenggara atau atasan dari pihak yang diadukan wajib",
+   "confidence": 0.997
+  },
+  {
+   "page": 11,
+   "bbox": [
+    431,
+    1007,
+    1114,
+    1033
+   ],
+   "text": "memperlakukan pihak yang diadukan sebagai pihak yang tidak",
+   "confidence": 0.993
+  },
+  {
+   "page": 11,
+   "bbox": [
+    431,
+    1043,
+    896,
+    1072
+   ],
+   "text": "bersalah sampai proses pembuktian selesai.",
+   "confidence": 0.988
+  },
+  {
+   "page": 11,
+   "bbox": [
+    598,
+    1142,
+    802,
+    1169
+   ],
+   "text": "Bagian Kesembilan",
+   "confidence": 1.0
+  },
+  {
+   "page": 11,
+   "bbox": [
+    608,
+    1179,
+    791,
+    1206
+   ],
+   "text": "Penilaian Kinerja",
+   "confidence": 1.0
+  },
+  {
+   "page": 11,
+   "bbox": [
+    651,
+    1236,
+    750,
+    1267
+   ],
+   "text": "Pasal 17",
+   "confidence": 1.0
+  },
+  {
+   "page": 11,
+   "bbox": [
+    431,
+    1275,
+    1117,
+    1306
+   ],
+   "text": "(1) Penyelenggara wajib melakukan penilaian kinerja atas",
+   "confidence": 0.983
+  },
+  {
+   "page": 11,
+   "bbox": [
+    463,
+    1313,
+    908,
+    1344
+   ],
+   "text": "pengelolaan pengaduan pelayanan publik.",
+   "confidence": 0.991
+  },
+  {
+   "page": 11,
+   "bbox": [
+    432,
+    1352,
+    1117,
+    1381
+   ],
+   "text": "(2) Penilaian kinerja sebagaimana dimaksud pada ayat (1)",
+   "confidence": 0.977
+  },
+  {
+   "page": 11,
+   "bbox": [
+    464,
+    1389,
+    1118,
+    1419
+   ],
+   "text": "dilakukan dengan menggunakan indikator kinerja",
+   "confidence": 0.979
+  },
+  {
+   "page": 11,
+   "bbox": [
+    464,
+    1428,
+    1117,
+    1457
+   ],
+   "text": "berdasarkan mekanisme dan tata cara pengelolaan",
+   "confidence": 0.975
+  },
+  {
+   "page": 11,
+   "bbox": [
+    463,
+    1464,
+    998,
+    1497
+   ],
+   "text": "pengaduan sebagaimana dimaksud dalam Pasal 8.",
+   "confidence": 0.995
+  },
+  {
+   "page": 11,
+   "bbox": [
+    957,
+    1504,
+    1116,
+    1531
+   ],
+   "text": "(3) Penilaian ...",
+   "confidence": 0.977
+  },
+  {
+   "page": 12,
+   "bbox": [
+    659,
+    263,
+    770,
+    288
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 12,
+   "bbox": [
+    597,
+    280,
+    832,
+    309
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 1.0
+  },
+  {
+   "page": 12,
+   "bbox": [
+    696,
+    331,
+    768,
+    359
+   ],
+   "text": "12 -",
+   "confidence": 0.906
+  },
+  {
+   "page": 12,
+   "bbox": [
+    447,
+    417,
+    1130,
+    451
+   ],
+   "text": "(3) Penilaian kinerja pengelolaan pengaduan dilaksanakan",
+   "confidence": 0.986
+  },
+  {
+   "page": 12,
+   "bbox": [
+    484,
+    455,
+    1130,
+    488
+   ],
+   "text": "dalam rangka penilaian kinerja pelayanan publik secara",
+   "confidence": 0.999
+  },
+  {
+   "page": 12,
+   "bbox": [
+    483,
+    492,
+    625,
+    525
+   ],
+   "text": "menyeluruh.",
+   "confidence": 1.0
+  },
+  {
+   "page": 12,
+   "bbox": [
+    618,
+    581,
+    812,
+    608
+   ],
+   "text": "Bagian Kesepuluh",
+   "confidence": 1.0
+  },
+  {
+   "page": 12,
+   "bbox": [
+    457,
+    615,
+    1070,
+    647
+   ],
+   "text": "Sistem Pengelolaan Pengaduan Pelayanan Publik Nasional",
+   "confidence": 0.999
+  },
+  {
+   "page": 12,
+   "bbox": [
+    666,
+    674,
+    765,
+    705
+   ],
+   "text": "Pasal 18",
+   "confidence": 1.0
+  },
+  {
+   "page": 12,
+   "bbox": [
+    446,
+    712,
+    1130,
+    744
+   ],
+   "text": "(1) Menteri melakukan koordinasi pengelolaan pengaduan",
+   "confidence": 0.99
+  },
+  {
+   "page": 12,
+   "bbox": [
+    485,
+    752,
+    660,
+    778
+   ],
+   "text": "secara nasional.",
+   "confidence": 1.0
+  },
+  {
+   "page": 12,
+   "bbox": [
+    447,
+    787,
+    1131,
+    819
+   ],
+   "text": "(2) Pengelolaan pengaduan secara nasional merupakan integrasi",
+   "confidence": 0.987
+  },
+  {
+   "page": 12,
+   "bbox": [
+    484,
+    826,
+    1130,
+    857
+   ],
+   "text": "pengelolaan pengaduan secara berjenjang pada setiap",
+   "confidence": 0.991
+  },
+  {
+   "page": 12,
+   "bbox": [
+    484,
+    865,
+    1130,
+    894
+   ],
+   "text": "penyelenggara dalam kerangka sistem informasi pelayanan",
+   "confidence": 1.0
+  },
+  {
+   "page": 12,
+   "bbox": [
+    482,
+    899,
+    568,
+    934
+   ],
+   "text": "publik.",
+   "confidence": 0.997
+  },
+  {
+   "page": 12,
+   "bbox": [
+    446,
+    940,
+    1130,
+    971
+   ],
+   "text": "(3) Ketentuan mengenai penyelenggaraan pengelolaan penga-",
+   "confidence": 0.999
+  },
+  {
+   "page": 12,
+   "bbox": [
+    484,
+    977,
+    1130,
+    1008
+   ],
+   "text": "duan secara nasional dan integrasi pengelolaan pengaduan",
+   "confidence": 0.997
+  },
+  {
+   "page": 12,
+   "bbox": [
+    487,
+    1018,
+    1130,
+    1044
+   ],
+   "text": "secara berjenjang sebagaimana dimaksud pada ayat (1) dan",
+   "confidence": 0.992
+  },
+  {
+   "page": 12,
+   "bbox": [
+    487,
+    1055,
+    922,
+    1081
+   ],
+   "text": "ayat (2) diatur dengan Peraturan Menteri.",
+   "confidence": 0.999
+  },
+  {
+   "page": 12,
+   "bbox": [
+    624,
+    1139,
+    811,
+    1166
+   ],
+   "text": "Bagian Kesebelas",
+   "confidence": 0.999
+  },
+  {
+   "page": 12,
+   "bbox": [
+    565,
+    1177,
+    867,
+    1205
+   ],
+   "text": "Pembinaan dan Pengawasan",
+   "confidence": 1.0
+  },
+  {
+   "page": 12,
+   "bbox": [
+    669,
+    1235,
+    765,
+    1263
+   ],
+   "text": "Pasal 19",
+   "confidence": 1.0
+  },
+  {
+   "page": 12,
+   "bbox": [
+    449,
+    1273,
+    1132,
+    1302
+   ],
+   "text": "(1) Pimpinan kementerian/lembaga atau pemerintah daerah",
+   "confidence": 0.982
+  },
+  {
+   "page": 12,
+   "bbox": [
+    480,
+    1312,
+    1134,
+    1341
+   ],
+   "text": "melakukan pembinaan dan pengawasan pelaksanaan",
+   "confidence": 0.978
+  },
+  {
+   "page": 12,
+   "bbox": [
+    480,
+    1350,
+    1133,
+    1379
+   ],
+   "text": "pengelolaan pengaduan pelayanan publik dalam lingkup",
+   "confidence": 0.992
+  },
+  {
+   "page": 12,
+   "bbox": [
+    480,
+    1389,
+    822,
+    1418
+   ],
+   "text": "tanggung jawab masing-masing.",
+   "confidence": 0.999
+  },
+  {
+   "page": 12,
+   "bbox": [
+    954,
+    1426,
+    1133,
+    1456
+   ],
+   "text": "(2) Pembinaan ...",
+   "confidence": 0.993
+  },
+  {
+   "page": 13,
+   "bbox": [
+    642,
+    268,
+    752,
+    291
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 13,
+   "bbox": [
+    578,
+    284,
+    813,
+    313
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 0.985
+  },
+  {
+   "page": 13,
+   "bbox": [
+    679,
+    335,
+    718,
+    362
+   ],
+   "text": "13",
+   "confidence": 1.0
+  },
+  {
+   "page": 13,
+   "bbox": [
+    427,
+    420,
+    1113,
+    458
+   ],
+   "text": "(2) Pembinaan dan pengawasan pelaksanaan pengelolaan",
+   "confidence": 0.987
+  },
+  {
+   "page": 13,
+   "bbox": [
+    459,
+    461,
+    1113,
+    494
+   ],
+   "text": "pengaduan pelayanan publik sebagaimana dimaksud pada",
+   "confidence": 0.999
+  },
+  {
+   "page": 13,
+   "bbox": [
+    459,
+    497,
+    1114,
+    534
+   ],
+   "text": "ayat (1) dikoordinasikan oleh penanggung jawab",
+   "confidence": 0.972
+  },
+  {
+   "page": 13,
+   "bbox": [
+    460,
+    536,
+    1114,
+    569
+   ],
+   "text": "penyelenggaraan pelayanan publik pada masing-masing",
+   "confidence": 0.998
+  },
+  {
+   "page": 13,
+   "bbox": [
+    461,
+    574,
+    959,
+    603
+   ],
+   "text": "kementerian/lembaga atau pemerintah daerah.",
+   "confidence": 0.998
+  },
+  {
+   "page": 13,
+   "bbox": [
+    429,
+    610,
+    1113,
+    643
+   ],
+   "text": "(3) Menteri melakukan pembinaan dan pengawasan terhadap",
+   "confidence": 0.996
+  },
+  {
+   "page": 13,
+   "bbox": [
+    461,
+    649,
+    1114,
+    680
+   ],
+   "text": "pelaksanaan pengelolaan pengaduan pelayanan publik dalam",
+   "confidence": 0.998
+  },
+  {
+   "page": 13,
+   "bbox": [
+    462,
+    688,
+    1114,
+    717
+   ],
+   "text": "rangka penyelenggaraan sistem informasi pelayanan publik",
+   "confidence": 0.998
+  },
+  {
+   "page": 13,
+   "bbox": [
+    463,
+    725,
+    638,
+    751
+   ],
+   "text": "secara nasional.",
+   "confidence": 1.0
+  },
+  {
+   "page": 13,
+   "bbox": [
+    430,
+    759,
+    1117,
+    794
+   ],
+   "text": "(4) Menteri menyusun road map pengembangan sistem",
+   "confidence": 0.973
+  },
+  {
+   "page": 13,
+   "bbox": [
+    464,
+    801,
+    721,
+    827
+   ],
+   "text": "pengelolaan pengaduan.",
+   "confidence": 0.982
+  },
+  {
+   "page": 13,
+   "bbox": [
+    431,
+    835,
+    1114,
+    866
+   ],
+   "text": "(5) Ketentuan lebih lanjut mengenai pembinaan, pengawasan,",
+   "confidence": 0.998
+  },
+  {
+   "page": 13,
+   "bbox": [
+    462,
+    871,
+    1116,
+    903
+   ],
+   "text": "dan penyusunan road map pengembangan sistem",
+   "confidence": 0.987
+  },
+  {
+   "page": 13,
+   "bbox": [
+    463,
+    911,
+    1115,
+    940
+   ],
+   "text": "pengelolaan pengaduan sebagaimana dimaksud pada ayat (2)",
+   "confidence": 0.999
+  },
+  {
+   "page": 13,
+   "bbox": [
+    465,
+    949,
+    948,
+    975
+   ],
+   "text": "dan ayat (3) diatur dengan Peraturan Menteri.",
+   "confidence": 0.996
+  },
+  {
+   "page": 13,
+   "bbox": [
+    660,
+    1028,
+    744,
+    1056
+   ],
+   "text": "BAB III",
+   "confidence": 0.995
+  },
+  {
+   "page": 13,
+   "bbox": [
+    577,
+    1067,
+    828,
+    1093
+   ],
+   "text": "KETENTUAN PENUTUP",
+   "confidence": 1.0
+  },
+  {
+   "page": 13,
+   "bbox": [
+    654,
+    1125,
+    752,
+    1156
+   ],
+   "text": "Pasal 20",
+   "confidence": 1.0
+  },
+  {
+   "page": 13,
+   "bbox": [
+    435,
+    1166,
+    1118,
+    1192
+   ],
+   "text": "Pada saat mulai berlakunya Peraturan Presiden ini, dalam",
+   "confidence": 0.982
+  },
+  {
+   "page": 13,
+   "bbox": [
+    435,
+    1205,
+    871,
+    1230
+   ],
+   "text": "jangka waktu paling lama 1 (satu) tahun:",
+   "confidence": 0.999
+  },
+  {
+   "page": 13,
+   "bbox": [
+    434,
+    1239,
+    1119,
+    1270
+   ],
+   "text": "a. penyelenggara wajib menyediakan sarana pengaduan,",
+   "confidence": 0.977
+  },
+  {
+   "page": 13,
+   "bbox": [
+    469,
+    1278,
+    1122,
+    1307
+   ],
+   "text": "mekanisme dan tata cara pengelolaan pengaduan, serta",
+   "confidence": 0.994
+  },
+  {
+   "page": 13,
+   "bbox": [
+    469,
+    1317,
+    1069,
+    1343
+   ],
+   "text": "menetapkan pengelola pengaduan pelayanan publik; dan",
+   "confidence": 0.993
+  },
+  {
+   "page": 13,
+   "bbox": [
+    436,
+    1352,
+    1122,
+    1382
+   ],
+   "text": "b. Menteri menyusun road map penerapan sistem pengelolaan",
+   "confidence": 1.0
+  },
+  {
+   "page": 13,
+   "bbox": [
+    471,
+    1392,
+    694,
+    1419
+   ],
+   "text": "pengaduan nasional.",
+   "confidence": 1.0
+  },
+  {
+   "page": 13,
+   "bbox": [
+    658,
+    1464,
+    755,
+    1495
+   ],
+   "text": "Pasal 21",
+   "confidence": 1.0
+  },
+  {
+   "page": 13,
+   "bbox": [
+    437,
+    1503,
+    1119,
+    1534
+   ],
+   "text": "Peraturan Presiden ini mulai berlaky pada tanggal diundangkan.",
+   "confidence": 0.991
+  },
+  {
+   "page": 13,
+   "bbox": [
+    1034,
+    1553,
+    1125,
+    1584
+   ],
+   "text": "Agar ...",
+   "confidence": 0.942
+  },
+  {
+   "page": 14,
+   "bbox": [
+    669,
+    290,
+    782,
+    316
+   ],
+   "text": "PRESIDEN",
+   "confidence": 1.0
+  },
+  {
+   "page": 14,
+   "bbox": [
+    606,
+    308,
+    843,
+    336
+   ],
+   "text": "REPUBLIK INDONESIA",
+   "confidence": 0.992
+  },
+  {
+   "page": 14,
+   "bbox": [
+    675,
+    360,
+    777,
+    388
+   ],
+   "text": "- 14 -",
+   "confidence": 0.893
+  },
+  {
+   "page": 14,
+   "bbox": [
+    455,
+    448,
+    1139,
+    480
+   ],
+   "text": "Agar setiap orang mengetahuinya, memerintahkan",
+   "confidence": 1.0
+  },
+  {
+   "page": 14,
+   "bbox": [
+    454,
+    486,
+    1140,
+    518
+   ],
+   "text": "pengundangan Peraturan Presiden ini dengan penempatannya",
+   "confidence": 0.999
+  },
+  {
+   "page": 14,
+   "bbox": [
+    454,
+    522,
+    930,
+    553
+   ],
+   "text": "dalam Lembaran Negara Republik Indonesia.",
+   "confidence": 0.999
+  },
+  {
+   "page": 14,
+   "bbox": [
+    704,
+    638,
+    939,
+    664
+   ],
+   "text": "Ditetapkan di Jakarta",
+   "confidence": 0.998
+  },
+  {
+   "page": 14,
+   "bbox": [
+    704,
+    676,
+    1034,
+    705
+   ],
+   "text": "pada tanggal 6 Desember 2013",
+   "confidence": 0.993
+  },
+  {
+   "page": 14,
+   "bbox": [
+    702,
+    713,
+    1075,
+    740
+   ],
+   "text": "PRESIDEN REPUBLIK INDONESIA,",
+   "confidence": 0.988
+  },
+  {
+   "page": 14,
+   "bbox": [
+    814,
+    773,
+    857,
+    800
+   ],
+   "text": "ttd.",
+   "confidence": 1.0
+  },
+  {
+   "page": 14,
+   "bbox": [
+    702,
+    833,
+    1133,
+    859
+   ],
+   "text": "DR. H. SUSILO BAMBANG YUDHOYONO",
+   "confidence": 0.999
+  },
+  {
+   "page": 14,
+   "bbox": [
+    303,
+    909,
+    563,
+    936
+   ],
+   "text": "Diundangkan di Jakarta",
+   "confidence": 1.0
+  },
+  {
+   "page": 14,
+   "bbox": [
+    300,
+    944,
+    632,
+    976
+   ],
+   "text": "pada tanggal 6 Desember 2013",
+   "confidence": 1.0
+  },
+  {
+   "page": 14,
+   "bbox": [
+    301,
+    984,
+    786,
+    1010
+   ],
+   "text": "MENTERI HUKUM DAN HAK ASASI MANUSIA",
+   "confidence": 0.991
+  },
+  {
+   "page": 14,
+   "bbox": [
+    412,
+    1021,
+    668,
+    1049
+   ],
+   "text": "REPUBLIK INDONESIA,",
+   "confidence": 1.0
+  },
+  {
+   "page": 14,
+   "bbox": [
+    511,
+    1079,
+    556,
+    1109
+   ],
+   "text": "ttd.",
+   "confidence": 0.999
+  },
+  {
+   "page": 14,
+   "bbox": [
+    425,
+    1142,
+    626,
+    1165
+   ],
+   "text": "AMIR SYAMSUDIN",
+   "confidence": 1.0
+  },
+  {
+   "page": 14,
+   "bbox": [
+    297,
+    1214,
+    1053,
+    1241
+   ],
+   "text": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 191",
+   "confidence": 0.993
+  },
+  {
+   "page": 14,
+   "bbox": [
+    309,
+    1292,
+    631,
+    1319
+   ],
+   "text": "Salinan sesuai dengan aslinya",
+   "confidence": 1.0
+  },
+  {
+   "page": 14,
+   "bbox": [
+    325,
+    1324,
+    616,
+    1347
+   ],
+   "text": "SEKRETARIAT KABINET RI",
+   "confidence": 0.985
+  },
+  {
+   "page": 14,
+   "bbox": [
+    305,
+    1354,
+    633,
+    1383
+   ],
+   "text": "Deputi Bidang Politik, Hukum,",
+   "confidence": 0.998
+  },
+  {
+   "page": 14,
+   "bbox": [
+    382,
+    1379,
+    555,
+    1408
+   ],
+   "text": "dan Keamanan,",
+   "confidence": 1.0
+  },
+  {
+   "page": 14,
+   "bbox": [
+    412,
+    1426,
+    439,
+    1446
+   ],
+   "text": "e",
+   "confidence": 0.907
+  },
+  {
+   "page": 14,
+   "bbox": [
+    380,
+    1513,
+    557,
+    1540
+   ],
+   "text": "Bistok Simbolon",
+   "confidence": 1.0
+  }
+ ],
+ "visuals": [
+  {
+   "id": "perpres-76-2013-v01",
+   "kind": "emblem",
+   "description": "Simbol berbentuk bintang lima di tengah, dikelilingi oleh dua cabang daun yang saling menyilang di bawahnya, dengan pola geometris di sebelah kiri.",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regions": [
+    {
+     "page": 1,
+     "bbox": [
+      640,
+      105,
+      797,
+      279
+     ]
+    },
+    {
+     "page": 2,
+     "bbox": [
+      619,
+      103,
+      775,
+      260
+     ]
+    },
+    {
+     "page": 3,
+     "bbox": [
+      579,
+      103,
+      764,
+      259
+     ]
+    },
+    {
+     "page": 4,
+     "bbox": [
+      614,
+      98,
+      769,
+      255
+     ]
+    },
+    {
+     "page": 5,
+     "bbox": [
+      601,
+      111,
+      768,
+      268
+     ]
+    },
+    {
+     "page": 6,
+     "bbox": [
+      603,
+      112,
+      763,
+      270
+     ]
+    },
+    {
+     "page": 7,
+     "bbox": [
+      604,
+      110,
+      763,
+      266
+     ]
+    },
+    {
+     "page": 8,
+     "bbox": [
+      635,
+      108,
+      790,
+      265
+     ]
+    },
+    {
+     "page": 9,
+     "bbox": [
+      617,
+      91,
+      771,
+      247
+     ]
+    },
+    {
+     "page": 10,
+     "bbox": [
+      636,
+      96,
+      792,
+      254
+     ]
+    },
+    {
+     "page": 11,
+     "bbox": [
+      615,
+      109,
+      771,
+      266
+     ]
+    },
+    {
+     "page": 12,
+     "bbox": [
+      632,
+      92,
+      789,
+      250
+     ]
+    },
+    {
+     "page": 13,
+     "bbox": [
+      613,
+      97,
+      770,
+      254
+     ]
+    },
+    {
+     "page": 14,
+     "bbox": [
+      643,
+      116,
+      805,
+      276
+     ]
+    }
+   ],
+   "crop": "crops/v01.png"
+  },
+  {
+   "id": "perpres-76-2013-v02",
+   "kind": "initials",
+   "description": "Tanda tangan tangan yang terdiri dari garis-garis berbentuk huruf L yang dihubungkan secara artistik.",
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "regions": [
+    {
+     "page": 1,
+     "bbox": [
+      748,
+      1472,
+      826,
+      1565
+     ]
+    },
+    {
+     "page": 2,
+     "bbox": [
+      770,
+      1553,
+      828,
+      1645
+     ]
+    },
+    {
+     "page": 3,
+     "bbox": [
+      709,
+      1464,
+      797,
+      1574
+     ]
+    },
+    {
+     "page": 4,
+     "bbox": [
+      781,
+      1436,
+      892,
+      1536
+     ]
+    },
+    {
+     "page": 5,
+     "bbox": [
+      736,
+      1565,
+      830,
+      1655
+     ]
+    },
+    {
+     "page": 6,
+     "bbox": [
+      698,
+      1439,
+      788,
+      1539
+     ]
+    },
+    {
+     "page": 7,
+     "bbox": [
+      732,
+      1462,
+      833,
+      1576
+     ]
+    },
+    {
+     "page": 8,
+     "bbox": [
+      796,
+      1506,
+      890,
+      1600
+     ]
+    },
+    {
+     "page": 9,
+     "bbox": [
+      741,
+      1477,
+      823,
+      1581
+     ]
+    },
+    {
+     "page": 10,
+     "bbox": [
+      781,
+      1476,
+      887,
+      1568
+     ]
+    },
+    {
+     "page": 11,
+     "bbox": [
+      735,
+      1486,
+      836,
+      1591
+     ]
+    },
+    {
+     "page": 12,
+     "bbox": [
+      746,
+      1407,
+      843,
+      1527
+     ]
+    },
+    {
+     "page": 13,
+     "bbox": [
+      768,
+      1523,
+      836,
+      1623
+     ]
+    }
+   ],
+   "crop": "crops/v02.png"
+  },
+  {
+   "id": "perpres-76-2013-v03",
+   "kind": "stamp_and_signature",
+   "description": "Tanda tangan tangan yang terlihat di atas stempel bulat dengan gambar burung.",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "page": 14,
+     "bbox": [
+      228,
+      1381,
+      647,
+      1522
+     ]
+    }
+   ],
+   "crop": "crops/v03.png"
+  }
+ ],
+ "chunks": [
+  {
+   "id": "perpres-76-2013-t001",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Judul",
+   "parent": "Judul",
+   "heading": "",
+   "text": "PERATURAN PRESIDEN REPUBLIK INDONESIA NOMOR 76 TAHUN 2013 TENTANG PENGELOLAAN PENGADUAN PELAYANAN PUBLIK DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA,",
+   "regions": [
+    {
+     "page": 1,
+     "bbox": [
+      452,
+      371,
+      992,
+      664
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.98
+  },
+  {
+   "id": "perpres-76-2013-t002",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Menimbang",
+   "parent": "Menimbang",
+   "heading": "Pembukaan",
+   "text": "Menimbang : a. bahwa sesuai dengan ketentuan Pasal 36 dan Pasal 37 Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik diwajibkan bagi penyelenggara pelayanan publik untuk menyediakan sarana pengaduan dan menugaskan Pelaksana yang kompeten dalam pengelolaan pengaduan;\nb. bahwa pembentukan sarana pengaduan dan penugasan kepada pengelola pengaduan pelayanan publik bertujuan untuk memenuhi kebutuhan masyarakat dalam memperoleh pelayanan publik yang berkualitas, wajar, dan adil;\nc. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan b, perlu menetapkan Peraturan Presiden tentang Pengelolaan Pengaduan Pelayanan Publik;",
+   "regions": [
+    {
+     "page": 1,
+     "bbox": [
+      304,
+      710,
+      1141,
+      1231
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.972
+  },
+  {
+   "id": "perpres-76-2013-t003",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Mengingat",
+   "parent": "Mengingat",
+   "heading": "Pembukaan",
+   "text": "Mengingat : 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah dua kali diubah, terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Pemerintah Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844); 3. Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 139, Tambahan Lembaran Negara Republik Indonesia Nomor 4899); 4. Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 112, Tambahan Lembaran Negara Republik Indonesia Nomor 5038); 5. Peraturan Pemerintah Nomor 96 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 25 tahun 2009 tentang Pelayanan Publik (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 215, Tambahan Lembaran Negara Republik Indonesia Nomor 5357);",
+   "regions": [
+    {
+     "page": 1,
+     "bbox": [
+      303,
+      1261,
+      1142,
+      1483
+     ]
+    },
+    {
+     "page": 2,
+     "bbox": [
+      459,
+      430,
+      1124,
+      1100
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.962
+  },
+  {
+   "id": "perpres-76-2013-t004",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Memutuskan",
+   "parent": "Memutuskan",
+   "heading": "Pembukaan",
+   "text": "MEMUTUSKAN :",
+   "regions": [
+    {
+     "page": 2,
+     "bbox": [
+      619,
+      1172,
+      798,
+      1198
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.981
+  },
+  {
+   "id": "perpres-76-2013-t005",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Menetapkan",
+   "parent": "Menetapkan",
+   "heading": "Pembukaan",
+   "text": "Menetapkan : PERATURAN PRESIDEN TENTANG PENGELOLAAN PENGADUAN PELAYANAN PUBLIK.",
+   "regions": [
+    {
+     "page": 2,
+     "bbox": [
+      292,
+      1217,
+      1126,
+      1284
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.992
+  },
+  {
+   "id": "perpres-76-2013-t006",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "Dalam Peraturan Presiden ini yang dimaksud dengan:",
+   "regions": [
+    {
+     "page": 2,
+     "bbox": [
+      445,
+      1497,
+      1013,
+      1525
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.981
+  },
+  {
+   "id": "perpres-76-2013-t007",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 1",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "1. Pelayanan publik adalah kegiatan atau rangkaian kegiatan dalam rangka pemenuhan kebutuhan pelayanan sesuai dengan peraturan perundang-undangan bagi setiap warga Negara dan penduduk atas barang, jasa, dan/atau pelayanan administratif yang disediakan oleh penyelenggara pelayanan publik.",
+   "regions": [
+    {
+     "page": 2,
+     "bbox": [
+      445,
+      1534,
+      1129,
+      1564
+     ]
+    },
+    {
+     "page": 3,
+     "bbox": [
+      462,
+      440,
+      1110,
+      620
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.99
+  },
+  {
+   "id": "perpres-76-2013-t008",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 2",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "2. Penyelenggara pelayanan publik yang selanjutnya disebut Penyelenggara adalah setiap institusi penyelenggara negara, korporasi, lembaga independen yang dibentuk berdasarkan undang-undang untuk kegiatan pelayanan publik, dan badan hukum lain yang dibentuk semata-mata untuk kegiatan pelayanan publik.",
+   "regions": [
+    {
+     "page": 3,
+     "bbox": [
+      425,
+      639,
+      1111,
+      852
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.988
+  },
+  {
+   "id": "perpres-76-2013-t009",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 3",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "3. Organisasi penyelenggara pelayanan publik yang selanjutnya disebut Organisasi Penyelenggara adalah satuan kerja penyelenggara pelayanan publik yang berada di lingkungan institusi penyelenggara negara, korporasi, lembaga independen yang dibentuk berdasarkan undang-undang untuk kegiatan pelayanan publik, dan badan hukum lain yang dibentuk semata-mata untuk kegiatan pelayanan publik.",
+   "regions": [
+    {
+     "page": 3,
+     "bbox": [
+      426,
+      873,
+      1113,
+      1170
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.982
+  },
+  {
+   "id": "perpres-76-2013-t010",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 4",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "4. Pelaksana pelayanan publik yang selanjutnya disebut Pelaksana adalah pejabat, pegawai, petugas, dan setiap orang yang bekerja di dalam organisasi penyelenggara yang bertugas melaksanakan tindakan atau serangkaian tindakan pelayanan publik.",
+   "regions": [
+    {
+     "page": 3,
+     "bbox": [
+      426,
+      1182,
+      1116,
+      1368
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.985
+  },
+  {
+   "id": "perpres-76-2013-t011",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 5",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "5. Pengelolaan pengaduan adalah kegiatan penanganan pengaduan sesuai dengan mekanisme dan tata cara pengelolaan pengaduan.",
+   "regions": [
+    {
+     "page": 3,
+     "bbox": [
+      429,
+      1385,
+      1118,
+      1493
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.972
+  },
+  {
+   "id": "perpres-76-2013-t012",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 6",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "6. Pengelola pengaduan pelayanan publik yang selanjutnya disebut Pengelola adalah pejabat, pegawai, atau orang yang ditugaskan oleh penyelenggara untuk mengelola pengaduan masyarakat pada setiap penyelenggara pelayanan publik.",
+   "regions": [
+    {
+     "page": 4,
+     "bbox": [
+      431,
+      447,
+      1114,
+      589
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.991
+  },
+  {
+   "id": "perpres-76-2013-t013",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 7",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "7. Pengadu adalah seluruh pihak baik warga negara maupun penduduk baik orang perseorangan, kelompok maupun badan hukum yang menyampaikan pengaduan kepada pengelola pengaduan pelayanan publik.",
+   "regions": [
+    {
+     "page": 4,
+     "bbox": [
+      434,
+      618,
+      1114,
+      759
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.979
+  },
+  {
+   "id": "perpres-76-2013-t014",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 8",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "8. Pengaduan adalah penyampaian keluhan yang disampaikan pengadu kepada pengelola pengaduan pelayanan publik atas pelayanan pelaksana yang tidak sesuai dengan standar pelayanan, atau pengabaian kewajiban dan/atau pelanggaran larangan oleh penyelenggara.",
+   "regions": [
+    {
+     "page": 4,
+     "bbox": [
+      434,
+      790,
+      1116,
+      968
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.962
+  },
+  {
+   "id": "perpres-76-2013-t015",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 9",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "9. Standar pelayanan adalah tolok ukur yang dipergunakan sebagai pedoman penyelenggaraan pelayanan dan acuan penilaian kualitas pelayanan sebagai kewajiban dan janji penyelengara kepada masyarakat dalam rangka pelayanan yang berkualitas, cepat, mudah, terjangkau, dan terukur.",
+   "regions": [
+    {
+     "page": 4,
+     "bbox": [
+      434,
+      997,
+      1116,
+      1179
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.988
+  },
+  {
+   "id": "perpres-76-2013-t016",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 10",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "10. Sarana pengaduan adalah tempat atau ruangan dan segala kelengkapannya yang disediakan secara khusus untuk menerima pengaduan dari pengadu atau penerima pelayanan.",
+   "regions": [
+    {
+     "page": 4,
+     "bbox": [
+      438,
+      1209,
+      1119,
+      1352
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.967
+  },
+  {
+   "id": "perpres-76-2013-t017",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 1 angka 11",
+   "parent": "Pasal 1",
+   "heading": "BAB I KETENTUAN UMUM",
+   "text": "11. Menteri adalah menteri yang bertanggung jawab di bidang pendayagunaan aparatur negara reformasi birokrasi.",
+   "regions": [
+    {
+     "page": 4,
+     "bbox": [
+      437,
+      1379,
+      1119,
+      1447
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.988
+  },
+  {
+   "id": "perpres-76-2013-t018",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 2 ayat (1)",
+   "parent": "Pasal 2",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesatu Hak Pengadu dan Kewajiban Penyelenggara",
+   "text": "(1)Pengadu mempunyai hak untuk menyampaikan pengaduan atas pelayanan pelaksana yang tidak sesuai dengan standar pelayanan atau pengabaian kewajiban dan/atau pelanggaran larangan oleh penyelenggara.",
+   "regions": [
+    {
+     "page": 5,
+     "bbox": [
+      431,
+      685,
+      1116,
+      828
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.979
+  },
+  {
+   "id": "perpres-76-2013-t019",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 2 ayat (2)",
+   "parent": "Pasal 2",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesatu Hak Pengadu dan Kewajiban Penyelenggara",
+   "text": "(2) Dalam pengelolaan pengaduan, penyelenggara wajib:\na. mengumumkan nama dan alamat kantor penanggung jawab pengelola pengaduan;\nb. mensosialisasikan mekanisme dan prosedur pengelolaan pengaduan;\nc. menerima, menanggapi, memproses, dan menyelesaikan setiap pengaduan;\nd. menyalurkan pengaduan yang bukan kewenangannya kepada penyelenggara la n yang berwenang;\ne. melakukan pencatatan dan pelaporan pengelolaan pengaduan; dan\nf. melakukan pemantauan dan evaluasi atas pengelolaan pengaduan.",
+   "regions": [
+    {
+     "page": 5,
+     "bbox": [
+      433,
+      845,
+      1120,
+      1331
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.974
+  },
+  {
+   "id": "perpres-76-2013-t020",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 3 ayat (1)",
+   "parent": "Pasal 3",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedua Sarana Pengaduan",
+   "text": "(1) Setiap penyelenggara wajib menyediakan sarana pengaduan untuk mengelola pengaduan pelayanan publik.",
+   "regions": [
+    {
+     "page": 5,
+     "bbox": [
+      437,
+      1508,
+      1122,
+      1576
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.995
+  },
+  {
+   "id": "perpres-76-2013-t021",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 3 ayat (2)",
+   "parent": "Pasal 3",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedua Sarana Pengaduan",
+   "text": "(2) Penyediaan sarana pengaduan sebagaimana dimaksud pada ayat (1) memperhatikan kepentingan kelompok rentan atau berkebutuhan khusus.",
+   "regions": [
+    {
+     "page": 6,
+     "bbox": [
+      425,
+      441,
+      1108,
+      543
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.996
+  },
+  {
+   "id": "perpres-76-2013-t022",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 4",
+   "parent": "Pasal 4",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedua Sarana Pengaduan",
+   "text": "Pada setiap sarana pengaduan harus tersedia informasi tentang mekanisme atau tata cara pengaduan secara langsung, tidak langsung, dan/atau elektronik yang mudah diperoleh dan dipahami oleh penerima pelayanan.",
+   "regions": [
+    {
+     "page": 6,
+     "bbox": [
+      425,
+      627,
+      1110,
+      770
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.996
+  },
+  {
+   "id": "perpres-76-2013-t023",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 5 ayat (1)",
+   "parent": "Pasal 5",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedua Sarana Pengaduan",
+   "text": "(1) Penyelenggara wajib menyediakan formulir pengaduan yang memuat sekurang-kurangnya:\na. identitas pengadu yang terdiri atas nama dan alamat lengkap;\nb. uraian keluhan atas pelayanan; dan\nc. tempat, waktu penyampaian, dan tanda tangan.",
+   "regions": [
+    {
+     "page": 6,
+     "bbox": [
+      427,
+      854,
+      1112,
+      1071
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.98
+  },
+  {
+   "id": "perpres-76-2013-t024",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 5 ayat (2)",
+   "parent": "Pasal 5",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedua Sarana Pengaduan",
+   "text": "(2) Formulir sebagaimana dimaksud pada ayat (1) digunakan untuk pengaduan yang disampaikan secara langsung.",
+   "regions": [
+    {
+     "page": 6,
+     "bbox": [
+      427,
+      1079,
+      1111,
+      1147
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.992
+  },
+  {
+   "id": "perpres-76-2013-t025",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 5 ayat (3)",
+   "parent": "Pasal 5",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedua Sarana Pengaduan",
+   "text": "(3) Penyelenggara wajib menyediakan kotak pengaduan untuk pengaduan yang disampaikan secara tidak langsung.",
+   "regions": [
+    {
+     "page": 6,
+     "bbox": [
+      428,
+      1154,
+      1112,
+      1224
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.99
+  },
+  {
+   "id": "perpres-76-2013-t026",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 5 ayat (4)",
+   "parent": "Pasal 5",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedua Sarana Pengaduan",
+   "text": "(4) Penyelenggara dapat menyediakan media untuk pengaduan yang disampaikan secara elektronik antara lain surat elektronik, pesan layanan singkat, dan telepon.",
+   "regions": [
+    {
+     "page": 6,
+     "bbox": [
+      428,
+      1230,
+      1114,
+      1336
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.987
+  },
+  {
+   "id": "perpres-76-2013-t027",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 6 ayat (1)",
+   "parent": "Pasal 6",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedua Sarana Pengaduan",
+   "text": "(1) Formulir sebagaimana dimaksud dalam Pasal 5 ayat (1) wajib diisi oleh pengadu.",
+   "regions": [
+    {
+     "page": 6,
+     "bbox": [
+      430,
+      1419,
+      1113,
+      1487
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.983
+  },
+  {
+   "id": "perpres-76-2013-t028",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 6 ayat (2)",
+   "parent": "Pasal 6",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedua Sarana Pengaduan",
+   "text": "(2) Dalam hal pengadu tidak mampu menulis dan/atau membaca, pengelola wajib membantu mengisi formulir.",
+   "regions": [
+    {
+     "page": 7,
+     "bbox": [
+      425,
+      437,
+      1107,
+      505
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.989
+  },
+  {
+   "id": "perpres-76-2013-t029",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 7 ayat (1)",
+   "parent": "Pasal 7",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Ketiga Pengelola",
+   "text": "(1) Setiap penyelenggara wajib memberi tugas kepada pengelola yang kompeten untuk melaksanakan fungsi pengelolaan pengaduan.",
+   "regions": [
+    {
+     "page": 7,
+     "bbox": [
+      426,
+      695,
+      1108,
+      800
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.99
+  },
+  {
+   "id": "perpres-76-2013-t030",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 7 ayat (2)",
+   "parent": "Pasal 7",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Ketiga Pengelola",
+   "text": "(2) Pengelola sebagaimana dimaksud pada ayat (1) berasal dari lingkungan penyelenggara yang diangkat sesuai dengan ketentuan peraturan perundang-undangan.",
+   "regions": [
+    {
+     "page": 7,
+     "bbox": [
+      426,
+      807,
+      1110,
+      909
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.988
+  },
+  {
+   "id": "perpres-76-2013-t031",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 7 ayat (3)",
+   "parent": "Pasal 7",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Ketiga Pengelola",
+   "text": "(3) Pengelola sebagaimana dimaksud pada ayat (2) merupakan pejabat struktural atau fungsional yang memiliki kompetensi sesuai dengan ketentuan peraturan perundang-undangan.",
+   "regions": [
+    {
+     "page": 7,
+     "bbox": [
+      427,
+      918,
+      1111,
+      1021
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.994
+  },
+  {
+   "id": "perpres-76-2013-t032",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 7 ayat (4)",
+   "parent": "Pasal 7",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Ketiga Pengelola",
+   "text": "(4) Dalam hal penyelenggara merupakan korporasi atau badan hukum lain, jabatan pengelola sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+   "regions": [
+    {
+     "page": 7,
+     "bbox": [
+      427,
+      1031,
+      1112,
+      1174
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.983
+  },
+  {
+   "id": "perpres-76-2013-t033",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 7 ayat (5)",
+   "parent": "Pasal 7",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Ketiga Pengelola",
+   "text": "(5) Penyelenggara wajib melakukan pembinaan terhadap pengelola.",
+   "regions": [
+    {
+     "page": 7,
+     "bbox": [
+      427,
+      1181,
+      1111,
+      1253
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.981
+  },
+  {
+   "id": "perpres-76-2013-t034",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 8 ayat (1)",
+   "parent": "Pasal 8",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Keempat Mekanisme Pengelolaan Pengaduan",
+   "text": "(1) Penyelenggara wajib menyusun mekanisme dan tata cara pengelolaan pengaduan.",
+   "regions": [
+    {
+     "page": 7,
+     "bbox": [
+      429,
+      1442,
+      1115,
+      1510
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.99
+  },
+  {
+   "id": "perpres-76-2013-t035",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 8 ayat (2)",
+   "parent": "Pasal 8",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Keempat Mekanisme Pengelolaan Pengaduan",
+   "text": "(2) Mekanisme dan tata cara pengelolaan pengaduan sebagaimana dimaksud pada ayat (1) meliputi:\na. penerimaan, terdiri dari pemeriksaan kelengkapan dokumen pengaduan dan pencatatan serta pemberian tanggapan kepada pengadu.\nb. penelaaahan dan pengklasifikasian, terdiri dari identifikasi masalah, pemeriksaan substansi pengaduan, klarifikasi, evaluasi bukti, dan seleksi.\nc. penyaluran pengaduan yaitu meneruskan pengaduan kepada penyelenggara lain yang berwenang, dalam hal substansi pengaduan tidak menjadi kewenangannya.\nd. penyelesaian pengaduan, terdiri dari penyampaian saran penyelesaian kepada pejabat terkait di lingkungan penyelenggara, pemantauan, pemberian informasi kepada pengadu, pelaporan tindak lanjut, dan pengarsipan.",
+   "regions": [
+    {
+     "page": 8,
+     "bbox": [
+      451,
+      435,
+      1136,
+      993
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.973
+  },
+  {
+   "id": "perpres-76-2013-t036",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 8 ayat (3)",
+   "parent": "Pasal 8",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Keempat Mekanisme Pengelolaan Pengaduan",
+   "text": "(3) Mekanisme dan tata cara pengelolaan pengaduan sebagaimana dimaksud pada ayat (2) disusun dengan memperhatikan kelompok rentan atau berkebutuhan khusus.",
+   "regions": [
+    {
+     "page": 8,
+     "bbox": [
+      454,
+      1002,
+      1136,
+      1141
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.967
+  },
+  {
+   "id": "perpres-76-2013-t037",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 8 ayat (4)",
+   "parent": "Pasal 8",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Keempat Mekanisme Pengelolaan Pengaduan",
+   "text": "(4) Penyelesaian pengaduan dan tindakan korektif harus terbuka bagi publik dan diinformasikan melalui Sistem Informasi Pelayanan Publik pada setiap penyelenggara.",
+   "regions": [
+    {
+     "page": 8,
+     "bbox": [
+      453,
+      1148,
+      1137,
+      1255
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.992
+  },
+  {
+   "id": "perpres-76-2013-t038",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 9 ayat (1)",
+   "parent": "Pasal 9",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kelima Pelaporan, Pemantauan, dan Evaluasi",
+   "text": "(1) Pengelola wajib menyusun dan melaporkan pengelolaan pengaduan kepada penyelenggara secara berkala.",
+   "regions": [
+    {
+     "page": 8,
+     "bbox": [
+      456,
+      1446,
+      1139,
+      1517
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.996
+  },
+  {
+   "id": "perpres-76-2013-t039",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 9 ayat (2)",
+   "parent": "Pasal 9",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kelima Pelaporan, Pemantauan, dan Evaluasi",
+   "text": "(2) Laporan pengelolaan pengaduan sebagaimana dimaksud pada ayat (1) meliputi materi dan kategori pengaduan, waktu penerimaan, status penyelesaian, hasil penanganan, serta tanggapan pengadu.",
+   "regions": [
+    {
+     "page": 9,
+     "bbox": [
+      431,
+      417,
+      1114,
+      560
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.984
+  },
+  {
+   "id": "perpres-76-2013-t040",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 10 ayat (1)",
+   "parent": "Pasal 10",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kelima Pelaporan, Pemantauan, dan Evaluasi",
+   "text": "(1) Penyelenggara wajib melakukan pemantauan dan evaluasi terhadap pengelolaan pengaduan secara berkala sekurang-kurangnya jumlah dan jenis pengaduan yang diterima, penyebab pengaduan, serta penyelesaian terhadap pengaduan.",
+   "regions": [
+    {
+     "page": 9,
+     "bbox": [
+      431,
+      645,
+      1115,
+      827
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.966
+  },
+  {
+   "id": "perpres-76-2013-t041",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 10 ayat (2)",
+   "parent": "Pasal 10",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kelima Pelaporan, Pemantauan, dan Evaluasi",
+   "text": "(2) Hasil pemantauan dan evaluasi wajib ditindaklanjuti oleh penyelenggara untuk peningkatan penyelenggaraan pelayanan publik.",
+   "regions": [
+    {
+     "page": 9,
+     "bbox": [
+      440,
+      834,
+      1116,
+      938
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.975
+  },
+  {
+   "id": "perpres-76-2013-t042",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 11 ayat (1)",
+   "parent": "Pasal 11",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Keenam Penyelesaian Pengaduan",
+   "text": "(1) Penyelesaian pengaduan harus dilaksanakan secara cepat, tepat, tertib, tuntas, dan dapat dipertanggungjawabkan.",
+   "regions": [
+    {
+     "page": 9,
+     "bbox": [
+      432,
+      1131,
+      1116,
+      1203
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.992
+  },
+  {
+   "id": "perpres-76-2013-t043",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 11 ayat (2)",
+   "parent": "Pasal 11",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Keenam Penyelesaian Pengaduan",
+   "text": "(2) Penyelenggara wajib menunjuk pelaksana yang bertanggung jawab atas pelaksanaan tindak lanjut pengaduan yang diterima di lingkungan kerjanya.",
+   "regions": [
+    {
+     "page": 9,
+     "bbox": [
+      435,
+      1212,
+      1119,
+      1314
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.982
+  },
+  {
+   "id": "perpres-76-2013-t044",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 12 ayat (1)",
+   "parent": "Pasal 12",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Keenam Penyelesaian Pengaduan",
+   "text": "(1) Pengaduan dapat dilakukan oleh setiap orang yang dirugikan atau pihak lain yang menerima kuasa untuk mewakilinya.",
+   "regions": [
+    {
+     "page": 9,
+     "bbox": [
+      435,
+      1419,
+      1119,
+      1488
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.999
+  },
+  {
+   "id": "perpres-76-2013-t045",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 12 ayat (2)",
+   "parent": "Pasal 12",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Keenam Penyelesaian Pengaduan",
+   "text": "(2) Pengaduan sebagaimana dimaksud pada ayat (1) dilakukan paling lambat 30 (tiga puluh) hari sejak pengadu menerima layanan.",
+   "regions": [
+    {
+     "page": 10,
+     "bbox": [
+      451,
+      422,
+      1132,
+      528
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.997
+  },
+  {
+   "id": "perpres-76-2013-t046",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 12 ayat (3)",
+   "parent": "Pasal 12",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Keenam Penyelesaian Pengaduan",
+   "text": "(3) Penyelenggara wajib menyelesaikan setiap pengaduan paling lambat 60 (enam puluh) hari sejak berkas pengaduan dinyatakan lengkap.",
+   "regions": [
+    {
+     "page": 10,
+     "bbox": [
+      449,
+      535,
+      1133,
+      642
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.987
+  },
+  {
+   "id": "perpres-76-2013-t047",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 13",
+   "parent": "Pasal 13",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Ketujuh Kewajiban dan Larangan Bagi Pengelola",
+   "text": "Pengelola wajib memberikan pelayanan dengan:\na. empati, hormat dan santun, tanpa pamrih, dan tanpa unsur pemaksaan;\nb. cepat, tepat, terbuka, adil, tidak diskriminatif, dan tidak memungut biaya;\nc. menjamin kerahasiaan identitas pelapor sesuai dengan ketentuan peraturan perundang-undangan;\nd. memberikan penjelasan secara transparan tentang perkembangan proses pengaduan yang ditangani;\ne. mengedepankan prinsip profesionalitas dan independensi dalam mengelola pengaduan; dan\nf. memperhatikan kelompok rentan dan berkebutuhan khusus.",
+   "regions": [
+    {
+     "page": 10,
+     "bbox": [
+      448,
+      842,
+      1134,
+      1284
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.971
+  },
+  {
+   "id": "perpres-76-2013-t048",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 14",
+   "parent": "Pasal 14",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Ketujuh Kewajiban dan Larangan Bagi Pengelola",
+   "text": "Pengelola dilarang:\na. menggunakan fasilitas sarana prasarana pengaduan untuk kepentingan pribadi atau kelompok; dan\nb. menerima imbalan dalam bentuk apapun untuk kegiatan yang berkaitan dengan pengelolaan pengaduan.",
+   "regions": [
+    {
+     "page": 10,
+     "bbox": [
+      449,
+      1383,
+      1136,
+      1487
+     ]
+    },
+    {
+     "page": 11,
+     "bbox": [
+      428,
+      435,
+      1113,
+      505
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.976
+  },
+  {
+   "id": "perpres-76-2013-t049",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 15 ayat (1)",
+   "parent": "Pasal 15",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedelapan Perlindungan Pengaduan",
+   "text": "(1) Dalam hal diperlukan atau pengadu meminta perlindungan, pimpinan penyelenggara wajib memberikan perlindungan kepada pengadu selama proses pengelolaan pengaduan.",
+   "regions": [
+    {
+     "page": 11,
+     "bbox": [
+      429,
+      706,
+      1113,
+      811
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.99
+  },
+  {
+   "id": "perpres-76-2013-t050",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 15 ayat (2)",
+   "parent": "Pasal 15",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedelapan Perlindungan Pengaduan",
+   "text": "(2) Perlindungan sebagaimana dimaksud pada ayat (1) dapat berupa jaminan kerahasiaan identitas pengadu.",
+   "regions": [
+    {
+     "page": 11,
+     "bbox": [
+      430,
+      817,
+      1115,
+      884
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.987
+  },
+  {
+   "id": "perpres-76-2013-t051",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 16",
+   "parent": "Pasal 16",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kedelapan Perlindungan Pengaduan",
+   "text": "Penyelenggara atau atasan dari pihak yang diadukan wajib memperlakukan pihak yang diadukan sebagai pihak yang tidak bersalah sampai proses pembuktian selesai.",
+   "regions": [
+    {
+     "page": 11,
+     "bbox": [
+      430,
+      967,
+      1114,
+      1072
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.988
+  },
+  {
+   "id": "perpres-76-2013-t052",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 17 ayat (1)",
+   "parent": "Pasal 17",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesembilan Penilaian Kinerja",
+   "text": "(1) Penyelenggara wajib melakukan penilaian kinerja atas pengelolaan pengaduan pelayanan publik.",
+   "regions": [
+    {
+     "page": 11,
+     "bbox": [
+      431,
+      1275,
+      1117,
+      1344
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.983
+  },
+  {
+   "id": "perpres-76-2013-t053",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 17 ayat (2)",
+   "parent": "Pasal 17",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesembilan Penilaian Kinerja",
+   "text": "(2) Penilaian kinerja sebagaimana dimaksud pada ayat (1) dilakukan dengan menggunakan indikator kinerja berdasarkan mekanisme dan tata cara pengelolaan pengaduan sebagaimana dimaksud dalam Pasal 8.",
+   "regions": [
+    {
+     "page": 11,
+     "bbox": [
+      432,
+      1352,
+      1118,
+      1497
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.975
+  },
+  {
+   "id": "perpres-76-2013-t054",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 17 ayat (3)",
+   "parent": "Pasal 17",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesembilan Penilaian Kinerja",
+   "text": "(3) Penilaian kinerja pengelolaan pengaduan dilaksanakan dalam rangka penilaian kinerja pelayanan publik secara menyeluruh.",
+   "regions": [
+    {
+     "page": 12,
+     "bbox": [
+      447,
+      417,
+      1130,
+      525
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.986
+  },
+  {
+   "id": "perpres-76-2013-t055",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 18 ayat (1)",
+   "parent": "Pasal 18",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesepuluh Sistem Pengelolaan Pengaduan Pelayanan Publik Nasional",
+   "text": "(1) Menteri melakukan koordinasi pengelolaan pengaduan secara nasional.",
+   "regions": [
+    {
+     "page": 12,
+     "bbox": [
+      446,
+      712,
+      1130,
+      778
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.99
+  },
+  {
+   "id": "perpres-76-2013-t056",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 18 ayat (2)",
+   "parent": "Pasal 18",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesepuluh Sistem Pengelolaan Pengaduan Pelayanan Publik Nasional",
+   "text": "(2) Pengelolaan pengaduan secara nasional merupakan integrasi pengelolaan pengaduan secara berjenjang pada setiap penyelenggara dalam kerangka sistem informasi pelayanan publik.",
+   "regions": [
+    {
+     "page": 12,
+     "bbox": [
+      447,
+      787,
+      1131,
+      934
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.987
+  },
+  {
+   "id": "perpres-76-2013-t057",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 18 ayat (3)",
+   "parent": "Pasal 18",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesepuluh Sistem Pengelolaan Pengaduan Pelayanan Publik Nasional",
+   "text": "(3) Ketentuan mengenai penyelenggaraan pengelolaan pengaduan secara nasional dan integrasi pengelolaan pengaduan secara berjenjang sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Menteri.",
+   "regions": [
+    {
+     "page": 12,
+     "bbox": [
+      446,
+      940,
+      1130,
+      1081
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.992
+  },
+  {
+   "id": "perpres-76-2013-t058",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 19 ayat (1)",
+   "parent": "Pasal 19",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesebelas Pembinaan dan Pengawasan",
+   "text": "(1) Pimpinan kementerian/lembaga atau pemerintah daerah melakukan pembinaan dan pengawasan pelaksanaan pengelolaan pengaduan pelayanan publik dalam lingkup tanggung jawab masing-masing.",
+   "regions": [
+    {
+     "page": 12,
+     "bbox": [
+      449,
+      1273,
+      1134,
+      1418
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.978
+  },
+  {
+   "id": "perpres-76-2013-t059",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 19 ayat (2)",
+   "parent": "Pasal 19",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesebelas Pembinaan dan Pengawasan",
+   "text": "(2) Pembinaan dan pengawasan pelaksanaan pengelolaan pengaduan pelayanan publik sebagaimana dimaksud pada ayat (1) dikoordinasikan oleh penanggung jawab penyelenggaraan pelayanan publik pada masing-masing kementerian/lembaga atau pemerintah daerah.",
+   "regions": [
+    {
+     "page": 13,
+     "bbox": [
+      427,
+      420,
+      1114,
+      603
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.972
+  },
+  {
+   "id": "perpres-76-2013-t060",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 19 ayat (3)",
+   "parent": "Pasal 19",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesebelas Pembinaan dan Pengawasan",
+   "text": "(3) Menteri melakukan pembinaan dan pengawasan terhadap pelaksanaan pengelolaan pengaduan pelayanan publik dalam rangka penyelenggaraan sistem informasi pelayanan publik secara nasional.",
+   "regions": [
+    {
+     "page": 13,
+     "bbox": [
+      429,
+      610,
+      1114,
+      751
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.996
+  },
+  {
+   "id": "perpres-76-2013-t061",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 19 ayat (4)",
+   "parent": "Pasal 19",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesebelas Pembinaan dan Pengawasan",
+   "text": "(4) Menteri menyusun road map pengembangan sistem pengelolaan pengaduan.",
+   "regions": [
+    {
+     "page": 13,
+     "bbox": [
+      430,
+      759,
+      1117,
+      827
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.973
+  },
+  {
+   "id": "perpres-76-2013-t062",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 19 ayat (5)",
+   "parent": "Pasal 19",
+   "heading": "BAB II PENGELOLAAN PENGADUAN > Bagian Kesebelas Pembinaan dan Pengawasan",
+   "text": "(5) Ketentuan lebih lanjut mengenai pembinaan, pengawasan, dan penyusunan road map pengembangan sistem pengelolaan pengaduan sebagaimana dimaksud pada ayat (2) dan ayat (3) diatur dengan Peraturan Menteri.",
+   "regions": [
+    {
+     "page": 13,
+     "bbox": [
+      431,
+      835,
+      1116,
+      975
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.987
+  },
+  {
+   "id": "perpres-76-2013-t063",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 20",
+   "parent": "Pasal 20",
+   "heading": "BAB III KETENTUAN PENUTUP",
+   "text": "Pada saat mulai berlakunya Peraturan Presiden ini, dalam jangka waktu paling lama 1 (satu) tahun:\na. penyelenggara wajib menyediakan sarana pengaduan, mekanisme dan tata cara pengelolaan pengaduan, serta menetapkan pengelola pengaduan pelayanan publik; dan\nb. Menteri menyusun road map penerapan sistem pengelolaan pengaduan nasional.",
+   "regions": [
+    {
+     "page": 13,
+     "bbox": [
+      434,
+      1166,
+      1122,
+      1419
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.977
+  },
+  {
+   "id": "perpres-76-2013-t064",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Pasal 21",
+   "parent": "Pasal 21",
+   "heading": "BAB III KETENTUAN PENUTUP",
+   "text": "Peraturan Presiden ini mulai berlaky pada tanggal diundangkan.",
+   "regions": [
+    {
+     "page": 13,
+     "bbox": [
+      437,
+      1503,
+      1119,
+      1534
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.991
+  },
+  {
+   "id": "perpres-76-2013-t065",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Penutup",
+   "parent": "Penutup",
+   "heading": "Penutup",
+   "text": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.",
+   "regions": [
+    {
+     "page": 14,
+     "bbox": [
+      454,
+      448,
+      1140,
+      553
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.999
+  },
+  {
+   "id": "perpres-76-2013-t066",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Penutup: penetapan",
+   "parent": "Penutup",
+   "heading": "Penutup",
+   "text": "Ditetapkan di Jakarta pada tanggal 6 Desember 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO",
+   "regions": [
+    {
+     "page": 14,
+     "bbox": [
+      702,
+      638,
+      1133,
+      859
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.988
+  },
+  {
+   "id": "perpres-76-2013-t067",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Penutup: pengundangan",
+   "parent": "Penutup",
+   "heading": "Penutup",
+   "text": "Diundangkan di Jakarta pada tanggal 6 Desember 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN",
+   "regions": [
+    {
+     "page": 14,
+     "bbox": [
+      300,
+      909,
+      786,
+      1165
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.991
+  },
+  {
+   "id": "perpres-76-2013-t068",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Penutup: Lembaran Negara",
+   "parent": "Penutup",
+   "heading": "Penutup",
+   "text": "LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 191",
+   "regions": [
+    {
+     "page": 14,
+     "bbox": [
+      297,
+      1214,
+      1053,
+      1241
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.993
+  },
+  {
+   "id": "perpres-76-2013-t069",
+   "doc_id": "perpres-76-2013",
+   "modality": "text",
+   "citation": "Penutup: pengesahan salinan",
+   "parent": "Penutup",
+   "heading": "Penutup",
+   "text": "Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Politik, Hukum, dan Keamanan, Bistok Simbolon",
+   "regions": [
+    {
+     "page": 14,
+     "bbox": [
+      305,
+      1292,
+      633,
+      1540
+     ]
+    }
+   ],
+   "crop": null,
+   "min_confidence": 0.985
+  },
+  {
+   "id": "perpres-76-2013-v01",
+   "doc_id": "perpres-76-2013",
+   "modality": "visual",
+   "citation": "Visual: Lambang negara",
+   "parent": "perpres-76-2013-v01",
+   "heading": "Elemen visual",
+   "text": "Lambang negara di bagian atas halaman 1-14 (setiap halaman). Simbol berbentuk bintang lima di tengah, dikelilingi oleh dua cabang daun yang saling menyilang di bawahnya, dengan pola geometris di sebelah kiri.",
+   "regions": [
+    {
+     "page": 1,
+     "bbox": [
+      640,
+      105,
+      797,
+      279
+     ]
+    },
+    {
+     "page": 2,
+     "bbox": [
+      619,
+      103,
+      775,
+      260
+     ]
+    },
+    {
+     "page": 3,
+     "bbox": [
+      579,
+      103,
+      764,
+      259
+     ]
+    },
+    {
+     "page": 4,
+     "bbox": [
+      614,
+      98,
+      769,
+      255
+     ]
+    },
+    {
+     "page": 5,
+     "bbox": [
+      601,
+      111,
+      768,
+      268
+     ]
+    },
+    {
+     "page": 6,
+     "bbox": [
+      603,
+      112,
+      763,
+      270
+     ]
+    },
+    {
+     "page": 7,
+     "bbox": [
+      604,
+      110,
+      763,
+      266
+     ]
+    },
+    {
+     "page": 8,
+     "bbox": [
+      635,
+      108,
+      790,
+      265
+     ]
+    },
+    {
+     "page": 9,
+     "bbox": [
+      617,
+      91,
+      771,
+      247
+     ]
+    },
+    {
+     "page": 10,
+     "bbox": [
+      636,
+      96,
+      792,
+      254
+     ]
+    },
+    {
+     "page": 11,
+     "bbox": [
+      615,
+      109,
+      771,
+      266
+     ]
+    },
+    {
+     "page": 12,
+     "bbox": [
+      632,
+      92,
+      789,
+      250
+     ]
+    },
+    {
+     "page": 13,
+     "bbox": [
+      613,
+      97,
+      770,
+      254
+     ]
+    },
+    {
+     "page": 14,
+     "bbox": [
+      643,
+      116,
+      805,
+      276
+     ]
+    }
+   ],
+   "crop": "crops/v01.png",
+   "min_confidence": 1.0
+  },
+  {
+   "id": "perpres-76-2013-v02",
+   "doc_id": "perpres-76-2013",
+   "modality": "visual",
+   "citation": "Visual: Paraf tulisan tangan",
+   "parent": "perpres-76-2013-v02",
+   "heading": "Elemen visual",
+   "text": "Paraf tulisan tangan di bagian bawah halaman 1-13. Tanda tangan tangan yang terdiri dari garis-garis berbentuk huruf L yang dihubungkan secara artistik.",
+   "regions": [
+    {
+     "page": 1,
+     "bbox": [
+      748,
+      1472,
+      826,
+      1565
+     ]
+    },
+    {
+     "page": 2,
+     "bbox": [
+      770,
+      1553,
+      828,
+      1645
+     ]
+    },
+    {
+     "page": 3,
+     "bbox": [
+      709,
+      1464,
+      797,
+      1574
+     ]
+    },
+    {
+     "page": 4,
+     "bbox": [
+      781,
+      1436,
+      892,
+      1536
+     ]
+    },
+    {
+     "page": 5,
+     "bbox": [
+      736,
+      1565,
+      830,
+      1655
+     ]
+    },
+    {
+     "page": 6,
+     "bbox": [
+      698,
+      1439,
+      788,
+      1539
+     ]
+    },
+    {
+     "page": 7,
+     "bbox": [
+      732,
+      1462,
+      833,
+      1576
+     ]
+    },
+    {
+     "page": 8,
+     "bbox": [
+      796,
+      1506,
+      890,
+      1600
+     ]
+    },
+    {
+     "page": 9,
+     "bbox": [
+      741,
+      1477,
+      823,
+      1581
+     ]
+    },
+    {
+     "page": 10,
+     "bbox": [
+      781,
+      1476,
+      887,
+      1568
+     ]
+    },
+    {
+     "page": 11,
+     "bbox": [
+      735,
+      1486,
+      836,
+      1591
+     ]
+    },
+    {
+     "page": 12,
+     "bbox": [
+      746,
+      1407,
+      843,
+      1527
+     ]
+    },
+    {
+     "page": 13,
+     "bbox": [
+      768,
+      1523,
+      836,
+      1623
+     ]
+    }
+   ],
+   "crop": "crops/v02.png",
+   "min_confidence": 1.0
+  },
+  {
+   "id": "perpres-76-2013-v03",
+   "doc_id": "perpres-76-2013",
+   "modality": "visual",
+   "citation": "Visual: Stempel dan tanda tangan tulisan tangan",
+   "parent": "perpres-76-2013-v03",
+   "heading": "Elemen visual",
+   "text": "Stempel dan tanda tangan tulisan tangan di bagian bawah halaman 14. Tanda tangan tangan yang terlihat di atas stempel bulat dengan gambar burung. Teks tercetak di sekitarnya: SEKRETARIAT KABINET RI / Deputi Bidang Politik, Hukum, / dan Keamanan, / Bistok Simbolon. Tidak ada tanda tangan tulisan tangan lain yang terdeteksi dalam dokumen ini.",
+   "regions": [
+    {
+     "page": 14,
+     "bbox": [
+      228,
+      1381,
+      647,
+      1522
+     ]
+    }
+   ],
+   "crop": "crops/v03.png",
+   "min_confidence": 1.0
+  }
+ ],
+ "warnings": []
+}

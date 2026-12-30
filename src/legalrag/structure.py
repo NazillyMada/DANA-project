@@ -18,6 +18,13 @@ PAGE_NUMBER = re.compile(r"^\W*\d{1,3}\W*$")
 LETTERHEAD = {"PRESIDEN", "REPUBLIKINDONESIA"}
 PREAMBLE = ("Menimbang", "Mengingat", "MEMUTUSKAN", "Menetapkan")
 CLOSING = re.compile(r"^Agar setiap orang")
+# Each block after the last Pasal has its own signatory, so they are kept apart.
+CLOSING_BLOCKS = {
+    "Ditetapkan di": "Penutup: penetapan",
+    "Diundangkan di": "Penutup: pengundangan",
+    "LEMBARAN NEGARA": "Penutup: Lembaran Negara",
+    "Salinan sesuai": "Penutup: pengesahan salinan",
+}
 
 
 def clean_page(lines: list[Line], size: tuple[int, int]) -> list[Line]:
@@ -115,7 +122,10 @@ def build_chunks(doc_id: str, lines: list[Line], sizes: list[tuple[int, int]]) -
             units.append(_Unit(name, name, "Pembukaan"))
         elif pasal and CLOSING.match(text):
             pasal = -1
-            units.append(_Unit("Penutup", "Penutup", "Pengesahan dan pengundangan"))
+            units.append(_Unit("Penutup", "Penutup", "Penutup"))
+        elif pasal == -1 and text.startswith(tuple(CLOSING_BLOCKS)):
+            name = next(v for k, v in CLOSING_BLOCKS.items() if text.startswith(k))
+            units.append(_Unit("Penutup", name, "Penutup"))
         elif pasal > 0:
             # Numbers must run in sequence, so a wrapped "ayat\n(2) ..." is not a new ayat.
             ayat, angka = AYAT.match(text), ANGKA.match(text)

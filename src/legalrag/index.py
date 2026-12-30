@@ -1,5 +1,6 @@
 """Hybrid search over chunks: dense vectors and BM25 in Qdrant, merged by reciprocal rank."""
 
+import atexit
 import re
 import zlib
 from collections import Counter
@@ -56,9 +57,11 @@ def client() -> QdrantClient:
         return QdrantClient(url=settings.qdrant_url)
     settings.storage_dir.mkdir(parents=True, exist_ok=True)
     # FastAPI serves requests from several threads; a lock in answer.py keeps access safe.
-    return QdrantClient(
+    db = QdrantClient(
         path=str(settings.storage_dir / "qdrant"), force_disable_check_same_thread=True
     )
+    atexit.register(db.close)
+    return db
 
 
 def _for_doc(doc_id: str) -> models.Filter:

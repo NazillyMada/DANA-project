@@ -9,7 +9,7 @@ from .config import settings
 from .models import Chunk, Document, VisualElement
 from .ocr import ocr_page, render_pages
 from .structure import build_chunks, check_structure
-from .visual import KINDS, describe, find_regions, group_repeats, nearby_text
+from .visual import KINDS, describe, find_regions, group_repeats, location, nearby_text
 
 
 def slugify(name: str) -> str:
@@ -61,7 +61,7 @@ def ingest_pdf(pdf: Path, doc_id: str | None = None, log: Callable = print) -> D
         name = f"crops/v{n:02d}.png"
         crop.save(work / name)
         log(f"Describing visual element {n}/{len(groups)} (page {example.page})")
-        kind, description = describe(crop)
+        kind, description = describe(crop, location(group, sizes[0][1]))
         element = VisualElement(
             id=f"{doc_id}-v{n:02d}",
             kind=kind,
@@ -71,8 +71,8 @@ def ingest_pdf(pdf: Path, doc_id: str | None = None, log: Callable = print) -> D
             crop=name,
         )
         visuals.append(element)
-        if kind != "noise":
-            chunks.append(visual_chunk(doc_id, element, example, lines, sizes[0][0]))
+
+    chunks += visual_chunks(doc_id, visuals, lines, sizes)
 
     document = Document(
         doc_id=doc_id,
@@ -95,24 +95,39 @@ def ingest_pdf(pdf: Path, doc_id: str | None = None, log: Callable = print) -> D
     return document
 
 
-def visual_chunk(doc_id, element: VisualElement, example, lines, width) -> Chunk:
-    label = KINDS[element.kind]
-    text = f"{label} pada halaman {page_ranges(element.pages)}. {element.description}"
-    if len(element.pages) == 1:  # repeated marks sit beside different text on every page
-        near = nearby_text(example, lines, width)
-        if near:
-            text += f" Teks tercetak di sekitarnya: {' / '.join(near)}."
-    return Chunk(
-        id=element.id,
-        doc_id=doc_id,
-        modality="visual",
-        citation=f"Visual: {label}",
-        parent=element.id,
-        heading="Elemen visual",
-        text=text,
-        regions=element.regions,
-        crop=element.crop,
-    )
+def visual_chunks(doc_id, visuals: list[VisualElement], lines, sizes) -> list[Chunk]:
+    """Searchable text for each mark: what the model saw, plus facts known from its position."""
+    signed = [v for v in visuals if v.kind in ("signature", "stamp_and_signature")]
+    chunks = []
+    for element in (v for v in visuals if v.kind != "noise"):
+        region = element.regions[0]
+        width, height = sizes[region.page - 1]
+        middle = (region.bbox[1] + region.bbox[3]) / 2 / height
+        part = "atas" if middle < 1 / 3 else "tengah" if middle < 2 / 3 else "bawah"
+        label = KINDS[element.kind]
+        text = f"{label} di bagian {part} halaman {page_ranges(element.pages)}"
+        text += " (setiap halaman). " if len(element.pages) == len(sizes) else ". "
+        text += element.description
+        if len(element.pages) == 1:  # repeated marks sit beside different text on every page
+            near = nearby_text(region, lines, width)
+            if near:
+                text += f" Teks tercetak di sekitarnya: {' / '.join(near)}."
+        if signed == [element] and len(element.pages) == 1:
+            text += " Tidak ada tanda tangan tulisan tangan lain yang terdeteksi dalam dokumen ini."
+        chunks.append(
+            Chunk(
+                id=element.id,
+                doc_id=doc_id,
+                modality="visual",
+                citation=f"Visual: {label}",
+                parent=element.id,
+                heading="Elemen visual",
+                text=text,
+                regions=element.regions,
+                crop=element.crop,
+            )
+        )
+    return chunks
 
 
 def load_document(doc_id: str) -> Document:

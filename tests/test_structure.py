@@ -87,3 +87,22 @@ def test_merge_rows_joins_split_words_but_not_separate_lines():
         line("pengundangan", 486, x=454, width=300),
     ]
     assert [x.text for x in merge_rows(boxes)] == ["Agar setiap orang", "pengundangan"]
+
+
+def test_signature_blocks_after_the_last_article_are_separate():
+    lines = [
+        line("Pasal 1", 400),
+        line("Mulai berlaku.", 440),
+        line("Agar setiap orang mengetahuinya.", 500),
+        line("Ditetapkan di Jakarta", 560),
+        line("NAMA PRESIDEN", 600),
+        line("Salinan sesuai dengan aslinya", 700),
+        line("Nama Deputi", 740),
+    ]
+    chunks = build_chunks("doc", lines, [SIZE])
+    assert [c.citation for c in chunks[1:]] == [
+        "Penutup",
+        "Penutup: penetapan",
+        "Penutup: pengesahan salinan",
+    ]
+    assert "Nama Deputi" in chunks[3].text and "PRESIDEN" not in chunks[3].text

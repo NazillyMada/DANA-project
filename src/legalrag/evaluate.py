@@ -13,7 +13,8 @@ from .answer import Answer, ask, ensure_indexed
 from .config import ROOT, settings
 from .index import search
 from .ingest import load_document
-from .models import Chunk
+from .models import Chunk, Line
+from .ocr import merge_rows
 
 DOC = "perpres-76-2013"
 EVAL = ROOT / "eval"
@@ -38,8 +39,30 @@ def error_rates(reference: str, text: str) -> dict[str, float]:
     }
 
 
-def questions() -> list[dict]:
-    text = (EVAL / "questions.jsonl").read_text(encoding="utf-8")
+def hidden_text(page: pdfium.PdfPage) -> str:
+    """The PDF's own text layer, with its lines put in reading order so the comparison is fair."""
+    textpage = page.get_textpage()
+    height = page.get_height()
+    lines, text, boxes = [], "", []
+    for i in range(textpage.count_chars() + 1):
+        char = textpage.get_text_range(i, 1) if i < textpage.count_chars() else "\n"
+        if char not in ("\r", "\n"):
+            text += char
+            if char.strip():
+                boxes.append(textpage.get_charbox(i))
+        elif text.strip() and boxes:
+            left, bottom, right, top = zip(*boxes, strict=True)
+            edges = (min(left), height - max(top), max(right), height - min(bottom))
+            bbox = tuple(round(v * 10) for v in edges)
+            lines.append(Line(page=1, bbox=bbox, text=text.strip(), confidence=1))
+            text, boxes = "", []
+        else:
+            text, boxes = "", []
+    return "\n".join(row.text for row in merge_rows(lines))
+
+
+def questions(name: str) -> list[dict]:
+    text = (EVAL / f"{name}.jsonl").read_text(encoding="utf-8")
     return [json.loads(line) for line in text.splitlines() if line]
 
 
@@ -57,7 +80,7 @@ def save(name: str, data) -> None:
     )
 
 
-def eval_ocr() -> None:
+def eval_ocr(_name: str) -> None:
     document = load_document(DOC)
     pdf = pdfium.PdfDocument(settings.data_dir / document.source)
     rows = []
@@ -65,7 +88,7 @@ def eval_ocr() -> None:
         page = int(path.stem[5:])
         gold = path.read_text(encoding="utf-8")
         ours = "\n".join(x.text for x in document.lines if x.page == page)
-        hidden = pdf[page - 1].get_textpage().get_text_range()
+        hidden = hidden_text(pdf[page - 1])
         rows.append(
             {
                 "page": page,
@@ -83,13 +106,13 @@ def eval_ocr() -> None:
     save("ocr", rows)
 
 
-def eval_retrieval() -> None:
+def eval_retrieval(name: str) -> None:
     ensure_indexed(DOC)
-    asked = [q for q in questions() if q["relevant"]]
+    asked = [q for q in questions(name) if q["relevant"]]
     results = {}
     variants = [("bm25", True), ("dense", True), ("hybrid", True), ("hybrid", False)]
     for mode, visuals in variants:
-        name = mode if visuals else f"{mode}, no visual items"
+        variant = mode if visuals else f"{mode}, no visual items"
         rows = []
         for q in asked:
             found = [c for c, _ in search(q["question"], DOC, limit=10, mode=mode, visuals=visuals)]
@@ -106,19 +129,19 @@ def eval_retrieval() -> None:
                     "mrr10": 1 / best if best else 0.0,
                 }
             )
-        results[name] = {
+        results[variant] = {
             **{k: round(mean(r[k] for r in rows), 3) for k in ("hit1", "recall4", "mrr10")},
             "missed_at_4": [r["id"] for r in rows if r["recall4"] < 1],
         }
     typer.echo(
         f"\nRetrieval, {len(asked)} questions      hit@1  recall@4  MRR@10  not all in top 4"
     )
-    for name, r in results.items():
+    for variant, r in results.items():
         typer.echo(
-            f"  {name:<26}  {r['hit1']:5.0%}  {r['recall4']:8.0%}  {r['mrr10']:6.2f}  "
+            f"  {variant:<26}  {r['hit1']:5.0%}  {r['recall4']:8.0%}  {r['mrr10']:6.2f}  "
             f"{', '.join(r['missed_at_4'])}"
         )
-    save("retrieval", results)
+    save(f"{name}-retrieval", results)
 
 
 def score(question: dict, result: Answer) -> dict:
@@ -140,16 +163,16 @@ def score(question: dict, result: Answer) -> dict:
     }
 
 
-def eval_answers(ask_one: Callable = ask) -> None:
+def eval_answers(name: str, ask_one: Callable = ask) -> None:
     rows = []
     typer.echo("\nAnswers")
-    for q in questions():
+    for q in questions(name):
         row = score(q, ask_one(q["question"], DOC))
         rows.append(row)
         marks = f"{'ok' if row['correct'] else 'WRONG':<5}"
         marks += {True: " cited", False: " BAD CITATION", None: ""}[row["cited"]]
         typer.echo(f"  {row['id']} {row['seconds']:5.0f}s  {marks}")
-        save("answers", rows)  # keep partial results if the run is interrupted
+        save(f"{name}-answers", rows)  # keep partial results if the run is interrupted
     typer.echo("\n  category       correct   right source cited")
     for category, group in groupby(rows, key=lambda r: r["category"]):
         group = list(group)
@@ -164,10 +187,12 @@ def eval_answers(ask_one: Callable = ask) -> None:
     )
 
 
-def run(part: str) -> None:
+def run(part: str, name: str) -> None:
     parts = {"ocr": eval_ocr, "retrieval": eval_retrieval, "answers": eval_answers}
     if part != "all" and part not in parts:
         raise typer.BadParameter(f"part must be all, {', '.join(parts)}")
-    for name, function in parts.items():
-        if part in ("all", name):
-            function()
+    if not (EVAL / f"{name}.jsonl").exists():
+        raise typer.BadParameter(f"eval/{name}.jsonl does not exist")
+    for step, function in parts.items():
+        if part in ("all", step):
+            function(name)

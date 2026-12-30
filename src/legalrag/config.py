@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     embed_model: str = "qwen3-embedding:0.6b"
     request_timeout: float = 900.0
     num_ctx: int = 8192
-    max_answer_tokens: int = 400
+    max_answer_tokens: int = 900
 
     data_dir: Path = ROOT / "data"
     storage_dir: Path = ROOT / "storage"
@@ -26,7 +26,7 @@ class Settings(BaseSettings):
     low_confidence: float = 0.90
 
     top_k: int = 4
-    max_images: int = 2
+    max_images: int = 1  # each image costs about 45 s on a laptop CPU
 
     @property
     def processed_dir(self) -> Path:

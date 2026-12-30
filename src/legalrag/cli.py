@@ -61,11 +61,12 @@ def ask(question: str, doc: Doc = DEFAULT_DOC):
 @app.command("eval")
 def evaluate(
     part: Annotated[str, typer.Option(help="ocr, retrieval, answers or all")] = "all",
+    questions: Annotated[str, typer.Option(help="questions or holdout")] = "questions",
 ):
     """Measure OCR, retrieval and answers against the files in eval/."""
     from .evaluate import run
 
-    run(part)
+    run(part, questions)
 
 
 @app.command()

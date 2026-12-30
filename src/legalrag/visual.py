@@ -83,18 +83,19 @@ KINDS = {
 
 SYSTEM = "You describe marks cropped from a scanned Indonesian legal document. Report only what is visible."
 
-PROMPT = """Classify the main mark in this crop, then describe it in Bahasa Indonesia in 1-2 sentences.
+PROMPT = """Classify the main mark in this crop. Where it was found: {where}
 
 kind is one of:
 - emblem: printed state emblem or logo
-- initials: one short handwritten pen mark
-- signature: handwritten signature without a stamp
+- initials: a short pen mark, usually repeated at the bottom of many pages to approve each page
+- signature: a handwritten signature, usually once near a printed name at the end
 - stamp: official round or square stamp without a signature
 - stamp_and_signature: a stamp with handwriting across it
 - figure: chart, diagram, photo or table
 - noise: dirt, fold line, or only printed text
 
-Describe shape and appearance. Do not guess a person's name from handwriting."""
+Then write "description" in Bahasa Indonesia, 1-2 sentences, about shape and appearance only.
+Do not report any words, letters or names: text is read separately. Do not guess."""
 
 SCHEMA = {
     "type": "object",
@@ -106,8 +107,18 @@ SCHEMA = {
 }
 
 
-def describe(crop: Image.Image) -> tuple[str, str]:
-    reply = "".join(chat(SYSTEM, PROMPT, images=[crop], schema=SCHEMA, max_tokens=200))
+def location(group: list[Region], page_height: int) -> str:
+    """Plain facts about where a mark appears, which help tell initials from a signature."""
+    middle = (group[0].bbox[1] + group[0].bbox[3]) / 2 / page_height
+    part = "top" if middle < 1 / 3 else "middle" if middle < 2 / 3 else "bottom"
+    pages = "one page only" if len(group) == 1 else f"the same place on {len(group)} pages"
+    return f"{part} of the page, on {pages}."
+
+
+def describe(crop: Image.Image, where: str) -> tuple[str, str]:
+    reply = "".join(
+        chat(SYSTEM, PROMPT.format(where=where), images=[crop], schema=SCHEMA, max_tokens=200)
+    )
     data = json.loads(reply)
     return data["kind"], data["description"].strip()
 

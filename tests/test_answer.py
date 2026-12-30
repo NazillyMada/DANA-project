@@ -1,15 +1,19 @@
+import json
+
 import pytest
 from fastapi.testclient import TestClient
 
 from legalrag import answer as answer_module
-from legalrag.answer import ask, build_prompt, check_answer, gather
+from legalrag.answer import ask, build_prompt, check_answer, gather, quote_matches
 from legalrag.api import app
 from legalrag.index import index_document
 
 
 @pytest.fixture
 def reply(monkeypatch):
-    def use(text):
+    def use(answer, source=0, quote="", found=True):
+        evidence = [{"source": source, "quote": quote}]
+        text = json.dumps({"evidence": evidence, "answer": answer, "question_answered": found})
         monkeypatch.setattr(answer_module, "chat", lambda *a, **k: iter([text]))
 
     return use
@@ -30,20 +34,35 @@ def test_citations_become_article_and_page(document, reply):
     assert result.warnings == []
 
 
+def test_missing_citation_is_added_from_a_verified_quote(document, reply):
+    index_document(document)
+    reply("Paling lambat 60 hari.", source=99, quote="paling lambat 60 hari")
+    result = ask("batas waktu menyelesaikan pengaduan", "doc")
+    assert result.answer == "Paling lambat 60 hari. [Pasal 2 ayat (2), hal. 3]"
+    assert result.warnings == []
+
+
+def test_unsupported_answer_is_withheld(document, reply):
+    reply("Dendanya 5 juta.", source=1, quote="denda lima juta rupiah")
+    result = ask("Berapa dendanya?", "doc")
+    assert not result.found
+    assert "5 juta" not in result.answer
+    assert any("withheld" in w for w in result.warnings)
+
+
 def test_short_article_is_given_whole(document):
     index_document(document)
-    prompt = build_prompt("q", gather("menyelesaikan 60", "doc"))
+    prompt = build_prompt("q", gather("menyelesaikan 60", "doc"), [])
     assert "Pasal 2 ayat (1)" in prompt and "Pasal 2 ayat (2)" in prompt
 
 
 def test_invented_number_and_citation_are_flagged(document):
     index_document(document)
     sources = gather("pengaduan", "doc")
-    text, warnings = check_answer("Dendanya 500 juta [99].", "pengaduan", sources)
+    text, warnings = check_answer("Dendanya 500 juta [99].", [], "pengaduan", sources)
     assert "[99]" not in text
     assert any("500" in w for w in warnings)
     assert any("unknown source [99]" in w for w in warnings)
-    assert any("no valid citation" in w for w in warnings)
 
 
 @pytest.mark.parametrize(
@@ -51,7 +70,7 @@ def test_invented_number_and_citation_are_flagged(document):
     [("Berapa dendanya?", "tidak ditemukan"), ("What is the fine?", "does not contain")],
 )
 def test_refusal_uses_the_question_language(document, reply, question, expected):
-    reply("NOT_FOUND")
+    reply("", found=False)
     result = ask(question, "doc")
     assert not result.found
     assert expected in result.answer
@@ -72,3 +91,12 @@ def test_api(document, reply):
         assert client.post("/documents", files=fake).status_code == 415
         existing = {"file": ("doc.pdf", b"%PDF-1.4", "application/pdf")}
         assert client.post("/documents", files=existing).status_code == 409
+
+
+def test_quotes_tolerate_scan_damage_but_not_changed_facts():
+    source = (
+        "disalurkan kepada penyelenggara la n yang berwenang paling lambat 60 (enam puluh) hari"
+    )
+    assert quote_matches("kepada penyelenggara lain yang berwenang", source)
+    assert not quote_matches("berwenang paling lambat 60 (tiga puluh) hari", source)
+    assert not quote_matches("berwenang paling lambat 30 (enam puluh) hari", source)

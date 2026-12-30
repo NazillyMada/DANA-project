@@ -1,5 +1,6 @@
 """Answer a question from retrieved sources, then check the answer against them."""
 
+import json
 import re
 import time
 from threading import Lock
@@ -11,23 +12,45 @@ from .config import settings
 from .index import Mode, index_document, indexed_count, search, siblings
 from .ingest import load_document, page_ranges
 from .models import Chunk
-from .ollama import chat
+from .ollama import OllamaError, chat
 
 SHORT_PASAL = 1200  # characters; short articles are given to the model whole
-NOT_FOUND = "NOT_FOUND"
 _lock = Lock()  # embedded Qdrant and a CPU model both serve one request at a time
 
-SYSTEM = f"""You answer questions about one Indonesian regulation using only the numbered sources.
+SYSTEM = """You answer questions about one Indonesian regulation using only the numbered sources.
 
-Rules:
-1. Use only facts stated in the sources. Never use outside knowledge.
-2. After each statement cite its source number, like [1] or [2]. Every answer needs a citation.
-3. If the sources do not answer the question, reply with exactly {NOT_FOUND} and nothing else. \
-Do not substitute a related fact.
-4. Copy numbers, time limits and names exactly.
-5. "ttd." means the original was signed, but no handwritten signature is visible there.
-6. Sources marked VISUAL describe marks seen on the scan; attached images show them.
-7. Reply in the language of the question. Be direct: 1-4 sentences, or a short list."""
+First fill "evidence": copy word for word the sentence or list items that answer the question, \
+with their source number. Quote a list in full. Similar rules often sit side by side. Before choosing one, check that \
+it matches what the question asks: who must act, what they must do, and from when a time limit runs.
+Then write "answer" from the evidence alone:
+- Never use outside knowledge. Copy numbers, time limits and names exactly.
+- Cite the source number after each statement, like [1].
+- Be direct: 1-4 sentences, or every item when the question asks for a list.
+Last, set "question_answered". It is true only if the answer gives the very thing that was asked: \
+the name, number, amount or rule itself. It is false if the sources only mention the topic, or \
+only say that such information should exist.
+
+"ttd." is printed text. It means that person's handwritten signature is NOT visible on this copy.
+Sources marked VISUAL describe marks seen on the scan. Use only the one that was asked about."""
+
+SCHEMA = {
+    "type": "object",
+    "properties": {
+        "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 4,
+            "items": {
+                "type": "object",
+                "properties": {"source": {"type": "integer"}, "quote": {"type": "string"}},
+                "required": ["source", "quote"],
+            },
+        },
+        "answer": {"type": "string"},
+        "question_answered": {"type": "boolean"},
+    },
+    "required": ["evidence", "answer", "question_answered"],
+}
 
 
 class Source(BaseModel):
@@ -57,10 +80,14 @@ def ensure_indexed(doc_id: str) -> None:
 
 
 def gather(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool = True):
-    """Top hits, plus the other ayat of the two best articles when those articles are short."""
+    """Top hits, plus the other ayat of each article found, when that article is short.
+
+    Neighbouring ayat often differ in one detail, such as the 30 and 60 day limits in Pasal 12,
+    so the model needs to see them side by side.
+    """
     hits = [chunk for chunk, _ in search(question, doc_id, mode=mode, visuals=visuals)]
     selected = list(hits)
-    parents = list(dict.fromkeys(c.parent for c in hits if c.modality == "text"))[:2]
+    parents = list(dict.fromkeys(c.parent for c in hits if c.modality == "text"))
     for parent in parents:
         family = siblings(next(c for c in hits if c.parent == parent))
         if sum(len(c.text) for c in family) <= SHORT_PASAL:
@@ -73,12 +100,19 @@ def gather(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool =
     ]
 
 
-def build_prompt(question: str, sources: list[Source]) -> str:
-    blocks = [
-        f"[{s.number}] {'VISUAL' if s.chunk.modality == 'visual' else s.label}\n{s.chunk.text}"
-        for s in sources
-    ]
-    return "SOURCES\n\n" + "\n\n".join(blocks) + f"\n\nQUESTION: {question}"
+def build_prompt(question: str, sources: list[Source], attached: list[Source]) -> str:
+    blocks = []
+    for s in sources:
+        label = "VISUAL" if s.chunk.modality == "visual" else s.label
+        if s in attached:
+            label += " (shown in the attached image)"
+        blocks.append(f"[{s.number}] {label}\n{s.chunk.text}")
+    language = "English" if is_english(question) else "Bahasa Indonesia"
+    return (
+        "SOURCES\n\n"
+        + "\n\n".join(blocks)
+        + f"\n\nQUESTION: {question}\nWrite the answer in {language}; keep quotes as printed."
+    )
 
 
 def is_english(text: str) -> bool:
@@ -86,10 +120,50 @@ def is_english(text: str) -> bool:
     return len(words & {"the", "what", "who", "how", "is", "are", "does", "which", "when"}) >= 2
 
 
-def check_answer(text: str, question: str, sources: list[Source]) -> tuple[str, list[str]]:
-    """Mark cited sources, replace [n] with article and page, and flag unsupported content."""
+def _letters(text: str) -> str:
+    return re.sub(r"\W+", "", text).lower()
+
+
+def quote_matches(quote: str, text: str, allowed: int = 2) -> bool:
+    """True if the quote appears in the text with at most `allowed` letters different.
+
+    The model tends to repair letters lost in the scan ("la n" -> "lain"). Two letters allow that,
+    but not a swapped word such as "tiga" for "enam". Digits must match exactly.
+    """
+    a, b = _letters(quote), _letters(text)
+    if not a or a in b:
+        return bool(a)
+    if len(a) < 20 or not set(re.findall(r"\d+", quote)) <= set(re.findall(r"\d+", text)):
+        return False
+    previous = [0] * (len(b) + 1)  # zeros: the match may start anywhere in the text
+    for i, x in enumerate(a, start=1):
+        current = [i]
+        for j, y in enumerate(b, start=1):
+            current.append(min(previous[j] + 1, current[-1] + 1, previous[j - 1] + (x != y)))
+        previous = current
+    return min(previous) <= allowed
+
+
+def check_answer(
+    text: str, evidence: list[dict], question: str, sources: list[Source]
+) -> tuple[str, list[str]]:
+    """Verify quotes, mark cited sources, show [n] as article and page, flag unsupported content."""
     warnings = []
     by_number = {s.number: s for s in sources}
+    quoted = []
+    for item in evidence:
+        quote, source = item["quote"], by_number.get(item["source"])
+        if not _letters(quote):
+            continue
+        if source is None or not quote_matches(quote, source.chunk.text):
+            # The quote may be real but attributed to the wrong source.
+            source = next((s for s in sources if quote_matches(quote, s.chunk.text)), None)
+        if source:
+            quoted.append(source)
+        else:
+            warnings.append(f"Quote not found word for word in the sources: {item['quote'][:100]}")
+    if not re.search(r"\[[\d,\s]+\]", text):  # the model sometimes forgets to cite its evidence
+        text += "".join(f" [{n}]" for n in sorted({s.number for s in quoted}))
     for group in re.findall(r"\[([\d,\s]+)\]", text):
         for n in map(int, re.findall(r"\d+", group)):
             if n in by_number:
@@ -99,12 +173,10 @@ def check_answer(text: str, question: str, sources: list[Source]) -> tuple[str, 
 
     plain = re.sub(r"\[[\d,\s]+\]", "", text)
     plain = re.sub(r"(?m)^\s*\d+[.)]\s", "", plain)  # list numbering
-    evidence = question + " " + " ".join(f"{s.label} {s.chunk.text}" for s in sources)
-    unsupported = set(re.findall(r"\d+", plain)) - set(re.findall(r"\d+", evidence))
+    known = question + " " + " ".join(f"{s.label} {s.chunk.text}" for s in sources)
+    unsupported = set(re.findall(r"\d+", plain)) - set(re.findall(r"\d+", known))
     if unsupported:
         warnings.append(f"Numbers not found in the sources: {', '.join(sorted(unsupported))}")
-    if not any(s.cited for s in sources):
-        warnings.append("The answer has no valid citation; treat it as unverified")
 
     def label(match: re.Match) -> str:
         known = [by_number[int(n)] for n in re.findall(r"\d+", match[1]) if int(n) in by_number]
@@ -123,22 +195,33 @@ def ask(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool = Tr
         sources = gather(question, doc_id, mode=mode, visuals=visuals)
         retrieved = time.perf_counter()
         folder = settings.processed_dir / doc_id
-        images = [Image.open(folder / s.chunk.crop) for s in sources if s.chunk.crop]
+        attached = [s for s in sources if s.chunk.crop][: settings.max_images]
         reply = "".join(
             chat(
                 SYSTEM,
-                build_prompt(question, sources),
-                images=images[: settings.max_images],
+                build_prompt(question, sources, attached),
+                images=[Image.open(folder / s.chunk.crop) for s in attached],
+                schema=SCHEMA,
                 max_tokens=settings.max_answer_tokens,
             )
-        ).strip()
+        )
         finished = time.perf_counter()
 
-    found = NOT_FOUND not in reply
+    try:
+        data = json.loads(reply)
+    except json.JSONDecodeError as error:
+        raise OllamaError(
+            "The model's reply was cut off; raise LEGALRAG_MAX_ANSWER_TOKENS"
+        ) from error
+    found = data["question_answered"] and bool(data["answer"].strip())
     if found:
-        text, warnings = check_answer(reply, question, sources)
+        text, warnings = check_answer(data["answer"], data["evidence"], question, sources)
+        if not any(s.cited for s in sources):
+            found = False
+            warnings = ["An answer without support in the sources was withheld"]
     else:
         warnings = []
+    if not found:
         text = (
             "The document does not contain an answer to this question."
             if is_english(question)
