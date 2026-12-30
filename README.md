@@ -98,7 +98,7 @@ flowchart LR
 
 | Step | Choice | Reason |
 |---|---|---|
-| OCR | RapidOCR, PP-OCRv5 Latin model | Fast on CPU, and gives a position and confidence for each line |
+| OCR | RapidOCR: PP-OCRv6 small finds the lines, PP-OCRv5 Latin reads them | Fast on CPU, and gives a position and confidence for each line |
 | Finding marks | Ink left after removing OCR text | No training needed. Repeated marks, like the emblem on every page, are described once. |
 | Splitting | By Pasal and ayat, joined across page breaks | Lawyers cite articles, so answers should too |
 | Search | `qwen3-embedding:0.6b` + BM25, plus direct lookup when a question names a Pasal | Meaning and exact terms both matter in legal text |
