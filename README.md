@@ -7,7 +7,7 @@ The sample document is [Perpres 76/2013](https://peraturan.bpk.go.id/Download/26
 ```
 $ uv run legalrag ask "Berapa lama batas waktu penyelenggara menyelesaikan pengaduan?"
 Penyelenggara wajib menyelesaikan setiap pengaduan paling lambat 60 (enam puluh) hari
-sejak berkas pengaduan dinyatakan lengkap [Pasal 12 ayat (3), hal. 10].
+sejak berkas pengaduan dinyatakan lengkap. [Pasal 12 ayat (3), hal. 10]
 ```
 
 ![Web demo](docs/demo.png)
@@ -16,7 +16,7 @@ sejak berkas pengaduan dinyatakan lengkap [Pasal 12 ayat (3), hal. 10].
 
 ## Set up
 
-You need about 5 GB of disk space, 8 GB of free memory, and an internet connection for the first run.
+You need 8 GB of free memory and an internet connection for the first run. Allow about 6 GB of disk space for option A, or 16 GB for Docker.
 
 ### Option A: on your computer
 
@@ -46,7 +46,7 @@ The API documentation is at <http://localhost:8000/docs>.
 docker compose up --build
 ```
 
-The first start downloads the models. Then open <http://localhost:8501>.
+The first start downloads about 8 GB: the Ollama image and the models. When `docker compose ps -a` shows `demo` as up, open <http://localhost:8501>. The API is at <http://localhost:8000/docs>. If you have been running option A, stop its API and demo first, because the ports are the same.
 
 ## Test
 
@@ -130,7 +130,7 @@ Measured on a laptop: Intel i7-1185G7, 4 cores, 32 GB memory, no GPU.
 | Correctly declined, not in the document | 4 of 4 | 3 of 3 |
 | Median time per question | 37 s | 36 s |
 
-I used the development set to find and fix problems, so its score is optimistic. The fresh set was written before the final version and was not used for tuning. With 15 questions, one answer moves its score by 7 points, so read it as a rough check. Every answer is saved in `eval/results/`.
+I used the development set to find and fix problems, so its score is optimistic. The fresh set was written before the final version and was not used for tuning. With 15 questions, one answer moves its score by 7 points, so read it as a rough check. After that run I changed only how declined answers are worded, how the question's language is detected (one English question was answered in Indonesian), and how titles are stored. Every answer is saved in `eval/results/`.
 
 What the evaluation changed:
 
