@@ -48,6 +48,17 @@ docker compose up --build
 
 The first start downloads about 8 GB: the Ollama image and the models. When `docker compose ps -a` shows `demo` as up, open <http://localhost:8501>. The API is at <http://localhost:8000/docs>. If you have been running option A, stop its API and demo first, because the ports are the same.
 
+### Logs
+
+The API logs each step of every question: what search found, the model's draft, the result of the second check, and why an answer was declined. Lines of the same question share a tag such as `[3fa1c2]`.
+
+```bash
+docker compose logs -f api                      # Docker; Ctrl+C stops watching, not the app
+docker compose logs --no-log-prefix api > api.log   # save to a file
+```
+
+Without Docker, the logs appear in the terminal running `legalrag serve`. They include the text of questions, so set `LEGALRAG_LOG_LEVEL=WARNING` if questions may be sensitive; warnings can still contain parts of an answer. `docker compose down` deletes the logs, while `docker compose stop` keeps them.
+
 ## Test
 
 ```bash

@@ -1,8 +1,10 @@
 """Answer a question from retrieved sources, then check the answer against them."""
 
 import json
+import logging
 import re
 import time
+import uuid
 from threading import Lock
 
 from PIL import Image
@@ -15,6 +17,7 @@ from .models import Chunk
 from .ollama import OllamaError, chat
 
 SHORT_PASAL = 1200  # characters; short articles are given to the model whole
+log = logging.getLogger(__name__)
 _lock = Lock()  # embedded Qdrant and a CPU model both serve one request at a time
 
 SYSTEM = """You answer questions about one Indonesian regulation using only the numbered sources.
@@ -252,6 +255,8 @@ def ask(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool = Tr
     question = question.strip()
     if not question:
         raise ValueError("The question is empty")
+    tag = uuid.uuid4().hex[:6]  # links the log lines of one question
+    log.info("[%s] question on %s: %r", tag, doc_id, question)
     with _lock:
         started = time.perf_counter()
         ensure_indexed(doc_id)
@@ -259,6 +264,13 @@ def ask(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool = Tr
         retrieved = time.perf_counter()
         folder = settings.processed_dir / doc_id
         attached = [s for s in sources if s.chunk.crop][: settings.max_images]
+        log.info(
+            "[%s] search %.1fs, sources: %s; image: %s",
+            tag,
+            retrieved - started,
+            " | ".join(s.label for s in sources),
+            attached[0].label if attached else "none",
+        )
         reply = "".join(
             chat(
                 SYSTEM,
@@ -273,10 +285,19 @@ def ask(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool = Tr
     try:
         data = json.loads(reply)
     except json.JSONDecodeError as error:
+        log.error("[%s] model reply is not valid JSON: %r", tag, reply)
         raise OllamaError(
             "The model's reply was cut off; raise LEGALRAG_MAX_ANSWER_TOKENS"
         ) from error
     found = data["found"] and bool(data["answer"].strip())
+    log.info(
+        "[%s] model %.1fs, found=%s, draft: %r",
+        tag,
+        finished - retrieved,
+        data["found"],
+        data["answer"],
+    )
+    log.debug("[%s] evidence: %s", tag, data["evidence"])
     warnings = []
     if found:
         text, warnings = check_answer(data["answer"], data["evidence"], question, sources)
@@ -287,11 +308,16 @@ def ask(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool = Tr
             with _lock:
                 plain = re.sub(r"\s*\[[\d,\s]+\]", "", data["answer"])
                 verdict, reason = verify(question, plain, cited)
+            log.info("[%s] check: %s (%s)", tag, verdict, reason)
             if verdict != "supported":
                 found, warnings = False, [f"Withheld an answer that failed the check: {reason}"]
     checked = time.perf_counter()
     if not found:
         text = decline(question, [s for s in sources if s.cited])
+    for warning in warnings:
+        log.warning("[%s] %s", tag, warning)
+    outcome = "ANSWERED" if found else "DECLINED"
+    log.info("[%s] %s in %.1fs: %r", tag, outcome, checked - started, text)
     return Answer(
         question=question,
         answer=text,

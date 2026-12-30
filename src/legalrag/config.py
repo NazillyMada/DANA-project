@@ -17,6 +17,8 @@ class Settings(BaseSettings):
     num_ctx: int = 8192
     max_answer_tokens: int = 900
 
+    log_level: str = "INFO"  # INFO includes the text of questions and answers
+
     data_dir: Path = ROOT / "data"
     storage_dir: Path = ROOT / "storage"
     # Set to use a Qdrant server; otherwise Qdrant runs embedded in storage_dir.

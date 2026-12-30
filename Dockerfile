@@ -5,8 +5,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2
 
 WORKDIR /srv
 ENV UV_LINK_MODE=copy UV_COMPILE_BYTECODE=1 PATH=/srv/.venv/bin:$PATH
-COPY pyproject.toml uv.lock README.md ./
+COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev --no-install-project
+COPY README.md ./
 COPY src src
 RUN uv sync --frozen --no-dev
 # Download the OCR models at build time, so the container does not need to later.

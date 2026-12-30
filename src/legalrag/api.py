@@ -1,5 +1,6 @@
 """HTTP API. Interactive docs are at /docs."""
 
+import logging
 import tempfile
 from pathlib import Path
 from typing import Annotated
@@ -15,6 +16,7 @@ from .ingest import ingest_pdf, list_documents, load_document, slugify
 from .ollama import OllamaError, installed_models
 
 MAX_UPLOAD = 50 * 1024 * 1024
+log = logging.getLogger(__name__)
 app = FastAPI(title="Legal RAG", description="Multimodal RAG for scanned Indonesian regulations")
 jobs: dict[str, str] = {}  # doc_id -> status; production replaces this with a queue
 
@@ -26,6 +28,7 @@ class Question(BaseModel):
 
 @app.exception_handler(OllamaError)
 def model_unavailable(_request, error: OllamaError):
+    log.error("model server problem: %s", error)
     return JSONResponse(status_code=503, content={"detail": str(error)})
 
 
@@ -67,9 +70,15 @@ def get_documents():
 def _run_ingest(path: Path, doc_id: str, name: str) -> None:
     try:
         with _lock:
-            index_document(ingest_pdf(path, doc_id, name=name))
+            log.info("processing %r as %s", name, doc_id)
+            document = ingest_pdf(path, doc_id, name=name, log=log.info)
+            index_document(document)
         jobs[doc_id] = "ready"
-    except Exception as error:  # noqa: BLE001 - reported through GET /documents
+        log.info("%s is ready, %d passages", doc_id, len(document.chunks))
+        for warning in document.warnings:
+            log.warning("%s: %s", doc_id, warning)
+    except Exception as error:
+        log.exception("processing %s failed", doc_id)
         jobs[doc_id] = f"failed: {error}"
     finally:
         path.unlink(missing_ok=True)

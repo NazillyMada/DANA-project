@@ -74,6 +74,9 @@ def serve(host: str = "127.0.0.1", port: int = 8000):
     """Start the HTTP API."""
     import uvicorn
 
+    from .log import setup_logging
+
+    setup_logging()
     uvicorn.run("legalrag.api:app", host=host, port=port)
 
 

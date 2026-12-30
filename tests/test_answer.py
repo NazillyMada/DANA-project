@@ -114,3 +114,15 @@ def test_quotes_tolerate_scan_damage_but_not_changed_facts():
     assert quote_matches("kepada penyelenggara lain yang berwenang", source)
     assert not quote_matches("berwenang paling lambat 60 (tiga puluh) hari", source)
     assert not quote_matches("berwenang paling lambat 30 (enam puluh) hari", source)
+
+
+def test_log_explains_a_declined_answer(document, reply, caplog):
+    reply("Paling lambat 60 hari.", source=1, quote="paling lambat 60 hari", verdict="contradicted")
+    with caplog.at_level("INFO", logger="legalrag"):
+        ask("batas waktu\nmenyelesaikan pengaduan", "doc")
+    lines = [r.getMessage() for r in caplog.records]
+    assert "question on doc: 'batas waktu\\nmenyelesaikan pengaduan'" in lines[0]
+    assert any("draft: 'Paling lambat 60 hari.'" in x for x in lines)
+    assert any("check: contradicted (reason)" in x for x in lines)
+    assert "DECLINED" in lines[-1]
+    assert len({x[:8] for x in lines}) == 1  # one tag for the whole question
