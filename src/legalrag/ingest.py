@@ -29,7 +29,16 @@ def page_ranges(pages: list[int]) -> str:
     return ", ".join(str(a) if a == b else f"{a}-{b}" for a, b in parts)
 
 
-def ingest_pdf(pdf: Path, doc_id: str | None = None, log: Callable = print) -> Document:
+def find_title(chunks: list[Chunk]) -> str | None:
+    """The regulation's own title, or None when the scan starts after the title page."""
+    first = next((c.text for c in chunks if c.parent == "Judul"), "")
+    return first.split(" DENGAN RAHMAT")[0] if re.search(r"NOMOR\s*\d+.*TENTANG", first) else None
+
+
+def ingest_pdf(
+    pdf: Path, doc_id: str | None = None, name: str | None = None, log: Callable = print
+) -> Document:
+    name = name or pdf.name  # uploads are stored under a temporary name
     doc_id = slugify(doc_id or pdf.stem)
     folder = settings.processed_dir / doc_id
     work = settings.processed_dir / f".{doc_id}.partial"  # replace the old result only on success
@@ -48,8 +57,7 @@ def ingest_pdf(pdf: Path, doc_id: str | None = None, log: Callable = print) -> D
 
     sizes = [p.size for p in pages]
     chunks = build_chunks(doc_id, lines, sizes)
-    title = next((c.text for c in chunks if c.parent == "Judul"), doc_id)
-    title = title.split(" DENGAN RAHMAT")[0]
+    title = find_title(chunks) or Path(name).stem
 
     visuals = []
     groups = group_repeats(regions, sizes[0][0]) if regions else []
@@ -77,7 +85,7 @@ def ingest_pdf(pdf: Path, doc_id: str | None = None, log: Callable = print) -> D
     document = Document(
         doc_id=doc_id,
         title=title,
-        source=pdf.name,
+        source=name,
         page_sizes=sizes,
         lines=lines,
         visuals=visuals,

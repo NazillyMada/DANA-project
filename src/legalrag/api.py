@@ -64,10 +64,10 @@ def get_documents():
     ]
 
 
-def _run_ingest(path: Path, doc_id: str) -> None:
+def _run_ingest(path: Path, doc_id: str, name: str) -> None:
     try:
         with _lock:
-            index_document(ingest_pdf(path, doc_id))
+            index_document(ingest_pdf(path, doc_id, name=name))
         jobs[doc_id] = "ready"
     except Exception as error:  # noqa: BLE001 - reported through GET /documents
         jobs[doc_id] = f"failed: {error}"
@@ -91,7 +91,7 @@ def post_document(file: UploadFile, background: BackgroundTasks):
     with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as temporary:
         temporary.write(content)
     jobs[doc_id] = "processing"
-    background.add_task(_run_ingest, Path(temporary.name), doc_id)
+    background.add_task(_run_ingest, Path(temporary.name), doc_id, Path(file.filename).name)
     return {"doc_id": doc_id, "status": "processing"}
 
 
