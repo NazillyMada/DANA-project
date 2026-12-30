@@ -19,20 +19,40 @@ EXAMPLES = [
 st.set_page_config(page_title="Legal RAG", layout="wide")
 
 
-def call(method: str, path: str, **kwargs):
+class ApiError(Exception):
+    pass
+
+
+def request(method: str, path: str, **kwargs):
     try:
         response = httpx.request(method, API + path, timeout=900, **kwargs)
-    except httpx.TransportError:
-        st.error(f"The API at {API} is not reachable. Start it with `uv run legalrag serve`.")
-        st.stop()
+    except httpx.TransportError as error:
+        raise ApiError(
+            f"The API at {API} is not reachable. Start it with `uv run legalrag serve`."
+        ) from error
     if response.is_error:
         try:
             detail = response.json().get("detail", response.text)
         except ValueError:
             detail = response.text
-        st.error(detail)
-        st.stop()
+        raise ApiError(str(detail))
     return response
+
+
+def call(method: str, path: str, **kwargs):
+    try:
+        return request(method, path, **kwargs)
+    except ApiError as error:
+        st.error(str(error))
+        st.stop()
+
+
+def use_example():
+    st.session_state.question = st.session_state.example or ""
+
+
+def start():
+    st.session_state.busy = True
 
 
 @st.cache_data
@@ -54,6 +74,8 @@ def highlighted(doc_id: str, page: int, boxes: list) -> Image.Image:
     return Image.alpha_composite(image, layer).convert("RGB")
 
 
+state = st.session_state
+busy = state.setdefault("busy", False)  # a question is being answered: block a second click
 documents = call("GET", "/documents").json()
 ready = {d["doc_id"]: d["title"] for d in documents if d["status"] == "ready"}
 
@@ -61,8 +83,12 @@ with st.sidebar:
     st.header("Dokumen")
     if not ready:
         st.info("Belum ada dokumen. Unggah PDF hasil pindaian di bawah ini.")
-    doc_id = st.selectbox("Pilih dokumen", list(ready), format_func=ready.get) if ready else None
-    upload = st.file_uploader("Tambah PDF", type="pdf")
+    doc_id = (
+        st.selectbox("Pilih dokumen", list(ready), format_func=ready.get, disabled=busy)
+        if ready
+        else None
+    )
+    upload = st.file_uploader("Tambah PDF", type="pdf", disabled=busy)
     if upload and st.button("Proses PDF"):
         call(
             "POST",
@@ -80,24 +106,42 @@ st.title("Tanya jawab peraturan hasil pindaian")
 if not doc_id:
     st.stop()
 
-example = st.selectbox(
-    "Contoh pertanyaan", EXAMPLES, index=None, placeholder="Pilih contoh, atau tulis sendiri"
+st.selectbox(
+    "Contoh pertanyaan",
+    EXAMPLES,
+    index=None,
+    placeholder="Pilih contoh, atau tulis sendiri",
+    key="example",
+    on_change=use_example,
+    disabled=busy,
 )
 with st.form("ask"):
-    question = st.text_input("Pertanyaan", value=example or "")
-    submitted = st.form_submit_button("Tanya", type="primary")
+    question = st.text_input("Pertanyaan", key="question", disabled=busy)
+    label = "Sedang diproses..." if busy else "Tanya"
+    st.form_submit_button(label, type="primary", on_click=start, disabled=busy)
 
-if submitted and len(question.strip()) >= 3:
-    with st.spinner(
-        "Mencari pasal dan menyusun jawaban. Di CPU ini bisa memakan waktu hingga dua menit."
-    ):
-        st.session_state.result = call(
-            "POST", "/ask", json={"question": question, "doc_id": doc_id}
-        ).json()
-        st.session_state.result_doc = doc_id
+if busy:
+    state.error = None
+    try:
+        if len(question.strip()) < 3:
+            raise ApiError("Tulis pertanyaan terlebih dahulu.")
+        with st.spinner(
+            "Mencari pasal dan menyusun jawaban. Tanpa GPU, pertanyaan teks biasanya selesai "
+            "dalam satu menit, pertanyaan gambar bisa sampai tiga menit."
+        ):
+            body = {"question": question, "doc_id": doc_id}
+            state.result = request("POST", "/ask", json=body).json()
+            state.result_doc = doc_id
+    except ApiError as error:
+        state.error = str(error)
+    state.busy = False
+    st.rerun()
 
-result = st.session_state.get("result")
-if result and st.session_state.result_doc == doc_id:
+if state.get("error"):
+    st.error(state.error)
+
+result = state.get("result")
+if result and state.result_doc == doc_id:
     left, right = st.columns([5, 4], gap="large")
     cited = [s for s in result["sources"] if s["cited"]]
     with left:

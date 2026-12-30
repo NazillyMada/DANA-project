@@ -82,7 +82,7 @@ Questions worth trying:
 | Question | What it shows |
 |---|---|
 | Berapa lama batas waktu penyelenggara menyelesaikan pengaduan? | A fact with its article and page |
-| Gambar apa yang terlihat pada stempel di halaman terakhir? | Needs the image on page 14, so it takes up to 2 minutes |
+| Gambar apa yang terlihat pada stempel di halaman terakhir? | Needs the image on page 14, so it takes 2 to 3 minutes |
 | How many days does a provider have to resolve a complaint? | English question, Indonesian source |
 | Berapa denda bagi penyelenggara yang terlambat menyelesaikan pengaduan? | Not in the document, so it should decline |
 
@@ -143,6 +143,8 @@ Measured on a laptop: Intel i7-1185G7, 4 cores, 32 GB memory, no GPU.
 
 I used the development set to find and fix problems, so its score is optimistic. The fresh set was written before the final version and was not used for tuning. With 15 questions, one answer moves its score by 7 points, so read it as a rough check. After that run I changed only how declined answers are worded, how the question's language is detected (one English question was answered in Indonesian), and how titles are stored. Every answer is saved in `eval/results/`.
 
+I also asked 10 questions through the web demo, 5 of them in neither set. Nine were handled correctly. One was declined although the answer exists: the draft wrongly added page 14 to the pages with initials, and the second check caught it.
+
 What the evaluation changed:
 
 - **A confident wrong answer turned out to be a retrieval bug.** The system said a complaint must be resolved within 30 days. That is the limit for *filing* one; resolving takes up to 60. The 60-day paragraph had never reached the model, so now short articles are always passed whole.
@@ -159,7 +161,7 @@ Known failures:
 ## Limits
 
 - **One 14-page document is a small test.** With 72 searchable passages, finding the right one is much easier than in a large collection. These scores do not predict performance there.
-- **The reference answers and page transcriptions were drafted with AI** from the scans. TODO-REVIEW
+- **The reference answers and page transcriptions were drafted with AI** from the scans and have not been fully checked by hand. If you find a mistake in `eval/`, the scores change with it.
 - **The document has no charts or tables**, so those are untested. Such figures would be found and described, but not read cell by cell.
 - **The structure rules expect the usual BAB / Pasal / ayat layout.** Missing or out-of-order articles produce a warning.
 - **It does not know whether a law is still in force.**
