@@ -1,0 +1,11 @@
+# Confidential assessment brief: never commit
+DANA STUDY CASE*.pdf
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+# Local vector index, rebuilt from data/processed
+storage/

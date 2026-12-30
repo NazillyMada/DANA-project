@@ -1,0 +1,29 @@
+{"id": "f01", "category": "fact", "question": "Berapa lama batas waktu penyelenggara menyelesaikan pengaduan?", "relevant": ["Pasal 12 ayat (3)"], "facts": ["\\b60\\b|enam puluh"]}
+{"id": "f02", "category": "fact", "question": "Paling lambat kapan pengaduan harus disampaikan setelah pengadu menerima layanan?", "relevant": ["Pasal 12 ayat (2)"], "facts": ["\\b30\\b|tiga puluh"]}
+{"id": "f03", "category": "fact", "question": "Apa saja isi minimal formulir pengaduan?", "relevant": ["Pasal 5 ayat (1)"], "facts": ["nama", "alamat", "uraian|keluhan", "tanda tangan"]}
+{"id": "f04", "category": "fact", "question": "Apa yang harus dilakukan jika pengadu tidak bisa membaca atau menulis?", "relevant": ["Pasal 6 ayat (2)"], "facts": ["bantu"]}
+{"id": "f05", "category": "fact", "question": "Apa saja larangan bagi pengelola pengaduan?", "relevant": ["Pasal 14"], "facts": ["fasilitas", "imbalan"]}
+{"id": "f06", "category": "fact", "question": "Bolehkah orang lain mengajukan pengaduan atas nama pihak yang dirugikan?", "relevant": ["Pasal 12 ayat (1)"], "facts": ["kuasa"]}
+{"id": "f07", "category": "fact", "question": "Media elektronik apa saja yang bisa dipakai untuk menyampaikan pengaduan?", "relevant": ["Pasal 5 ayat (4)"], "facts": ["surat elektronik|e-?mail", "pesan layanan singkat|sms", "telepon"]}
+{"id": "f08", "category": "fact", "question": "Apa saja tahapan dalam mekanisme pengelolaan pengaduan?", "relevant": ["Pasal 8 ayat (2)"], "facts": ["penerimaan", "penela+han", "penyaluran", "penyelesaian"]}
+{"id": "f09", "category": "fact", "question": "Berapa lama waktu yang diberikan kepada penyelenggara untuk menyediakan sarana pengaduan sejak peraturan ini berlaku?", "relevant": ["Pasal 20"], "facts": ["\\b1\\b|satu", "tahun"]}
+{"id": "f10", "category": "fact", "question": "Bagaimana pihak yang diadukan harus diperlakukan selama proses pembuktian?", "relevant": ["Pasal 16"], "facts": ["tidak bersalah"]}
+{"id": "f11", "category": "fact", "question": "Apakah pengadu dikenai biaya saat mengajukan pengaduan?", "relevant": ["Pasal 13"], "facts": ["tidak", "biaya"]}
+{"id": "f12", "category": "fact", "question": "Berapa nomor Lembaran Negara peraturan ini?", "relevant": ["Penutup"], "facts": ["\\b191\\b"]}
+{"id": "d01", "category": "definition", "question": "Siapa yang dimaksud dengan Pengadu?", "relevant": ["Pasal 1 angka 7"], "facts": ["warga negara", "badan hukum"]}
+{"id": "d02", "category": "definition", "question": "Apa yang dimaksud dengan sarana pengaduan?", "relevant": ["Pasal 1 angka 10"], "facts": ["tempat|ruangan"]}
+{"id": "d03", "category": "definition", "question": "Menteri mana yang dimaksud dalam peraturan ini?", "relevant": ["Pasal 1 angka 11"], "facts": ["pendayagunaan aparatur"]}
+{"id": "m01", "category": "multi", "question": "Pada tanggal berapa peraturan ini mulai berlaku?", "relevant": ["Pasal 21", "Penutup"], "facts": ["6 desember 2013"]}
+{"id": "m02", "category": "multi", "question": "Apa yang harus dilakukan penyelenggara jika pengaduan bukan kewenangannya?", "relevant": ["Pasal 2 ayat (2)", "Pasal 8 ayat (2)"], "facts": ["salur|terus", "berwenang"]}
+{"id": "m03", "category": "multi", "question": "Bagaimana peraturan ini melindungi identitas pengadu?", "relevant": ["Pasal 15 ayat (2)", "Pasal 13"], "facts": ["rahasia"]}
+{"id": "m04", "category": "multi", "question": "Road map apa saja yang harus disusun Menteri?", "relevant": ["Pasal 19 ayat (4)", "Pasal 20"], "facts": ["pengembangan", "penerapan"]}
+{"id": "v01", "category": "visual", "question": "Siapa yang menandatangani salinan dokumen ini, dan apakah ada stempel?", "relevant": ["visual:14"], "facts": ["bistok simbolon", "stempel|cap"]}
+{"id": "v02", "category": "visual", "question": "Apakah tanda tangan tulisan tangan Presiden terlihat pada halaman terakhir?", "relevant": ["visual:14", "Penutup"], "facts": ["tidak", "ttd|bistok"]}
+{"id": "v03", "category": "visual", "question": "Lambang apa yang tercetak di bagian atas setiap halaman?", "relevant": ["visual:1"], "facts": ["bintang"]}
+{"id": "v04", "category": "visual", "question": "Apakah ada paraf tulisan tangan di bagian bawah halaman?", "relevant": ["visual:5"], "facts": ["paraf"]}
+{"id": "e01", "category": "english", "question": "How many days does a provider have to resolve a complaint?", "relevant": ["Pasal 12 ayat (3)"], "facts": ["\\b60\\b|sixty"]}
+{"id": "e02", "category": "english", "question": "What must a complaint form contain at minimum?", "relevant": ["Pasal 5 ayat (1)"], "facts": ["name", "address", "description|complaint", "signature"]}
+{"id": "u01", "category": "unanswerable", "question": "Berapa denda bagi penyelenggara yang terlambat menyelesaikan pengaduan?", "relevant": [], "facts": []}
+{"id": "u02", "category": "unanswerable", "question": "Berapa nomor telepon untuk menyampaikan pengaduan?", "relevant": [], "facts": []}
+{"id": "u03", "category": "unanswerable", "question": "Siapa nama Menteri yang bertanggung jawab di bidang pendayagunaan aparatur negara?", "relevant": [], "facts": []}
+{"id": "u04", "category": "unanswerable", "question": "What prison sentence applies to officials who ignore complaints?", "relevant": [], "facts": []}
