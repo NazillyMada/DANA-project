@@ -66,8 +66,8 @@ def ingest_pdf(
         by_area = sorted(group, key=lambda r: (r.bbox[2] - r.bbox[0]) * (r.bbox[3] - r.bbox[1]))
         example = by_area[len(by_area) // 2]
         crop = pages[example.page - 1].crop(example.bbox)
-        name = f"crops/v{n:02d}.png"
-        crop.save(work / name)
+        crop_path = f"crops/v{n:02d}.png"
+        crop.save(work / crop_path)
         log(f"Describing visual element {n}/{len(groups)} (page {example.page})")
         kind, description = describe(crop, location(group, sizes[0][1]))
         element = VisualElement(
@@ -76,7 +76,7 @@ def ingest_pdf(
             description=description,
             pages=sorted(r.page for r in group),
             regions=group,
-            crop=name,
+            crop=crop_path,
         )
         visuals.append(element)
 
