@@ -133,9 +133,27 @@ def build_prompt(question: str, sources: list[Source], attached: list[Source]) -
     )
 
 
-ENGLISH = set(
-    ["the", "what", "who", "whom", "whose", "which", "when", "where", "why", "how", "is", "are", "was", "does", "do", "did", "can", "must", "of"]
-)
+ENGLISH = {
+    "the",
+    "what",
+    "who",
+    "whom",
+    "whose",
+    "which",
+    "when",
+    "where",
+    "why",
+    "how",
+    "is",
+    "are",
+    "was",
+    "does",
+    "do",
+    "did",
+    "can",
+    "must",
+    "of",
+}
 
 
 def is_english(text: str) -> bool:

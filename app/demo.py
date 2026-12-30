@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw
 
 API = os.environ.get("LEGALRAG_API_URL", "http://localhost:8000")
 EXAMPLES = [
-    "Berapa lama batas waktu penyelesaian pengaduan?",
+    "Berapa lama batas waktu penyelenggara menyelesaikan pengaduan?",
     "Gambar apa yang terlihat pada stempel di halaman terakhir?",
     "Apa saja yang dilarang bagi pengelola?",
     "How many days does a provider have to resolve a complaint?",
@@ -89,7 +89,7 @@ with st.form("ask"):
 
 if submitted and len(question.strip()) >= 3:
     with st.spinner(
-        "Mencari pasal dan menyusun jawaban. Di CPU ini bisa memakan waktu sekitar satu menit."
+        "Mencari pasal dan menyusun jawaban. Di CPU ini bisa memakan waktu hingga dua menit."
     ):
         st.session_state.result = call(
             "POST", "/ask", json={"question": question, "doc_id": doc_id}

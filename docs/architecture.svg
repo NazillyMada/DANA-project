@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 1130" width="1620" height="1130" font-family="Inter, Segoe UI, Arial, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6b7c"/></marker></defs><rect width="1620" height="1130" fill="#ffffff"/>
+<text x="20" y="38" font-size="24" font-weight="700" fill="#16202b">Legal RAG: production architecture</text>
+<rect x="880" y="23" width="18" height="18" rx="4" fill="#e6f2fd" stroke="#1178c8" stroke-width="1.6"/><text x="906" y="37" font-size="14" fill="#3d4b5a">Runs on CPU</text>
+<rect x="1030" y="23" width="18" height="18" rx="4" fill="#fdeedd" stroke="#c8741a" stroke-width="1.6"/><text x="1056" y="37" font-size="14" fill="#3d4b5a">Needs GPU</text>
+<rect x="1180" y="23" width="18" height="18" rx="4" fill="#e8f5ec" stroke="#2f8f56" stroke-width="1.6"/><text x="1206" y="37" font-size="14" fill="#3d4b5a">Stores data</text>
+<rect x="1325" y="23" width="18" height="18" rx="4" fill="#f3eafa" stroke="#7d4bb0" stroke-width="1.6"/><text x="1351" y="37" font-size="14" fill="#3d4b5a">Checks and controls</text>
+<rect x="20" y="62" width="1580" height="310" rx="12" fill="#f6f8fa" stroke="#d3dbe3"/>
+<text x="40" y="90" font-size="17" font-weight="700" fill="#16202b">1. Adding documents<tspan dx="12" font-size="14" font-weight="400" fill="#526171">runs in the background, scales with queue length</tspan></text>
+<rect x="40" y="112" width="168" height="104" rx="8" fill="#16202b" stroke="#16202b" stroke-width="1.6"/>
+<text x="124.0" y="150.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">Legal team</text>
+<text x="124.0" y="170.0" text-anchor="middle" font-size="13" fill="#c9d3dd">uploads scanned</text>
+<text x="124.0" y="187.0" text-anchor="middle" font-size="13" fill="#c9d3dd">regulations</text>
+<rect x="236" y="112" width="168" height="104" rx="8" fill="#e6f2fd" stroke="#1178c8" stroke-width="1.6"/>
+<text x="320.0" y="150.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Upload API</text>
+<text x="320.0" y="170.0" text-anchor="middle" font-size="13" fill="#3d4b5a">type, size and</text>
+<text x="320.0" y="187.0" text-anchor="middle" font-size="13" fill="#3d4b5a">virus checks</text>
+<rect x="432" y="112" width="168" height="104" rx="8" fill="#e8f5ec" stroke="#2f8f56" stroke-width="1.6"/>
+<text x="516.0" y="150.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Object storage</text>
+<text x="516.0" y="170.0" text-anchor="middle" font-size="13" fill="#3d4b5a">PDFs, page images,</text>
+<text x="516.0" y="187.0" text-anchor="middle" font-size="13" fill="#3d4b5a">crops</text>
+<rect x="628" y="112" width="168" height="104" rx="8" fill="#e8f5ec" stroke="#2f8f56" stroke-width="1.6"/>
+<text x="712.0" y="150.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Message queue</text>
+<text x="712.0" y="170.0" text-anchor="middle" font-size="13" fill="#3d4b5a">retries, then</text>
+<text x="712.0" y="187.0" text-anchor="middle" font-size="13" fill="#3d4b5a">dead-letter queue</text>
+<rect x="824" y="112" width="168" height="104" rx="8" fill="#e6f2fd" stroke="#1178c8" stroke-width="1.6"/>
+<text x="908.0" y="158.5" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">OCR workers</text>
+<text x="908.0" y="178.5" text-anchor="middle" font-size="13" fill="#3d4b5a">one job per page</text>
+<rect x="1020" y="112" width="168" height="104" rx="8" fill="#e6f2fd" stroke="#1178c8" stroke-width="1.6"/>
+<text x="1104.0" y="150.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Vision workers</text>
+<text x="1104.0" y="170.0" text-anchor="middle" font-size="13" fill="#3d4b5a">send crops to the</text>
+<text x="1104.0" y="187.0" text-anchor="middle" font-size="13" fill="#3d4b5a">vision model</text>
+<rect x="1216" y="112" width="168" height="104" rx="8" fill="#f3eafa" stroke="#7d4bb0" stroke-width="1.6"/>
+<text x="1300.0" y="150.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Quality gate</text>
+<text x="1300.0" y="170.0" text-anchor="middle" font-size="13" fill="#3d4b5a">OCR confidence,</text>
+<text x="1300.0" y="187.0" text-anchor="middle" font-size="13" fill="#3d4b5a">missing articles</text>
+<rect x="1412" y="112" width="168" height="104" rx="8" fill="#e6f2fd" stroke="#1178c8" stroke-width="1.6"/>
+<text x="1496.0" y="150.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Index builder</text>
+<text x="1496.0" y="170.0" text-anchor="middle" font-size="13" fill="#3d4b5a">chunks by article,</text>
+<text x="1496.0" y="187.0" text-anchor="middle" font-size="13" fill="#3d4b5a">adds embeddings</text>
+<path d="M208 164H233" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M404 164H429" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M600 164H625" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M796 164H821" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M992 164H1017" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M1188 164H1213" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M1384 164H1409" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="1398.0" y="156" text-anchor="middle" font-size="13" fill="#3d4b5a" stroke="#f6f8fa" stroke-width="5" paint-order="stroke">ok</text>
+<rect x="1216" y="254" width="168" height="88" rx="8" fill="#f3eafa" stroke="#7d4bb0" stroke-width="1.6"/>
+<text x="1300.0" y="292.5" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Human review</text>
+<text x="1300.0" y="312.5" text-anchor="middle" font-size="13" fill="#3d4b5a">fixes doubtful pages</text>
+<path d="M1300.0 216V251" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="1310.0" y="240" text-anchor="start" font-size="13" fill="#3d4b5a" stroke="#f6f8fa" stroke-width="5" paint-order="stroke">low</text>
+<path d="M1384 298H1457V219" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="392" width="1580" height="190" rx="12" fill="#f6f8fa" stroke="#d3dbe3"/>
+<text x="40" y="420" font-size="17" font-weight="700" fill="#16202b">2. Shared services<tspan dx="12" font-size="14" font-weight="400" fill="#526171"></tspan></text>
+<rect x="432" y="446" width="168" height="104" rx="8" fill="#e8f5ec" stroke="#2f8f56" stroke-width="1.6"/>
+<text x="516.0" y="484.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">PostgreSQL</text>
+<text x="516.0" y="504.0" text-anchor="middle" font-size="13" fill="#3d4b5a">documents, versions,</text>
+<text x="516.0" y="521.0" text-anchor="middle" font-size="13" fill="#3d4b5a">permissions, job state</text>
+<rect x="628" y="446" width="168" height="104" rx="8" fill="#e8f5ec" stroke="#2f8f56" stroke-width="1.6"/>
+<text x="712.0" y="484.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Qdrant cluster</text>
+<text x="712.0" y="504.0" text-anchor="middle" font-size="13" fill="#3d4b5a">dense + BM25 index,</text>
+<text x="712.0" y="521.0" text-anchor="middle" font-size="13" fill="#3d4b5a">versioned, replicated</text>
+<rect x="824" y="446" width="168" height="104" rx="8" fill="#fdeedd" stroke="#c8741a" stroke-width="1.6"/>
+<text x="908.0" y="484.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Embedding + rerank</text>
+<text x="908.0" y="504.0" text-anchor="middle" font-size="13" fill="#3d4b5a">used by index builder,</text>
+<text x="908.0" y="521.0" text-anchor="middle" font-size="13" fill="#3d4b5a">search and rerank</text>
+<rect x="1020" y="446" width="168" height="104" rx="8" fill="#fdeedd" stroke="#c8741a" stroke-width="1.6"/>
+<text x="1104.0" y="484.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Vision model</text>
+<text x="1104.0" y="504.0" text-anchor="middle" font-size="13" fill="#3d4b5a">live copies: always on</text>
+<text x="1104.0" y="521.0" text-anchor="middle" font-size="13" fill="#3d4b5a">batch copies: scale to 0</text>
+<path d="M1516.0 216V420H712.0V443" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M908.0 420V443" fill="none" stroke="#5b6b7c" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<path d="M1104.0 216V443" fill="none" stroke="#5b6b7c" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="1236" y="476" font-size="13.5" fill="#3d4b5a"><tspan font-weight="700">New index versions are built beside</tspan><tspan x="1236" dy="19">the live one, tested, then switched on.</tspan><tspan x="1236" dy="19">Rolling back is a pointer change.</tspan></text>
+<rect x="20" y="602" width="1580" height="300" rx="12" fill="#f6f8fa" stroke="#d3dbe3"/>
+<text x="40" y="630" font-size="17" font-weight="700" fill="#16202b">3. Answering questions<tspan dx="12" font-size="14" font-weight="400" fill="#526171">runs live, scales with traffic</tspan></text>
+<rect x="40" y="652" width="168" height="104" rx="8" fill="#16202b" stroke="#16202b" stroke-width="1.6"/>
+<text x="124.0" y="690.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#ffffff">App users</text>
+<text x="124.0" y="710.0" text-anchor="middle" font-size="13" fill="#c9d3dd">web, mobile or</text>
+<text x="124.0" y="727.0" text-anchor="middle" font-size="13" fill="#c9d3dd">internal tools</text>
+<rect x="236" y="652" width="168" height="104" rx="8" fill="#e6f2fd" stroke="#1178c8" stroke-width="1.6"/>
+<text x="320.0" y="690.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">API gateway</text>
+<text x="320.0" y="710.0" text-anchor="middle" font-size="13" fill="#3d4b5a">login, rate limits,</text>
+<text x="320.0" y="727.0" text-anchor="middle" font-size="13" fill="#3d4b5a">firewall</text>
+<rect x="432" y="652" width="168" height="104" rx="8" fill="#e6f2fd" stroke="#1178c8" stroke-width="1.6"/>
+<text x="516.0" y="690.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">RAG API</text>
+<text x="516.0" y="710.0" text-anchor="middle" font-size="13" fill="#3d4b5a">stateless, spread</text>
+<text x="516.0" y="727.0" text-anchor="middle" font-size="13" fill="#3d4b5a">over 2+ zones</text>
+<rect x="628" y="652" width="168" height="104" rx="8" fill="#e6f2fd" stroke="#1178c8" stroke-width="1.6"/>
+<text x="712.0" y="690.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Hybrid search</text>
+<text x="712.0" y="710.0" text-anchor="middle" font-size="13" fill="#3d4b5a">keeps only documents</text>
+<text x="712.0" y="727.0" text-anchor="middle" font-size="13" fill="#3d4b5a">the user may see</text>
+<rect x="824" y="652" width="168" height="104" rx="8" fill="#e6f2fd" stroke="#1178c8" stroke-width="1.6"/>
+<text x="908.0" y="690.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Rerank</text>
+<text x="908.0" y="710.0" text-anchor="middle" font-size="13" fill="#3d4b5a">top 50 down to</text>
+<text x="908.0" y="727.0" text-anchor="middle" font-size="13" fill="#3d4b5a">the best 5</text>
+<rect x="1020" y="652" width="168" height="104" rx="8" fill="#e6f2fd" stroke="#1178c8" stroke-width="1.6"/>
+<text x="1104.0" y="690.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Write answer</text>
+<text x="1104.0" y="710.0" text-anchor="middle" font-size="13" fill="#3d4b5a">from text and</text>
+<text x="1104.0" y="727.0" text-anchor="middle" font-size="13" fill="#3d4b5a">image crops</text>
+<rect x="1216" y="652" width="168" height="104" rx="8" fill="#f3eafa" stroke="#7d4bb0" stroke-width="1.6"/>
+<text x="1300.0" y="690.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Check answer</text>
+<text x="1300.0" y="710.0" text-anchor="middle" font-size="13" fill="#3d4b5a">citations, numbers,</text>
+<text x="1300.0" y="727.0" text-anchor="middle" font-size="13" fill="#3d4b5a">refusals</text>
+<path d="M208 704H233" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M404 704H429" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M600 704H625" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M796 704H821" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M992 704H1017" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M1188 704H1213" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M516.0 652V553" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M712.0 652V553" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M908.0 652V553" fill="none" stroke="#5b6b7c" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<path d="M1104.0 652V553" fill="none" stroke="#5b6b7c" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="432" y="786" width="168" height="70" rx="8" fill="#e8f5ec" stroke="#2f8f56" stroke-width="1.6"/>
+<text x="516.0" y="815.5" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Cache</text>
+<text x="516.0" y="835.5" text-anchor="middle" font-size="13" fill="#3d4b5a">keyed by index version</text>
+<path d="M516.0 759V783" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M1300.0 756V880H124.0V759" fill="none" stroke="#5b6b7c" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="908.0" y="870" text-anchor="middle" font-size="13" fill="#3d4b5a" stroke="#f6f8fa" stroke-width="5" paint-order="stroke">answer with article and page citations</text>
+<rect x="20" y="922" width="1580" height="186" rx="12" fill="#f6f8fa" stroke="#d3dbe3"/>
+<text x="40" y="950" font-size="17" font-weight="700" fill="#16202b">4. Across everything<tspan dx="12" font-size="14" font-weight="400" fill="#526171"></tspan></text>
+<rect x="40" y="968" width="372" height="84" rx="8" fill="#f3eafa" stroke="#7d4bb0" stroke-width="1.6"/>
+<text x="226.0" y="996.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Release control</text>
+<text x="226.0" y="1016.0" text-anchor="middle" font-size="13" fill="#3d4b5a">evaluation set must pass, then a small</text>
+<text x="226.0" y="1033.0" text-anchor="middle" font-size="13" fill="#3d4b5a">share of traffic first, then everyone</text>
+<rect x="428" y="968" width="372" height="84" rx="8" fill="#f3eafa" stroke="#7d4bb0" stroke-width="1.6"/>
+<text x="614.0" y="996.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Monitoring</text>
+<text x="614.0" y="1016.0" text-anchor="middle" font-size="13" fill="#3d4b5a">latency, cost, refusal rate, citation</text>
+<text x="614.0" y="1033.0" text-anchor="middle" font-size="13" fill="#3d4b5a">failures, user feedback</text>
+<rect x="816" y="968" width="372" height="84" rx="8" fill="#f3eafa" stroke="#7d4bb0" stroke-width="1.6"/>
+<text x="1002.0" y="996.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Security</text>
+<text x="1002.0" y="1016.0" text-anchor="middle" font-size="13" fill="#3d4b5a">encryption, secrets manager, private</text>
+<text x="1002.0" y="1033.0" text-anchor="middle" font-size="13" fill="#3d4b5a">network, audit log, personal data masking</text>
+<rect x="1204" y="968" width="372" height="84" rx="8" fill="#f3eafa" stroke="#7d4bb0" stroke-width="1.6"/>
+<text x="1390.0" y="996.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#16202b">Recovery</text>
+<text x="1390.0" y="1016.0" text-anchor="middle" font-size="13" fill="#3d4b5a">daily backups; the index can be</text>
+<text x="1390.0" y="1033.0" text-anchor="middle" font-size="13" fill="#3d4b5a">rebuilt from object storage</text>
+<text x="40" y="1086" font-size="13.5" fill="#3d4b5a">Poorly rated answers are reviewed and added to the evaluation set, so the same mistake is caught before the next release. Dashed lines are calls to GPU models, served with vLLM.</text>
+</svg>

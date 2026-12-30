@@ -1,0 +1,10 @@
+[server]
+address = "localhost"  # not reachable from the network; docker-compose.yml overrides this
+headless = true
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1178c8"

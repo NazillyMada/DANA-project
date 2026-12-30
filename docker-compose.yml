@@ -1,0 +1,45 @@
+services:
+  ollama:
+    image: ollama/ollama:0.40.22
+    volumes: ["ollama:/root/.ollama"]
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      retries: 20
+
+  models: # downloads the models once, about 4 GB
+    image: ollama/ollama:0.40.22
+    environment: { OLLAMA_HOST: "ollama:11434" }
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - ollama pull ${LEGALRAG_EMBED_MODEL:-qwen3-embedding:0.6b} &&
+        ollama pull ${LEGALRAG_VLM_MODEL:-qwen3-vl:4b-instruct}
+    depends_on:
+      ollama: { condition: service_healthy }
+
+  qdrant:
+    image: qdrant/qdrant:v1.21.0
+    volumes: ["qdrant:/qdrant/storage"]
+
+  api:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      LEGALRAG_OLLAMA_URL: http://ollama:11434
+      LEGALRAG_QDRANT_URL: http://qdrant:6333
+      LEGALRAG_EMBED_MODEL: ${LEGALRAG_EMBED_MODEL:-qwen3-embedding:0.6b}
+      LEGALRAG_VLM_MODEL: ${LEGALRAG_VLM_MODEL:-qwen3-vl:4b-instruct}
+    depends_on:
+      models: { condition: service_completed_successfully }
+      qdrant: { condition: service_started }
+
+  demo:
+    build: .
+    command: streamlit run app/demo.py --server.address 0.0.0.0 --server.headless true
+    ports: ["127.0.0.1:8501:8501"]
+    environment: { LEGALRAG_API_URL: "http://api:8000" }
+    depends_on: [api]
+
+volumes:
+  ollama:
+  qdrant:
