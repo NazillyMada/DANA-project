@@ -151,6 +151,7 @@ def score(question: dict, result: Answer) -> dict:
         "question": question["question"],
         "answer": result.answer,
         "warnings": result.warnings,
+        "answered": result.found,
         "seconds": sum(result.seconds.values()),
     }
     if not question["relevant"]:
@@ -169,8 +170,9 @@ def eval_answers(name: str, ask_one: Callable = ask) -> None:
     for q in questions(name):
         row = score(q, ask_one(q["question"], DOC))
         rows.append(row)
-        marks = f"{'ok' if row['correct'] else 'WRONG':<5}"
-        marks += {True: " cited", False: " BAD CITATION", None: ""}[row["cited"]]
+        outcome = "ok" if row["correct"] else "WRONG ANSWER" if row["answered"] else "declined"
+        marks = f"{outcome:<12}"
+        marks += {True: " right source", False: " no right source", None: ""}[row["cited"]]
         typer.echo(f"  {row['id']} {row['seconds']:5.0f}s  {marks}")
         save(f"{name}-answers", rows)  # keep partial results if the run is interrupted
     typer.echo("\n  category       correct   right source cited")
@@ -185,6 +187,10 @@ def eval_answers(name: str, ask_one: Callable = ask) -> None:
         f"  total         {sum(r['correct'] for r in rows):>3}/{len(rows)}, "
         f"median {median(r['seconds'] for r in rows):.0f}s per question"
     )
+    wrong = [r["id"] for r in rows if r["answered"] and not r["correct"]]
+    declined = [r["id"] for r in rows if not r["answered"] and not r["correct"]]
+    typer.echo(f"  wrong or incomplete answers shown: {len(wrong)} {', '.join(wrong)}")
+    typer.echo(f"  wrongly declined:                  {len(declined)} {', '.join(declined)}")
 
 
 def run(part: str, name: str) -> None:

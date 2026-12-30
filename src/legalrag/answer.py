@@ -20,17 +20,16 @@ _lock = Lock()  # embedded Qdrant and a CPU model both serve one request at a ti
 SYSTEM = """You answer questions about one Indonesian regulation using only the numbered sources.
 
 First fill "evidence": copy word for word the sentence or list items that answer the question, \
-with their source number. Quote a list in full. Similar rules often sit side by side. Before choosing one, check that \
+with their source number. Similar rules often sit side by side. Before choosing one, check that \
 it matches what the question asks: who must act, what they must do, and from when a time limit runs.
 Then write "answer" from the evidence alone:
 - Never use outside knowledge. Copy numbers, time limits and names exactly.
 - Cite the source number after each statement, like [1].
-- Be direct: 1-4 sentences, or every item when the question asks for a list.
-Last, set "question_answered". It is true only if the answer gives the very thing that was asked: \
-the name, number, amount or rule itself. It is false if the sources only mention the topic, or \
-only say that such information should exist.
+- Be direct: 1-4 sentences, or a complete list when the question asks for one.
+Last, set "found": true if your answer comes from the evidence, or false if the sources do not \
+state what was asked. A related fact is not an answer.
 
-"ttd." is printed text. It means that person's handwritten signature is NOT visible on this copy.
+"ttd." means the original was signed, but no handwritten signature is visible there.
 Sources marked VISUAL describe marks seen on the scan. Use only the one that was asked about."""
 
 SCHEMA = {
@@ -47,9 +46,28 @@ SCHEMA = {
             },
         },
         "answer": {"type": "string"},
-        "question_answered": {"type": "boolean"},
+        "found": {"type": "boolean"},
     },
-    "required": ["evidence", "answer", "question_answered"],
+    "required": ["evidence", "answer", "found"],
+}
+
+
+VERIFY = """You check an answer about an Indonesian regulation against its sources. Be strict.
+
+"ttd." is printed text that replaces a signature: that person's handwriting is not on this copy.
+
+Give one short "reason", then a "verdict":
+- "supported": the sources state the answer, about the same person, office or thing.
+- "contradicted": the sources say something else, or the answer links facts that they keep apart.
+- "not_answered": the answer is true but does not give what the question asks for."""
+
+VERIFY_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "reason": {"type": "string", "maxLength": 200},
+        "verdict": {"type": "string", "enum": ["supported", "contradicted", "not_answered"]},
+    },
+    "required": ["reason", "verdict"],
 }
 
 
@@ -185,6 +203,15 @@ def check_answer(
     return re.sub(r"\[([\d,\s]+)\]", label, text).strip(), warnings
 
 
+def verify(question: str, answer: str, cited: list[Source]) -> tuple[str, str]:
+    """Second, separate look at the answer: does the cited text really say this?"""
+    sources = "\n\n".join(f"{s.label}\n{s.chunk.text}" for s in cited)
+    prompt = f"SOURCES\n\n{sources}\n\nQUESTION: {question}\nANSWER: {answer}"
+    reply = "".join(chat(VERIFY, prompt, schema=VERIFY_SCHEMA, max_tokens=200))
+    data = json.loads(reply)
+    return data["verdict"], data["reason"]
+
+
 def ask(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool = True) -> Answer:
     question = question.strip()
     if not question:
@@ -213,14 +240,20 @@ def ask(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool = Tr
         raise OllamaError(
             "The model's reply was cut off; raise LEGALRAG_MAX_ANSWER_TOKENS"
         ) from error
-    found = data["question_answered"] and bool(data["answer"].strip())
+    found = data["found"] and bool(data["answer"].strip())
+    warnings = []
     if found:
         text, warnings = check_answer(data["answer"], data["evidence"], question, sources)
-        if not any(s.cited for s in sources):
-            found = False
-            warnings = ["An answer without support in the sources was withheld"]
-    else:
-        warnings = []
+        cited = [s for s in sources if s.cited]
+        if not cited:
+            found, warnings = False, ["Withheld an answer that no source supports"]
+        else:
+            with _lock:
+                plain = re.sub(r"\s*\[[\d,\s]+\]", "", data["answer"])
+                verdict, reason = verify(question, plain, cited)
+            if verdict != "supported":
+                found, warnings = False, [f"Withheld an answer that failed the check: {reason}"]
+    checked = time.perf_counter()
     if not found:
         text = (
             "The document does not contain an answer to this question."
@@ -236,5 +269,6 @@ def ask(question: str, doc_id: str, *, mode: Mode = "hybrid", visuals: bool = Tr
         seconds={
             "retrieval": round(retrieved - started, 2),
             "generation": round(finished - retrieved, 2),
+            "check": round(checked - finished, 2),
         },
     )

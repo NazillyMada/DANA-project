@@ -11,10 +11,11 @@ from legalrag.index import index_document
 
 @pytest.fixture
 def reply(monkeypatch):
-    def use(answer, source=0, quote="", found=True):
+    def use(answer, source=0, quote="", found=True, verdict="supported"):
         evidence = [{"source": source, "quote": quote}]
-        text = json.dumps({"evidence": evidence, "answer": answer, "question_answered": found})
+        text = json.dumps({"evidence": evidence, "answer": answer, "found": found})
         monkeypatch.setattr(answer_module, "chat", lambda *a, **k: iter([text]))
+        monkeypatch.setattr(answer_module, "verify", lambda *a: (verdict, "reason"))
 
     return use
 
@@ -47,7 +48,14 @@ def test_unsupported_answer_is_withheld(document, reply):
     result = ask("Berapa dendanya?", "doc")
     assert not result.found
     assert "5 juta" not in result.answer
-    assert any("withheld" in w for w in result.warnings)
+    assert any("Withheld" in w for w in result.warnings)
+
+
+def test_answer_that_fails_the_second_check_is_withheld(document, reply):
+    reply("Paling lambat 60 hari.", source=1, quote="paling lambat 60 hari", verdict="contradicted")
+    result = ask("batas waktu menyelesaikan pengaduan", "doc")
+    assert not result.found
+    assert "60" not in result.answer
 
 
 def test_short_article_is_given_whole(document):
